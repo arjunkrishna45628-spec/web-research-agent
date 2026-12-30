@@ -1,0 +1,106 @@
+{
+  "research_question": "tell me about the plastics advantages",
+  "max_search_queries": 2,
+  "max_search_results": 6,
+  "max_pages_to_fetch": 2,
+  "max_claims_per_doc": 3,
+  "max_total_claims": 3,
+  "max_retries": 1,
+  "retry_count": 0,
+  "research_objective": "To comprehensively analyze the functional, economic, and industrial advantages of plastics that have driven their widespread adoption across global sectors.",
+  "subtopics": [
+    "Material properties such as lightweight nature, durability, chemical resistance, and versatility in manufacturing processes.",
+    "Economic benefits including low production costs, energy efficiency in processing, and reduction in transportation expenses due to reduced weight.",
+    "Functional advantages in specific industries like healthcare (sterilization and biocompatibility), automotive (fuel efficiency), and electronics (insulation and flexibility).",
+    "Design flexibility and aesthetic versatility that allow for complex shapes, transparency, and color integration without secondary processing.",
+    "Counter-perspectives and limitations, specifically addressing the environmental trade-offs, waste management challenges, and the distinction between short-term utility and long-term sustainability."
+  ],
+  "search_queries": [
+    "plastics lightweight durability chemical resistance advantages",
+    "plastics environmental trade-offs waste management limitations"
+  ],
+  "evidence_queries": [],
+  "search_results": [
+    {
+      "title": "Advances in lightweight composite structures and ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2405844024156927",
+      "snippet": "Nov 15, 2024 · In contrast, CMCs exhibit improved fracture resistance, chemical stability and enhanced resistance to fracturing under heavy loads. As a result, CMCs are ideal for applications requiring high mechanical and thermal performance.",
+      "source": "sciencedirect.com",
+      "query": "plastics lightweight durability chemical resistance advantages",
+      "normalized_url": "https://sciencedirect.com/science/article/pii/S2405844024156927"
+    },
+    {
+      "title": "Improve Chemical Resistance in Plastics - specialchem.com",
+      "url": "https://www.specialchem.com/plastics/requirement/improve-chemical-resistance",
+      "snippet": "Jan 14, 2026 · Discover what influences chemical resistance in plastics. Identify top-resistant polymers and smart design choices to withstand harsh environments.",
+      "source": "specialchem.com",
+      "query": "plastics lightweight durability chemical resistance advantages",
+      "normalized_url": "https://specialchem.com/plastics/requirement/improve-chemical-resistance"
+    },
+    {
+      "title": "Advantages of Plastics Compared to Other Materials - Atlas Fibre",
+      "url": "https://www.atlasfibre.com/advantages-of-plastics/",
+      "snippet": "Nov 10, 2023 · Plastics consist of a long chain of polymers that contribute to their durability and resistance to everyday wear. Many resist decomposition, but their long-term performance depends on the material and its exposure to sunlight, moisture, and temperature changes.",
+      "source": "atlasfibre.com",
+      "query": "plastics lightweight durability chemical resistance advantages",
+      "normalized_url": "https://atlasfibre.com/advantages-of-plastics"
+    },
+    {
+      "title": "Plastics: It’s a chemical safety matter - OECD",
+      "url": "https://www.oecd.org/en/blogs/2026/05/plastics-it-is-a-chemical-safety-matter.html",
+      "snippet": "This blog explores findings from a new report on the chemical content validation of recycled plastics, part of the OECD’s broader work to help countries and industry design plastics that are not only functional, but also safer and more sustainable.",
+      "source": "oecd.org",
+      "query": "plastics lightweight durability chemical resistance advantages",
+      "normalized_url": "https://oecd.org/en/blogs/2026/05/plastics-it-is-a-chemical-safety-matter.html"
+    },
+    {
+      "title": "The Benefits of Performance Plastics Compared With Other ...",
+      "url": "https://digital.iapd.org/issue/april-may-2026/the-benefits-of-performance-plastics-compared-with-other-engineering-materials/",
+      "snippet": "Today, plastics provide significant performance advantages over other classes of materials in many demanding applications. The purpose of this article is to highlight key benefits of plastics compared with other materials.",
+      "source": "digital.iapd.org",
+      "query": "plastics lightweight durability chemical resistance advantages",
+      "normalized_url": "https://digital.iapd.org/issue/april-may-2026/the-benefits-of-performance-plastics-compared-with-other-engineering-materials"
+    },
+    {
+      "title": "Environmental trade-offs in plastic waste management pathways ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0956053X26005428",
+      "snippet": "Five LCA inventory gaps are revealed and critically discussed. Stream-specific hierarchies clarify trade-offs in plastic waste management. Mechanical recycling dominates clean streams but underperforms for complex waste. Chemical routes enable mixed waste recovery but remain energy intensive.",
+      "source": "sciencedirect.com",
+      "query": "plastics environmental trade-offs waste management limitations",
+      "normalized_url": "https://sciencedirect.com/science/article/pii/S0956053X26005428"
+    }
+  ],
+  "extracted_documents": [],
+  "failed_urls": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S2405844024156927",
+      "error": "Skipped because robots.txt disallows automated access."
+    },
+    {
+      "url": "https://www.specialchem.com/plastics/requirement/improve-chemical-resistance",
+      "error": "Skipped because robots.txt disallows automated access."
+    }
+  ],
+  "claims": [],
+  "evidence": [],
+  "verification_results": [],
+  "reliability_scores": [],
+  "final_report": "# Autonomous Web Research Report\n\n*Generated: 2026-12-30 06:30 UTC*\n\n## 1. Research Question\n\n> tell me about the plastics advantages\n\n**Objective:** To comprehensively analyze the functional, economic, and industrial advantages of plastics that have driven their widespread adoption across global sectors.\n\n**Subtopics investigated:** Material properties such as lightweight nature, durability, chemical resistance, and versatility in manufacturing processes., Economic benefits including low production costs, energy efficiency in processing, and reduction in transportation expenses due to reduced weight., Functional advantages in specific industries like healthcare (sterilization and biocompatibility), automotive (fuel efficiency), and electronics (insulation and flexibility)., Design flexibility and aesthetic versatility that allow for complex shapes, transparency, and color integration without secondary processing., Counter-perspectives and limitations, specifically addressing the environmental trade-offs, waste management challenges, and the distinction between short-term utility and long-term sustainability.\n\n## 2. Executive Summary\n\nAutomated research for 'tell me about the plastics advantages' evaluated 0 extracted factual claim(s): 0 supported, 0 partially supported, 0 contradicted, and 0 with insufficient evidence.\n\n**Verification Snapshot:** `SUPPORTED`: 0 | `PARTIALLY_SUPPORTED`: 0 | `CONTRADICTED`: 0 | `INSUFFICIENT_EVIDENCE`: 0\n\n## 3. Research Methodology\n\nThis report was produced using a modular LangGraph pipeline: question analysis, diverse query generation, DuckDuckGo web search, headless Chromium page fetching (Playwright with URL/SSRF safety guards and `robots.txt` checks), BeautifulSoup HTML extraction, content cleaning, atomic factual claim extraction, independent evidence retrieval (0 retry round(s)), meaning-based claim verification, and transparent source reliability scoring.\n\n**Initial search queries:**\n- plastics lightweight durability chemical resistance advantages\n- plastics environmental trade-offs waste management limitations\n\n## 4. Main Findings\n\n- No verifiable factual claims were extracted from the retrieved pages.\n\n## 5. Individual Factual Claims\n\nNo factual claims were extracted from the retrieved sources.\n\n## 6. Claim Verification Status\n\nNo claims were verified.\n\n## 7. Supporting Evidence\n\nNo supporting external evidence passages were linked.\n\n## 8. Contradicting Evidence\n\nNo contradicting evidence passages were identified in retrieved sources.\n\n## 9. Source Reliability Scores\n\nNo retrieved sources were scored.\n\n## 10. Final Conclusion\n\nFindings above reflect only retrieved and inspected webpages. Claims marked INSUFFICIENT_EVIDENCE or PARTIALLY_SUPPORTED require additional primary-source investigation before being relied upon.\n\n## 11. Limitations\n\n- Search snippets are never used as evidence; only accessible, non-paywalled public webpages were inspected.\n- Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.\n- 2 candidate page(s) could not be fetched or were skipped:\n  - `https://www.sciencedirect.com/science/article/pii/S2405844024156927` — Skipped because robots.txt disallows automated access.\n  - `https://www.specialchem.com/plastics/requirement/improve-chemical-resistance` — Skipped because robots.txt disallows automated access.\n- Workflow notices:\n  - Could not extract substantive text from any search result page.\n\n## 12. References\n\nNo sources were retrieved.\n",
+  "stage_history": [
+    "Question Analysis",
+    "Query Generation",
+    "Web Search",
+    "Website Extraction & Cleaning",
+    "Claim Extraction",
+    "Evidence Retrieval",
+    "Claim Verification",
+    "Source Reliability Scoring",
+    "Report Generation"
+  ],
+  "current_stage": "Completed",
+  "errors": [
+    "Could not extract substantive text from any search result page."
+  ],
+  "quota_exhausted": false,
+  "status": "completed"
+}

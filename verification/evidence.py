@@ -21,7 +21,7 @@ from pydantic import BaseModel, Field
 from agent.llm import LLMError, QuotaExhaustedError, generate_structured, get_fast_model
 from research.browser import fetch_pages
 from research.cleaner import CleanedDocument, clean_document
-from research.extractor import extract_content
+from research.extractor import extract_from_fetched_page
 from research.search import extract_domain, normalize_url, search_web
 from verification.claims import Claim
 
@@ -300,6 +300,7 @@ def retrieve_evidence_for_claims(
     search_fn=search_web,
     fetch_fn=fetch_pages,
     llm_query_callable: Callable[..., _SearchQueryPayload] | None = None,
+    failed_urls_out: list[dict[str, str]] | None = None,
 ) -> tuple[list[EvidenceRecord], list[CleanedDocument], list[str]]:
     """Retrieve independent evidence records for a list of claims.
 
@@ -468,20 +469,27 @@ def retrieve_evidence_for_claims(
 
         fetched_cleaned: list[CleanedDocument] = []
         for page in fetched:
-            if not page.success or not page.html:
+            if not page.success or (not page.html and not page.pdf_text):
+                if failed_urls_out is not None:
+                    failed_urls_out.append(
+                        {"url": page.url, "error": page.error or "No content returned."}
+                    )
                 continue
-            extracted = extract_content(
-                page.html,
-                page.final_url or page.url,
-                fallback_title=page.title,
-                fetched_at=page.fetched_at,
-            )
+            extracted = extract_from_fetched_page(page)
             cleaned = clean_document(extracted)
             norm = normalize_url(cleaned.url)
             docs_by_url[norm] = cleaned
-            if not cleaned.is_empty:
-                new_documents.append(cleaned)
-                fetched_cleaned.append(cleaned)
+            if cleaned.is_empty:
+                if failed_urls_out is not None:
+                    failed_urls_out.append(
+                        {
+                            "url": cleaned.url,
+                            "error": "Page or PDF contained insufficient readable text after cleaning.",
+                        }
+                    )
+                continue
+            new_documents.append(cleaned)
+            fetched_cleaned.append(cleaned)
 
         # Match every newly fetched page against ALL claims needing evidence.
         for claim in claims_needing_search:

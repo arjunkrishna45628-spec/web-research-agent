@@ -105,7 +105,7 @@ def test_search_backend_fallback_and_circuit_breaker(monkeypatch):
         def text(self, query, max_results=8, backend="auto"):
             calls.append(backend)
             if backend == "yahoo":
-                raise RuntimeError("DDGSException: No results found.")
+                raise RuntimeError("TimeoutError: backend unavailable")
             if backend == "brave":
                 return [{"title": "Hit", "href": "https://nih.gov/result", "body": "ok"}]
             return []
@@ -119,4 +119,38 @@ def test_search_backend_fallback_and_circuit_breaker(monkeypatch):
     assert len(r1) == len(r2) == len(r3) == 1
     # First 2 queries try yahoo (fails -> opens breaker), 3rd skips yahoo straight to brave!
     assert calls == ["yahoo", "brave", "yahoo", "brave", "brave"]
+    search_module.reset_search_runtime_state()
+
+
+def test_no_results_does_not_trip_breaker_and_triggers_simplified_fallback(monkeypatch):
+    from research import search as search_module
+
+    search_module.reset_search_runtime_state()
+    seen_queries: list[tuple[str, str]] = []
+
+    class FakeDDGS:
+        def __init__(self, timeout=8):
+            self.timeout = timeout
+
+        def text(self, query, max_results=8, backend="auto"):
+            seen_queries.append((backend, query))
+            # Original long query returns DDGSException: No results found on all backends.
+            if "efficacy" in query:
+                raise RuntimeError("DDGSException: No results found.")
+            if backend == "yahoo":
+                return [{"title": "Found", "href": "https://pubmed.ncbi.nlm.nih.gov/123", "body": "ok"}]
+            return []
+
+    monkeypatch.setattr(search_module, "DDGS", FakeDDGS)
+
+    results = search_web(
+        "topical retinoids versus oral isotretinoin efficacy",
+        max_results=3,
+        use_cache=False,
+    )
+    assert len(results) == 1
+    assert results[0].source == "pubmed.ncbi.nlm.nih.gov"
+    # Yahoo was NOT paused by "No results found." and answered the simplified query first!
+    assert seen_queries[-1][0] == "yahoo"
+    assert "efficacy" not in seen_queries[-1][1]
     search_module.reset_search_runtime_state()

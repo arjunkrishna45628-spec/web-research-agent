@@ -26,7 +26,7 @@ from agent.state import ResearchState
 from reporting.generator import generate_markdown_report
 from research.browser import fetch_pages
 from research.cleaner import CleanedDocument, clean_document
-from research.extractor import extract_content
+from research.extractor import extract_from_fetched_page
 from research.search import normalize_url, search_multiple_queries
 from verification.claims import Claim, extract_claims_from_documents
 from verification.evidence import EvidenceRecord, retrieve_evidence_for_claims
@@ -234,15 +234,10 @@ def extract_content_node(state: ResearchState, config: RunnableConfig | None = N
     failed_urls = list(state.get("failed_urls", []))
 
     for page in fetched_pages:
-        if not page.success or not page.html:
-            failed_urls.append({"url": page.url, "error": page.error or "No HTML returned."})
+        if not page.success or (not page.html and not page.pdf_text):
+            failed_urls.append({"url": page.url, "error": page.error or "No content returned."})
             continue
-        extracted = extract_content(
-            page.html,
-            page.final_url or page.url,
-            fallback_title=page.title,
-            fetched_at=page.fetched_at,
-        )
+        extracted = extract_from_fetched_page(page)
         cleaned = clean_document(extracted)
         if cleaned.is_empty:
             failed_urls.append(
@@ -356,6 +351,8 @@ def retrieve_evidence_node(state: ResearchState, config: RunnableConfig | None =
             "stage_history": _append_stage(state, label),
         }
 
+    failed_urls = list(state.get("failed_urls", []))
+    evidence_failed: list[dict[str, str]] = []
     new_evidence, new_docs, used_queries = retrieve_evidence_for_claims(
         target_claims,
         existing_documents=existing_docs,
@@ -363,7 +360,10 @@ def retrieve_evidence_node(state: ResearchState, config: RunnableConfig | None =
         retry_round=retry_count,
         max_sources_per_claim=2,
         max_new_pages_total=4 if is_retry else 6,
+        failed_urls_out=evidence_failed,
     )
+    if evidence_failed:
+        failed_urls.extend(evidence_failed)
 
     # Merge newly fetched unique documents into shared state.
     seen_doc_urls = {normalize_url(d.url) for d in existing_docs}
@@ -383,6 +383,7 @@ def retrieve_evidence_node(state: ResearchState, config: RunnableConfig | None =
         "extracted_documents": merged_docs,
         "evidence": merged_evidence,
         "evidence_queries": merged_queries,
+        "failed_urls": failed_urls,
         "retry_count": retry_count,
         "current_stage": label,
         "stage_history": _append_stage(state, label),

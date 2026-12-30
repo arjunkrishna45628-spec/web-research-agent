@@ -29,11 +29,16 @@ from pydantic import BaseModel, Field
 logger = logging.getLogger(__name__)
 
 # Ordered by observed speed and reliability in live checks.
-DEFAULT_SEARCH_BACKENDS: tuple[str, ...] = ("yahoo", "brave", "mojeek", "bing", "auto")
+DEFAULT_SEARCH_BACKENDS: tuple[str, ...] = ("yahoo", "brave", "bing", "mojeek", "auto")
 BACKEND_FAILURE_THRESHOLD = 2
 BACKEND_COOLDOWN_SECONDS = 120.0
 DEFAULT_SEARCH_TIMEOUT_SECONDS = 8
 CACHE_TTL_SECONDS = 180.0
+
+_SIMPLIFY_STOP_WORDS = {
+    "the", "and", "for", "with", "from", "versus", "vs", "about", "what", "which",
+    "how", "does", "are", "into", "over", "under", "between", "that", "this",
+}
 
 _STATE_LOCK = threading.Lock()
 _BACKEND_FAILURES: dict[str, int] = {}
@@ -248,6 +253,63 @@ def _parse_raw_items(raw_items: list[dict], clean_query: str) -> list[SearchResu
     return deduplicate_results(parsed_results)
 
 
+def _is_no_results_error(exc: Exception) -> bool:
+    """Return True when ddgs raised DDGSException simply because zero hits matched."""
+    return "no results" in str(exc).lower()
+
+
+def _simplify_query(query: str) -> str | None:
+    """Return a shorter 4-word keyword query when an overly specific query gets 0 hits."""
+    words = [
+        w
+        for w in re.findall(r"[A-Za-z0-9-]+", query)
+        if w.lower() not in _SIMPLIFY_STOP_WORDS and len(w) > 2
+    ]
+    if len(words) < 5:
+        return None
+    simplified = " ".join(words[:4])
+    if simplified.lower() == query.strip().lower():
+        return None
+    return simplified
+
+
+def _run_backend_chain(
+    query: str,
+    max_results: int,
+    timeout: int,
+    backends: tuple[str, ...],
+) -> list[dict]:
+    """Try healthy backends in order; never trip the breaker on empty result sets."""
+    available_backends = [b for b in backends if _is_backend_available(b)]
+    if not available_backends:
+        # Avoid getting completely stuck if every backend hit cooldown simultaneously.
+        available_backends = ["auto"]
+
+    for backend in available_backends:
+        try:
+            client = DDGS(timeout=timeout)
+            raw_items = list(client.text(query, max_results=max_results, backend=backend) or [])
+            if raw_items:
+                _record_backend_success(backend)
+                return raw_items
+            logger.debug("Search backend '%s' returned 0 results for %r.", backend, query)
+        except Exception as exc:
+            if _is_no_results_error(exc):
+                # Normal empty-result miss — do NOT pause a healthy backend or sleep.
+                logger.debug("Search backend '%s' had no results for %r.", backend, query)
+                continue
+            _record_backend_failure(backend, exc)
+            logger.warning(
+                "Search backend '%s' failed for query %r: %s",
+                backend,
+                query,
+                type(exc).__name__,
+            )
+            time.sleep(0.25)
+
+    return []
+
+
 def search_web(
     query: str,
     max_results: int = 8,
@@ -255,6 +317,7 @@ def search_web(
     timeout: int = DEFAULT_SEARCH_TIMEOUT_SECONDS,
     backends: tuple[str, ...] = DEFAULT_SEARCH_BACKENDS,
     use_cache: bool = True,
+    allow_query_simplify: bool = True,
     ddgs_client: DDGS | None = None,
 ) -> list[SearchResult]:
     """Search the web with backend fallback, circuit breaker, and caching."""
@@ -277,31 +340,12 @@ def search_web(
             logger.warning("Web search failed for query %r: %s", clean_query, type(exc).__name__)
             return []
 
-    available_backends = [b for b in backends if _is_backend_available(b)]
-    if not available_backends:
-        # Avoid getting completely stuck if every backend hit cooldown simultaneously.
-        available_backends = ["auto"]
-
-    raw_items: list[dict] = []
-    for backend in available_backends:
-        try:
-            client = DDGS(timeout=timeout)
-            raw_items = list(client.text(clean_query, max_results=max_results, backend=backend) or [])
-            if raw_items:
-                _record_backend_success(backend)
-                break
-            _record_backend_failure(backend, RuntimeError("No results returned"))
-        except Exception as exc:
-            _record_backend_failure(backend, exc)
-            logger.warning(
-                "Search backend '%s' failed for query %r: %s",
-                backend,
-                clean_query,
-                type(exc).__name__,
-            )
-            # Only retry a brief transient pause before trying the next backend.
-            if "No results" not in str(exc):
-                time.sleep(0.25)
+    raw_items = _run_backend_chain(clean_query, max_results, timeout, backends)
+    if not raw_items and allow_query_simplify:
+        broader = _simplify_query(clean_query)
+        if broader:
+            logger.info("No hits for %r; retrying simplified query %r.", clean_query, broader)
+            raw_items = _run_backend_chain(broader, max_results, timeout, backends)
 
     parsed = _parse_raw_items(raw_items, clean_query)
     if use_cache and parsed:

@@ -379,3 +379,58 @@ def extract_content(
         editorial_notes=meta["editorial_notes"],
         has_paywall_hint=meta["has_paywall_hint"],
     )
+
+
+def extract_from_fetched_page(page) -> ExtractedDocument:
+    """Build an ExtractedDocument from either an HTML page or a parsed PDF page.
+
+    Preserves the exact original source URL for traceability and citations.
+    """
+    source_url = page.final_url or page.url
+    domain = extract_domain(source_url)
+
+    if getattr(page, "is_pdf", False):
+        raw_text = (page.pdf_text or "").strip()
+        meta = page.pdf_metadata or {}
+        # Collect unique external URLs cited inside the PDF text if present.
+        found_urls = re.findall(r"https?://[^\s<>\"')\]]+", raw_text)
+        outbound: list[str] = []
+        seen: set[str] = set()
+        for link in found_urls:
+            cleaned_link = link.rstrip(".,;:")
+            if not is_safe_http_url(cleaned_link):
+                continue
+            link_domain = extract_domain(cleaned_link)
+            if not link_domain or link_domain == domain:
+                continue
+            if cleaned_link not in seen:
+                seen.add(cleaned_link)
+                outbound.append(cleaned_link)
+            if len(outbound) >= 50:
+                break
+
+        editorial_notes = sorted(
+            {f"Mentions '{m.group(0).lower()}'" for m in EDITORIAL_HINT_PATTERN.finditer(raw_text)}
+        )
+        return ExtractedDocument(
+            url=source_url,
+            title=meta.get("title") or page.title or domain or source_url,
+            raw_text=raw_text,
+            source_domain=domain,
+            author=meta.get("author", ""),
+            publisher=domain,
+            published_date=meta.get("published_date", ""),
+            fetched_at=page.fetched_at,
+            outbound_links=outbound,
+            citation_count=len(outbound),
+            has_editorial_signals=bool(editorial_notes),
+            editorial_notes=editorial_notes,
+            has_paywall_hint=False,
+        )
+
+    return extract_content(
+        page.html,
+        source_url,
+        fallback_title=page.title,
+        fetched_at=page.fetched_at,
+    )

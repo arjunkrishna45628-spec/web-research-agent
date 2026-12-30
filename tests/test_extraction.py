@@ -83,3 +83,92 @@ def test_validate_public_url_rejects_local_addresses():
 
     ok_file, _ = validate_public_url("file:///C:/Windows/win.ini")
     assert ok_file is False
+
+
+def test_is_pdf_url_detection():
+    from research.browser import is_pdf_url
+
+    assert is_pdf_url("https://example.org/reports/annual-2026.pdf")
+    assert is_pdf_url("https://example.org/paper.PDF#page=3")
+    assert is_pdf_url("https://example.org/download?id=42&format=pdf")
+    assert not is_pdf_url("https://example.org/article/pdf-overview")
+    assert not is_pdf_url("https://example.org/index.html")
+
+
+def test_pdf_extraction_handles_corrupted_empty_and_non_pdf_gracefully():
+    from research.browser import _extract_pdf_bytes
+
+    _, _, err_empty = _extract_pdf_bytes(b"", "https://example.org/a.pdf")
+    assert "empty" in err_empty.lower()
+
+    _, _, err_html = _extract_pdf_bytes(b"<html><body>Not a PDF</body></html>", "https://example.org/b.pdf")
+    assert "valid pdf header" in err_html.lower()
+
+    _, _, err_corrupt = _extract_pdf_bytes(b"%PDF-1.4\ncorrupted-garbage", "https://example.org/c.pdf")
+    assert "corrupted" in err_corrupt.lower() or "failed" in err_corrupt.lower()
+
+
+def test_fetch_pdf_page_and_extract_preserves_source_url(monkeypatch):
+    import io
+
+    import httpx
+    from pypdf import PdfWriter
+    from pypdf.generic import DecodedStreamObject, DictionaryObject, NameObject
+
+    from research import browser as browser_module
+    from research.browser import fetch_pdf_page
+    from research.extractor import extract_from_fetched_page
+
+    # Build a standards-compliant PDF in memory with PdfWriter (no external files).
+    writer = PdfWriter()
+    page_obj = writer.add_blank_page(width=612, height=792)
+    font = DictionaryObject(
+        {
+            NameObject("/Type"): NameObject("/Font"),
+            NameObject("/Subtype"): NameObject("/Type1"),
+            NameObject("/BaseFont"): NameObject("/Helvetica"),
+        }
+    )
+    page_obj[NameObject("/Resources")] = DictionaryObject(
+        {NameObject("/Font"): DictionaryObject({NameObject("/F1"): font})}
+    )
+    stream = DecodedStreamObject()
+    stream.set_data(
+        b"BT /F1 12 Tf 72 720 Td "
+        b"(Plastics are made from polymers derived from petrochemicals. See https://oecd.org/plastics) Tj ET"
+    )
+    page_obj[NameObject("/Contents")] = writer._add_object(stream)
+    writer.add_metadata({"/Title": "Plastics Guide", "/Author": "Jane Researcher"})
+    buf = io.BytesIO()
+    writer.write(buf)
+    pdf_bytes = buf.getvalue()
+
+    monkeypatch.setattr(browser_module, "validate_public_url", lambda _url: (True, ""))
+    monkeypatch.setattr(browser_module, "is_allowed_by_robots", lambda _url, _cache: True)
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        return httpx.Response(
+            200,
+            headers={"content-type": "application/pdf"},
+            content=pdf_bytes,
+            request=request,
+        )
+
+    transport = httpx.MockTransport(handler)
+    with httpx.Client(transport=transport) as mock_client:
+        page = fetch_pdf_page(
+            "https://example.org/docs/plastics.pdf",
+            http_client=mock_client,
+        )
+
+    assert page.success is True
+    assert page.is_pdf is True
+    assert page.url == "https://example.org/docs/plastics.pdf"
+    assert "polymers derived from petrochemicals" in page.pdf_text
+    assert page.pdf_metadata.get("author") == "Jane Researcher"
+
+    doc = extract_from_fetched_page(page)
+    assert doc.url == "https://example.org/docs/plastics.pdf"
+    assert doc.title == "Plastics Guide"
+    assert doc.author == "Jane Researcher"
+    assert "https://oecd.org/plastics" in doc.outbound_links
