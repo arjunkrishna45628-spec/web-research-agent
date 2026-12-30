@@ -1,0 +1,1215 @@
+{
+  "research_question": "tell me the uses of apples",
+  "max_search_queries": 4,
+  "max_search_results": 6,
+  "max_pages_to_fetch": 4,
+  "max_claims_per_doc": 3,
+  "max_total_claims": 6,
+  "max_retries": 1,
+  "retry_count": 1,
+  "research_objective": "To comprehensively catalog and analyze the diverse applications of apples across culinary, industrial, medicinal, and agricultural domains.",
+  "subtopics": [
+    "Culinary applications including fresh consumption, baking, preservation methods (jams, cider), and global culinary traditions.",
+    "Industrial and commercial uses such as apple cider vinegar production, pectin extraction for food processing, and apple-based spirits.",
+    "Medicinal and health-related benefits, including nutritional value, potential disease prevention properties, and traditional medicine uses.",
+    "Agricultural and ecological roles, such as orchard management, pollinator support, and the use of apple byproducts in animal feed or composting.",
+    "Economic significance and market trends, including global production statistics, trade dynamics, and value-added product markets.",
+    "Limitations and risks associated with apple consumption and use, such as pesticide residues, allergenic potential, and environmental impacts of large-scale orcharding."
+  ],
+  "search_queries": [
+    "apple pectin extraction industrial food processing uses",
+    "apple cider vinegar production commercial applications",
+    "apple byproducts animal feed composting agricultural",
+    "apple pesticide residues health risks consumption"
+  ],
+  "evidence_queries": [
+    "Apple pomace pectin source",
+    "Pectin food industry applications",
+    "Pectin pharmaceutical industry uses",
+    "Apple cider vinegar salad dressings",
+    "Apple cider vinegar marinades",
+    "Apple cider vinegar food preservative",
+    "apple pomace primary source pectin",
+    "pectin applications food industry",
+    "pectin pharmaceutical industry applications"
+  ],
+  "search_results": [
+    {
+      "title": "Influence of extraction methods and modification techniques ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0926669026017437",
+      "snippet": "Oct 1, 2026 · By linking extraction and modification processes with structural characteristics and resulting bioactivities, this review provides insights into the development of high-value pectin ingredients for sustainable food, nutraceuticals, and biobased applications.",
+      "source": "sciencedirect.com",
+      "query": "apple pectin extraction industrial food processing uses",
+      "normalized_url": "https://sciencedirect.com/science/article/pii/S0926669026017437"
+    },
+    {
+      "title": "New Sources of Pectin: Extraction, Processing, and Industrial ...",
+      "url": "https://www.intechopen.com/chapters/85664",
+      "snippet": "Jan 13, 2023 · Today, there is a growing demand for this type of hydrocolloid, where both the scientific and industrial fields have focused on using new sources of pectin and developing novel extraction methods. This chapter describes the chemical structure of pectin and its main chemical characteristics.",
+      "source": "intechopen.com",
+      "query": "apple pectin extraction industrial food processing uses",
+      "normalized_url": "https://intechopen.com/chapters/85664"
+    },
+    {
+      "title": "New Sources of Pectin: Extraction, Processing, and Industrial ...",
+      "url": "https://www.researchgate.net/publication/367304265_New_Sources_of_Pectin_Extraction_Processing_and_Industrial_Applications",
+      "snippet": "Jan 13, 2023 · Today, there is a growing demand for this type of hydrocolloid, where both the scientific and industrial fields have focused on using new sources of pectin and developing novel extraction...",
+      "source": "researchgate.net",
+      "query": "apple pectin extraction industrial food processing uses",
+      "normalized_url": "https://researchgate.net/publication/367304265_New_Sources_of_Pectin_Extraction_Processing_and_Industrial_Applications"
+    },
+    {
+      "title": "Apple cider vinegar - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Apple_cider_vinegar",
+      "snippet": "Apple cider vinegar, or cider vinegar, is a vinegar made from cider, [1] and used in salad dressings, marinades, vinaigrettes, food preservatives, and chutneys. [2]",
+      "source": "en.wikipedia.org",
+      "query": "apple cider vinegar production commercial applications",
+      "normalized_url": "https://en.wikipedia.org/wiki/Apple_cider_vinegar"
+    },
+    {
+      "title": "Comparative fermentation and quality profiling of apple cider ...",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2212429226024594",
+      "snippet": "The selected apple cider vinegar (ACV), produced from Red Delicious apple juice fermented using the Saccharomyces pastorianus -labelled yeast preparation (V3Y1), was evaluated over 180 days of ambient storage (Table 10).",
+      "source": "sciencedirect.com",
+      "query": "apple cider vinegar production commercial applications",
+      "normalized_url": "https://sciencedirect.com/science/article/pii/S2212429226024594"
+    },
+    {
+      "title": "Cultivar-Driven Variations in the Production of Apple Cider ...",
+      "url": "https://www.mdpi.com/2504-3900/105/1/33",
+      "snippet": "May 28, 2024 · Apple vinegar production emerges as a valuable strategy for valorizing apple raw materials, transforming them into a product with diverse applications, health benefits, and a positive impact on sustainability.",
+      "source": "mdpi.com",
+      "query": "apple cider vinegar production commercial applications",
+      "normalized_url": "https://mdpi.com/2504-3900/105/1/33"
+    }
+  ],
+  "extracted_documents": [
+    {
+      "url": "https://www.intechopen.com/chapters/85664",
+      "title": "New Sources of Pectin: Extraction, Processing, and Industrial Applications",
+      "source_domain": "intechopen.com",
+      "cleaned_text": "## Abstract\n\nOne of the most important polysaccharides in the vegetal kingdom is pectin. This class of natural polysaccharide is found primarily in citrus fruits and apple pomace. Pectin has been used in different sectors of the industry, among which the food, pharmaceutical, cosmetic, and paper industries stand out. Today, there is a growing demand for this type of hydrocolloid, where both the scientific and industrial fields have focused on using new sources of pectin and developing novel extraction methods. This chapter describes the chemical structure of pectin and its main chemical characteristics. Then, the conventional sources from which pectin is obtained are exposed as well as its main industrial applications. Subsequently, the physicochemical and functional properties of pectins obtained from unconventional sources are described and analyzed as well as the main technologies used for their extraction. Finally, the most recent advances in the role played by pectin in the industrial sector are described.\n\n### Keywords\n\n## Author Information\n\n- Stefani Cortés-Camargo Nanotechnology Department, Technological University of Zinacantepec, Zinacantepec, Estado de México, México\n\n#### Stefani Cortés-Camargo\n\n- Nanotechnology Department, Technological University of Zinacantepec, Zinacantepec, Estado de México, México\n\n- Angélica Román-Guerrero Biotechnology Department, Metropolitan Autonomous University-Iztapalapa, CDMX, México\n\n#### Angélica Román-Guerrero\n\n- Biotechnology Department, Metropolitan Autonomous University-Iztapalapa, CDMX, México\n\n- Erik Alpizar-Reyes Department of Civil and Environmental Engineering, LabMAT, Bio Bio University, Concepción, Chile\n\n#### Erik Alpizar-Reyes\n\n- Department of Civil and Environmental Engineering, LabMAT, Bio Bio University, Concepción, Chile\n\n- César Pérez-Alonso * Faculty of Chemistry, Department of Chemical Engineering, Autonomous Mexico State University, Toluca, Estado de México, México\n\n#### César Pérez-Alonso *\n\n- Faculty of Chemistry, Department of Chemical Engineering, Autonomous Mexico State University, Toluca, Estado de México, México\n\n*Address all correspondence to: cpereza@uaemex.mx\n\n## 1. Introduction\n\nPectin is considered one of the main polysaccharides found in plant sources; it participates in the constitution of cell walls of higher plants, impacting the physical and nutritional contribution of products of plant origin. Pectin is a globally recognized polysaccharide with great relevance in the global biopolymer market due to its inherent functional properties and vast applications in the food, pharmaceutical, and biomedical industries [ 1 ]. It is a macromolecule capable of forming flexible polymer chains that lead to forming hydrogel-type structures [ 2 ]. Its functional properties are associated with the extraction conditions and influenced by the source used. The primary sources of commercial pectin are citric fruits and apples; however, non-conventional sources have been investigated, such as agro-industrial sub-products and residues, pulps, husks, hulls, peels, Cactaceae, and vegetables, among others [ 3 ]. Furthermore, pectin has been functionalized through chemical or enzyme reactions that lead to changes and improvements in its physicochemical properties, such as molecular weight, degree of esterification (DE), and surface charge, which in turn contributes to the development of new functional or improved properties, along with new approaches and applications [ 4 ].\n\n## 2. Pectin structure\n\nPectin is a negatively charged branched heteropolysaccharide, composed of up to 17 different monosaccharides with more than 20 types of linkages [ 5 , 6 ]. This polysaccharide was first reported in 1825 by Braconnot and defined as a biopolymer rich in galacturonic acid (GalA; up to 65%) [ 7 ]. Although the precise structure of pectin has not yet been fully elucidated due to its complexity, three major polysaccharide domains are recognized; as shown in Figure 1 , the most abundant is based on a linear homopolymer of α-(1–4)-linked-D-galacturonic acid (GalpA, GalA) residues that can be methyl esterified at the C-6 position and to a lesser extent O-acetylated in C-2 and C-3; this domain is defined as homogalacturonan (HG) [ 5 , 7 ]. In the rhamnogalacturonan I (RG-I) domain, the rhamnose (Rhap, Rha) residues disrupt the HG structure to form a preferably ramified structure of pectin (20–35%) due to the presence of the repeating disaccharide [→4)-α-D-GalpA-(1→2)- α-L-Rhap-(1-]. Here, the GalA residues are not methyl esterified, and attachment of neutral sugar side chains [α-L-arabinose (Araf, Ara) and β-D-galactose (Galp, Gal)] to the C-4 positions of Rha residues can be suitable, leading to linear side chains (LC-A) when α(1→5)-L-Araf or linear type I (β(1→4)-L- Galp) or branched side chains (LC-B) when α(1→2,3)-L-Araf or branched type II β(1→3,6)-D-Galp and arabinogalactans. The branching design of the structure in RG-I depends on the pectin source, the extraction conditions, and the presence of other sugars such as xylose (D-Xyl), fucose (L-Fuc), and glucuronic acid (D-GlucA), among others [ 9 ]. The RG-II domain (1–8%) is constituted of around nine α(1→4)-linked GalpA units partially methyl esterified with four heteropolymer side chains attached, mainly composed of 11 monosaccharide residues, including apiose (D-Api), 2-O-methyl-L-fucose, 2-O-methyl-D-xylose. 3-C-carxy-5deoxy-L-xylose, 3-deoxy-D-manno-octulosonic acid (Kdo), and 3-deoxy-D-lyxoheptulosaric acid (D-Dha), which are linked with up to 22 glycoside bonds [ 10 , 11 ].\n\n#### Figure 1.\n\nThe schematic representation of the pectin structure contains the HG, RG-I, and RG-II domains. L-AcA: L-Aceric acid. Adapted from [ 8 ].\n\nSome investigations about the basic structure of pectin establish that although the pectin source may influence the structure diversity by partially modifying the chain conformation of the macromolecule, the RG-II region seemed to be well preserved among the different sources [ 12 ]. Moreover, pectins contain functional groups besides carbohydrate type, such as phenolic acids, methanol, acetic acid, and some amide groups. Methanol and acetic acid are relevant in the esterification of galacturonic acid residues for developing the inherent structure functionalities of pectin. The degree of methylation (DM) is a helpful tool for describing the structure of pectin and potential applications; high methoxy pectins (HM) contain more than 50% of carboxyl groups in methylated form, while those with lower content are defined as low methoxy pectins (LM). Most common native pectins are characterized by being methyl esterified. Likewise, acetylation in pectins rarely occurs in native pectins. The degree of acetylation (DA) in pectins is defined as the percentage of galacturonosyl residues that can be acetylated per unit of monosaccharide. DA can be larger than 100% and is usually found in the branched RG regions. In pectins from citrus and apple, the acetyl groups in the HG region are present in low content, rather than in pectins from sugar beet and potato, where higher amounts have been found [ 13 , 14 ]. Amidation of pectins does not occur naturally; instead, it is induced chemically or enzymatically to improve the functional properties such as solubility in water, gelling, and rheological properties through modifying some non-esterified carboxyl groups into amide groups by using various amino compounds [ 15 , 16 , 17 ].\n\n## 3. Conventional sources of pectin and their applications\n\nCommercial pectin is generally obtained from citrus peels (25% dry matter) and apple pomace (15–18% dry matter), their processing subproducts, and sugar beet pulp (25% dry matter) [ 18 ]. The most significant part of commercial pectins includes 85.5% from citrus peels, 14% from apple pomace, and ~ 0.5% from sugar beet pulp [ 19 ]. Industrial processes for the extraction of pectin are based on the thermal hydrolysis of the citric peels (mainly from orange, lemon, and lime), apple pomace, and sugar beet pulp by using hot mineral acids like HCl, H 2 SO 4 , or HNO 3 (~pH 1.5) at ~85°C [ 20 ], where the control of the extraction conditions is of great relevance for minimizing the de-esterification and depolymerization of the polysaccharide and improving the functional properties of pectins as gelling, fiber enrichment, stabilizer, texture, and rheology control agent [ 21 ]. Notably, these pectin extraction processes generate large amounts of acidic industrial wastes and high energy consumption [ 22 ]. Hence, recent investigations have explored the use of more green technologies to overcome these environmental issues and enhance yield extraction [ 23 ]. Table 1 shows some physicochemical properties of pectins obtained from conventional sources using different extraction procedures.\n\n### Table 1.\n\nPhysicochemical properties of some pectin extracted from conventional sources.\n\nDepending on the variety of pomace.\n\nHHP: High hydrostatic pressure; MW: Molecular weight; η int : Intrinsic viscosity; USE: Ultrasound-assisted extraction; WHC: Water holding capacity; OHC: Oil holding capacity.\n\nPectin is widely used in the food industry as an excellent thickener agent for producing jellies and jams, a pH stabilizer in dairy products and low-calorie products, and an emulsifier in pharmaceutics for the design of drugs to treat gastrointestinal disorders, blood cholesterol reduction, and cancer treatment as well as good former of edible films and coatings, foams, and paper substitutes [ 17 , 24 ]. Because of the functional properties of pectins, both LM and HM, many applications in food, industrial, and pharmaceutic sectors can be considered ( Figure 2 ).\n\n#### Figure 2.\n\nPrincipal applications of commercial pectin in food, packaging, and pharmaceutical industries [ 17 ].\n\nMost commercial pectins are facilitated to dissolution when a dextrose content is present. An additional pectin classification is based on its gelling capacity, which is relevant in product processing and preservation. Pectins are classified as rapid-set pectin, when gels are formed, preferably at high temperatures, generally used for jams because it reduces the possibility that the fruit rises to the surface before the pectin gel is set, and slow-set pectin, which is preferred in jellies because it allows handling the product before the gel setting without damaging the texture and firmness of the product [ 25 ].\n\nDespite the presence of extensive contents of pectin polysaccharide in fruit subproducts, like citrus peels, apple pomace, or sugar beet pulp, it is not the most critical parameter to define a lucrative extraction and the best functional properties for this functional agent [ 17 ]; the exploration of novel sources of pectins is raising the attention of scientists and technologists.\n\n## 4. Vegetable sources of pectin\n\nNew sources of pectin that are receiving significant interest in the scientific field are those obtained from different kinds of vegetables, such as pumpkin, eggplant, chayote, and Opuntia ficus indica cladodes.\n\nSeveral studies have been conducted on the extraction of pumpkin pectin using different extraction methods, such as the chemical acid treatment (0.1 M HCl) or enzymatic extraction, where the last has given much higher yields than the acid extraction [ 26 ]. Pumpkin pectin fraction A was obtained from raw pumpkin with an enzyme preparation of cellulase and α-amylase. Pumpkin pectin fraction B was obtained by treating the solution of fraction A with pronase to reduce the protein content. The pumpkin pectin fractions A and B yielded 10.03 and 8.08 g/100 g, respectively.\n\nThe DE values of about 47% for pumpkin pectin fractions A and B were not significantly different, while the GalA contents represent 75.02 and 78.22 g/100 g, respectively. This finding indicated that both fractions are mainly composed of HG [ 27 ]. Small amounts (about 10 g/100 g) of six different neutral sugars were found in both pectin fractions, including rhamnose, arabinose, galactose, glucose, xylose, and mannose.\n\nFT-IR and 1D NMR analyses revealed that the pumpkin pectin backbone is mainly composed of 1,4-D galacturonic acid, in which a considerable portion of galacturonic acid residues is present as methyl esters, and L-rhamnose is involved in the linear region of the backbone through α-1,2 linkages. The emulsifying capacity and stability of pumpkin pectin fraction A were 63.7 and 58.3%, respectively. At the same time, both properties were not detected in pumpkin pectin fraction B . Pectin fraction A exhibited emulsifying properties in the water–oil mixture, evidencing the presence of hydrophobic protein components in the pectin structure. In contrast, protein removal in fraction B resulted in a loss of emulsifying properties [ 26 ]. Therefore, pumpkin pectin could be used as an emulsifying agent in the preparation of oil-in-water emulsions for the beverage industry as long as residual hydrophobic protein components are not removed.\n\nEggplant fruit ( Solanum melongena L.), a popular vegetable with an elongated oval shape and dark purple peels, grows worldwide, especially in tropical and subtropic regions. Under optimal extraction conditions by the ultrasound-assisted extraction method (UAE) (ultrasound power of 50 W, irradiation time of 30 min, and pH of 1.5), the pectin extracted from the peels of this vegetable (EPP) indicated that the EPP had a high GalA content (66.08 g/100 g) [ 28 ]. Considering the Food and Agriculture Organization (FAO) and European Union recommendations, the GalA content of pectin used as a food additive or pharmaceutical purpose should not be lower than 65 g/100 g pectin. This pectin had a high DE (61.22%) and was categorized as HM pectin (DE > 50%). EPP had a protein content of 2.53 g/100 g, which can be attributed to the difference in raw materials and extraction techniques. However, FAO suggests that the protein content of pectin should not be higher than 15.6 g/100 g [ 24 ]. In addition, EPP showed good values in functional features such as water-holding capacity (WHC) and oil-holding capacity (OHC). Under the optimal extraction conditions, EPP exhibited a WHC of 6.22 ± 0.21 g water per g EPP, while the OHC was 2.12 ± 0.15 g oil per g EPP. The emulsifying activity (EA) and emulsifying stability (ES) of EPP were evaluated, EA was about 56.16%, and the highest emulsion stability was 96.36 ± 0.80 at 4°C. EPP also exhibited antioxidant activity, determined by the DPPH radical scavenging method, reaching a highest antioxidant activity at a concentration of 50 mg/mL (94%), which was still lower than the antioxidant activity performed by the ascorbic acid, with an IC 50 value of 1.39 mg/mL; this activity is due to the higher total phenolic content (TPC = 96.81 ± 2.18 mg GAEa/g pectin) associated to the EPP. The GalA content of the extracted pectin can be also effective in the antioxidant activity due to active portions in its structure [ 29 ].\n\nChayote is one of the most cultivated vegetables in the world. The major producing countries are Mexico, Brazil, and China [ 30 ]. The UAE method has been used to extract chayote pectin (PEUO) [ 31 ]. Using a liquid/solid ratio of 50 mL/g, a temperature of 70°C, and an ultrasonic time of 40 min as optimal extraction conditions. The yield was around 6.19%. Under these extraction conditions, PEUO exhibited a low DE (17.6%), indicating that the chayote pectin could be considered as LM pectin. This property could be attributed to the harsh extraction conditions that would promote the de-esterification of polygalacturonic chains. The GalA content in PEUO accounted for 57.25%. To our knowledge, the ripeness, blanching, ultrasound, and other effects may influence the GalA content in the extracted pectin [ 31 ], besides the contribution to improve the depolymerization of polysaccharides, releasing the water-soluble pectin from the plant tissue [ 32 ]. The molecular weight in pectins significantly affects the emulsification, rheology, and their colloid stability. In this sense, the weight-average molecular weight and number-average molecular weight of PEUO were 2.47 × 10 6 g/mol and 1.29 × 10 6 g/mol, respectively, and the polydispersity index was 1.91. Polydispersity index higher than 1 suggests that PEUO extracted by UAE represents a heterogeneous natural polysaccharide with a broad range of polymer size distribution [ 31 ]. The monosaccharide composition of PEUO indicated the presence of five monosaccharides, where glucose (Glu) represents the most abundant monosaccharide (90.6%), followed by Gal (8%), D-Xyl (0.6%), Ara (0.6%), and Rha (0.2%). Besides, the content of Gal was significantly higher than that of Ara, indicating that the RG-I region may have been highly branched with galactan or arabinogalactan. Rheological properties of PEUO aqueous dispersions (<5%wt.) exhibited a non-Newtonian behavior [ 31 ]. Other functional properties like WHC and OHC for PEUO showed suitable values for both WHC (3.14 ± 0.42 g water/g PEUO) and OHC (3.73 ± 0.30 g oil/g PEUO). High WHC in PEUO makes it suitable as a food industry thickener. EA and ES were determined at 4°C and 25°C. The ES for PEUO emulsions were 88.36 ± 5.63% and 81.28 ± 4.82% after 1 day, and these values changed after 30 days to 85.33 ± 4.16% and 77.59 ± 5.19%, respectively. The lower temperature (4°C) was presumably more suitable for storing the PEUO emulsion. These results provide further evidence that chayote pectin may have great potential to be applied as an emulsifier and stabilizer in the food industry [ 31 , 33 ]. Regarding the antioxidant activity of PEUO, it was higher when compared to pectin extracted from apples. Due to its techno-functional properties, PEUO may be used as a gelling agent and preservative in jam production or as a viscosity enhancer in beverages.",
+      "paragraphs": [
+        "## Abstract",
+        "One of the most important polysaccharides in the vegetal kingdom is pectin. This class of natural polysaccharide is found primarily in citrus fruits and apple pomace. Pectin has been used in different sectors of the industry, among which the food, pharmaceutical, cosmetic, and paper industries stand out. Today, there is a growing demand for this type of hydrocolloid, where both the scientific and industrial fields have focused on using new sources of pectin and developing novel extraction methods. This chapter describes the chemical structure of pectin and its main chemical characteristics. Then, the conventional sources from which pectin is obtained are exposed as well as its main industrial applications. Subsequently, the physicochemical and functional properties of pectins obtained from unconventional sources are described and analyzed as well as the main technologies used for their extraction. Finally, the most recent advances in the role played by pectin in the industrial sector are described.",
+        "### Keywords",
+        "## Author Information",
+        "- Stefani Cortés-Camargo Nanotechnology Department, Technological University of Zinacantepec, Zinacantepec, Estado de México, México",
+        "#### Stefani Cortés-Camargo",
+        "- Nanotechnology Department, Technological University of Zinacantepec, Zinacantepec, Estado de México, México",
+        "- Angélica Román-Guerrero Biotechnology Department, Metropolitan Autonomous University-Iztapalapa, CDMX, México",
+        "#### Angélica Román-Guerrero",
+        "- Biotechnology Department, Metropolitan Autonomous University-Iztapalapa, CDMX, México",
+        "- Erik Alpizar-Reyes Department of Civil and Environmental Engineering, LabMAT, Bio Bio University, Concepción, Chile",
+        "#### Erik Alpizar-Reyes",
+        "- Department of Civil and Environmental Engineering, LabMAT, Bio Bio University, Concepción, Chile",
+        "- César Pérez-Alonso * Faculty of Chemistry, Department of Chemical Engineering, Autonomous Mexico State University, Toluca, Estado de México, México",
+        "#### César Pérez-Alonso *",
+        "- Faculty of Chemistry, Department of Chemical Engineering, Autonomous Mexico State University, Toluca, Estado de México, México",
+        "*Address all correspondence to: cpereza@uaemex.mx",
+        "## 1. Introduction",
+        "Pectin is considered one of the main polysaccharides found in plant sources; it participates in the constitution of cell walls of higher plants, impacting the physical and nutritional contribution of products of plant origin. Pectin is a globally recognized polysaccharide with great relevance in the global biopolymer market due to its inherent functional properties and vast applications in the food, pharmaceutical, and biomedical industries [ 1 ]. It is a macromolecule capable of forming flexible polymer chains that lead to forming hydrogel-type structures [ 2 ]. Its functional properties are associated with the extraction conditions and influenced by the source used. The primary sources of commercial pectin are citric fruits and apples; however, non-conventional sources have been investigated, such as agro-industrial sub-products and residues, pulps, husks, hulls, peels, Cactaceae, and vegetables, among others [ 3 ]. Furthermore, pectin has been functionalized through chemical or enzyme reactions that lead to changes and improvements in its physicochemical properties, such as molecular weight, degree of esterification (DE), and surface charge, which in turn contributes to the development of new functional or improved properties, along with new approaches and applications [ 4 ].",
+        "## 2. Pectin structure",
+        "Pectin is a negatively charged branched heteropolysaccharide, composed of up to 17 different monosaccharides with more than 20 types of linkages [ 5 , 6 ]. This polysaccharide was first reported in 1825 by Braconnot and defined as a biopolymer rich in galacturonic acid (GalA; up to 65%) [ 7 ]. Although the precise structure of pectin has not yet been fully elucidated due to its complexity, three major polysaccharide domains are recognized; as shown in Figure 1 , the most abundant is based on a linear homopolymer of α-(1–4)-linked-D-galacturonic acid (GalpA, GalA) residues that can be methyl esterified at the C-6 position and to a lesser extent O-acetylated in C-2 and C-3; this domain is defined as homogalacturonan (HG) [ 5 , 7 ]. In the rhamnogalacturonan I (RG-I) domain, the rhamnose (Rhap, Rha) residues disrupt the HG structure to form a preferably ramified structure of pectin (20–35%) due to the presence of the repeating disaccharide [→4)-α-D-GalpA-(1→2)- α-L-Rhap-(1-]. Here, the GalA residues are not methyl esterified, and attachment of neutral sugar side chains [α-L-arabinose (Araf, Ara) and β-D-galactose (Galp, Gal)] to the C-4 positions of Rha residues can be suitable, leading to linear side chains (LC-A) when α(1→5)-L-Araf or linear type I (β(1→4)-L- Galp) or branched side chains (LC-B) when α(1→2,3)-L-Araf or branched type II β(1→3,6)-D-Galp and arabinogalactans. The branching design of the structure in RG-I depends on the pectin source, the extraction conditions, and the presence of other sugars such as xylose (D-Xyl), fucose (L-Fuc), and glucuronic acid (D-GlucA), among others [ 9 ]. The RG-II domain (1–8%) is constituted of around nine α(1→4)-linked GalpA units partially methyl esterified with four heteropolymer side chains attached, mainly composed of 11 monosaccharide residues, including apiose (D-Api), 2-O-methyl-L-fucose, 2-O-methyl-D-xylose. 3-C-carxy-5deoxy-L-xylose, 3-deoxy-D-manno-octulosonic acid (Kdo), and 3-deoxy-D-lyxoheptulosaric acid (D-Dha), which are linked with up to 22 glycoside bonds [ 10 , 11 ].",
+        "#### Figure 1.",
+        "The schematic representation of the pectin structure contains the HG, RG-I, and RG-II domains. L-AcA: L-Aceric acid. Adapted from [ 8 ].",
+        "Some investigations about the basic structure of pectin establish that although the pectin source may influence the structure diversity by partially modifying the chain conformation of the macromolecule, the RG-II region seemed to be well preserved among the different sources [ 12 ]. Moreover, pectins contain functional groups besides carbohydrate type, such as phenolic acids, methanol, acetic acid, and some amide groups. Methanol and acetic acid are relevant in the esterification of galacturonic acid residues for developing the inherent structure functionalities of pectin. The degree of methylation (DM) is a helpful tool for describing the structure of pectin and potential applications; high methoxy pectins (HM) contain more than 50% of carboxyl groups in methylated form, while those with lower content are defined as low methoxy pectins (LM). Most common native pectins are characterized by being methyl esterified. Likewise, acetylation in pectins rarely occurs in native pectins. The degree of acetylation (DA) in pectins is defined as the percentage of galacturonosyl residues that can be acetylated per unit of monosaccharide. DA can be larger than 100% and is usually found in the branched RG regions. In pectins from citrus and apple, the acetyl groups in the HG region are present in low content, rather than in pectins from sugar beet and potato, where higher amounts have been found [ 13 , 14 ]. Amidation of pectins does not occur naturally; instead, it is induced chemically or enzymatically to improve the functional properties such as solubility in water, gelling, and rheological properties through modifying some non-esterified carboxyl groups into amide groups by using various amino compounds [ 15 , 16 , 17 ].",
+        "## 3. Conventional sources of pectin and their applications",
+        "Commercial pectin is generally obtained from citrus peels (25% dry matter) and apple pomace (15–18% dry matter), their processing subproducts, and sugar beet pulp (25% dry matter) [ 18 ]. The most significant part of commercial pectins includes 85.5% from citrus peels, 14% from apple pomace, and ~ 0.5% from sugar beet pulp [ 19 ]. Industrial processes for the extraction of pectin are based on the thermal hydrolysis of the citric peels (mainly from orange, lemon, and lime), apple pomace, and sugar beet pulp by using hot mineral acids like HCl, H 2 SO 4 , or HNO 3 (~pH 1.5) at ~85°C [ 20 ], where the control of the extraction conditions is of great relevance for minimizing the de-esterification and depolymerization of the polysaccharide and improving the functional properties of pectins as gelling, fiber enrichment, stabilizer, texture, and rheology control agent [ 21 ]. Notably, these pectin extraction processes generate large amounts of acidic industrial wastes and high energy consumption [ 22 ]. Hence, recent investigations have explored the use of more green technologies to overcome these environmental issues and enhance yield extraction [ 23 ]. Table 1 shows some physicochemical properties of pectins obtained from conventional sources using different extraction procedures.",
+        "### Table 1.",
+        "Physicochemical properties of some pectin extracted from conventional sources.",
+        "Depending on the variety of pomace.",
+        "HHP: High hydrostatic pressure; MW: Molecular weight; η int : Intrinsic viscosity; USE: Ultrasound-assisted extraction; WHC: Water holding capacity; OHC: Oil holding capacity.",
+        "Pectin is widely used in the food industry as an excellent thickener agent for producing jellies and jams, a pH stabilizer in dairy products and low-calorie products, and an emulsifier in pharmaceutics for the design of drugs to treat gastrointestinal disorders, blood cholesterol reduction, and cancer treatment as well as good former of edible films and coatings, foams, and paper substitutes [ 17 , 24 ]. Because of the functional properties of pectins, both LM and HM, many applications in food, industrial, and pharmaceutic sectors can be considered ( Figure 2 ).",
+        "#### Figure 2.",
+        "Principal applications of commercial pectin in food, packaging, and pharmaceutical industries [ 17 ].",
+        "Most commercial pectins are facilitated to dissolution when a dextrose content is present. An additional pectin classification is based on its gelling capacity, which is relevant in product processing and preservation. Pectins are classified as rapid-set pectin, when gels are formed, preferably at high temperatures, generally used for jams because it reduces the possibility that the fruit rises to the surface before the pectin gel is set, and slow-set pectin, which is preferred in jellies because it allows handling the product before the gel setting without damaging the texture and firmness of the product [ 25 ].",
+        "Despite the presence of extensive contents of pectin polysaccharide in fruit subproducts, like citrus peels, apple pomace, or sugar beet pulp, it is not the most critical parameter to define a lucrative extraction and the best functional properties for this functional agent [ 17 ]; the exploration of novel sources of pectins is raising the attention of scientists and technologists.",
+        "## 4. Vegetable sources of pectin",
+        "New sources of pectin that are receiving significant interest in the scientific field are those obtained from different kinds of vegetables, such as pumpkin, eggplant, chayote, and Opuntia ficus indica cladodes.",
+        "Several studies have been conducted on the extraction of pumpkin pectin using different extraction methods, such as the chemical acid treatment (0.1 M HCl) or enzymatic extraction, where the last has given much higher yields than the acid extraction [ 26 ]. Pumpkin pectin fraction A was obtained from raw pumpkin with an enzyme preparation of cellulase and α-amylase. Pumpkin pectin fraction B was obtained by treating the solution of fraction A with pronase to reduce the protein content. The pumpkin pectin fractions A and B yielded 10.03 and 8.08 g/100 g, respectively.",
+        "The DE values of about 47% for pumpkin pectin fractions A and B were not significantly different, while the GalA contents represent 75.02 and 78.22 g/100 g, respectively. This finding indicated that both fractions are mainly composed of HG [ 27 ]. Small amounts (about 10 g/100 g) of six different neutral sugars were found in both pectin fractions, including rhamnose, arabinose, galactose, glucose, xylose, and mannose.",
+        "FT-IR and 1D NMR analyses revealed that the pumpkin pectin backbone is mainly composed of 1,4-D galacturonic acid, in which a considerable portion of galacturonic acid residues is present as methyl esters, and L-rhamnose is involved in the linear region of the backbone through α-1,2 linkages. The emulsifying capacity and stability of pumpkin pectin fraction A were 63.7 and 58.3%, respectively. At the same time, both properties were not detected in pumpkin pectin fraction B . Pectin fraction A exhibited emulsifying properties in the water–oil mixture, evidencing the presence of hydrophobic protein components in the pectin structure. In contrast, protein removal in fraction B resulted in a loss of emulsifying properties [ 26 ]. Therefore, pumpkin pectin could be used as an emulsifying agent in the preparation of oil-in-water emulsions for the beverage industry as long as residual hydrophobic protein components are not removed.",
+        "Eggplant fruit ( Solanum melongena L.), a popular vegetable with an elongated oval shape and dark purple peels, grows worldwide, especially in tropical and subtropic regions. Under optimal extraction conditions by the ultrasound-assisted extraction method (UAE) (ultrasound power of 50 W, irradiation time of 30 min, and pH of 1.5), the pectin extracted from the peels of this vegetable (EPP) indicated that the EPP had a high GalA content (66.08 g/100 g) [ 28 ]. Considering the Food and Agriculture Organization (FAO) and European Union recommendations, the GalA content of pectin used as a food additive or pharmaceutical purpose should not be lower than 65 g/100 g pectin. This pectin had a high DE (61.22%) and was categorized as HM pectin (DE > 50%). EPP had a protein content of 2.53 g/100 g, which can be attributed to the difference in raw materials and extraction techniques. However, FAO suggests that the protein content of pectin should not be higher than 15.6 g/100 g [ 24 ]. In addition, EPP showed good values in functional features such as water-holding capacity (WHC) and oil-holding capacity (OHC). Under the optimal extraction conditions, EPP exhibited a WHC of 6.22 ± 0.21 g water per g EPP, while the OHC was 2.12 ± 0.15 g oil per g EPP. The emulsifying activity (EA) and emulsifying stability (ES) of EPP were evaluated, EA was about 56.16%, and the highest emulsion stability was 96.36 ± 0.80 at 4°C. EPP also exhibited antioxidant activity, determined by the DPPH radical scavenging method, reaching a highest antioxidant activity at a concentration of 50 mg/mL (94%), which was still lower than the antioxidant activity performed by the ascorbic acid, with an IC 50 value of 1.39 mg/mL; this activity is due to the higher total phenolic content (TPC = 96.81 ± 2.18 mg GAEa/g pectin) associated to the EPP. The GalA content of the extracted pectin can be also effective in the antioxidant activity due to active portions in its structure [ 29 ].",
+        "Chayote is one of the most cultivated vegetables in the world. The major producing countries are Mexico, Brazil, and China [ 30 ]. The UAE method has been used to extract chayote pectin (PEUO) [ 31 ]. Using a liquid/solid ratio of 50 mL/g, a temperature of 70°C, and an ultrasonic time of 40 min as optimal extraction conditions. The yield was around 6.19%. Under these extraction conditions, PEUO exhibited a low DE (17.6%), indicating that the chayote pectin could be considered as LM pectin. This property could be attributed to the harsh extraction conditions that would promote the de-esterification of polygalacturonic chains. The GalA content in PEUO accounted for 57.25%. To our knowledge, the ripeness, blanching, ultrasound, and other effects may influence the GalA content in the extracted pectin [ 31 ], besides the contribution to improve the depolymerization of polysaccharides, releasing the water-soluble pectin from the plant tissue [ 32 ]. The molecular weight in pectins significantly affects the emulsification, rheology, and their colloid stability. In this sense, the weight-average molecular weight and number-average molecular weight of PEUO were 2.47 × 10 6 g/mol and 1.29 × 10 6 g/mol, respectively, and the polydispersity index was 1.91. Polydispersity index higher than 1 suggests that PEUO extracted by UAE represents a heterogeneous natural polysaccharide with a broad range of polymer size distribution [ 31 ]. The monosaccharide composition of PEUO indicated the presence of five monosaccharides, where glucose (Glu) represents the most abundant monosaccharide (90.6%), followed by Gal (8%), D-Xyl (0.6%), Ara (0.6%), and Rha (0.2%). Besides, the content of Gal was significantly higher than that of Ara, indicating that the RG-I region may have been highly branched with galactan or arabinogalactan. Rheological properties of PEUO aqueous dispersions (<5%wt.) exhibited a non-Newtonian behavior [ 31 ]. Other functional properties like WHC and OHC for PEUO showed suitable values for both WHC (3.14 ± 0.42 g water/g PEUO) and OHC (3.73 ± 0.30 g oil/g PEUO). High WHC in PEUO makes it suitable as a food industry thickener. EA and ES were determined at 4°C and 25°C. The ES for PEUO emulsions were 88.36 ± 5.63% and 81.28 ± 4.82% after 1 day, and these values changed after 30 days to 85.33 ± 4.16% and 77.59 ± 5.19%, respectively. The lower temperature (4°C) was presumably more suitable for storing the PEUO emulsion. These results provide further evidence that chayote pectin may have great potential to be applied as an emulsifier and stabilizer in the food industry [ 31 , 33 ]. Regarding the antioxidant activity of PEUO, it was higher when compared to pectin extracted from apples. Due to its techno-functional properties, PEUO may be used as a gelling agent and preservative in jam production or as a viscosity enhancer in beverages."
+      ],
+      "word_count": 2745,
+      "is_empty": false,
+      "author": "Stefani Cortés-Camargo",
+      "publisher": "IntechOpen",
+      "published_date": "2023-01-13",
+      "fetched_at": "2026-12-30T07:12:57.474793+00:00",
+      "outbound_links": [
+        "https://ehealthcaresolutions.com/contact-us/"
+      ],
+      "citation_count": 1,
+      "has_editorial_signals": true,
+      "editorial_notes": [
+        "Mentions 'peer-reviewed'"
+      ],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Apple_cider_vinegar",
+      "title": "Apple cider vinegar - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "cleaned_text": "# Apple cider vinegar\n\nApple cider vinegar , or cider vinegar , is a vinegar made from cider , [ 1 ] and used in salad dressings, marinades , vinaigrettes , food preservatives , and chutneys . [ 2 ] First, apples are crushed [ 3 ] and pressed for juice. [ 4 ] The apple juice is then fermented by yeast which converts the sugars in the juice to ethanol . In a second fermentation step, the ethanol is converted into acetic acid by acetic acid-forming bacteria ( Acetobacter species), yielding cider vinegar. [ 2 ] The acetic acid, together with the malic acid naturally present in apple juice, contribute to the sour taste of this vinegar. [ 1 ]\n\nThere is no high-quality clinical evidence that regular consumption of apple cider vinegar helps to maintain or lose body weight , [ 5 ] or is effective to manage blood glucose and lipid levels. [ 2 ]\n\n## History\n\nVinegar has historically been made with whatever sort of foods are available, and vinegars using fruits commonly available in the North Atlantic became popular in the early nineteenth century. [ 6 ] One 1810 cookbook includes recipes for apple cider vinegar, gooseberry vinegar, and raisin vinegar. [ 7 ]\n\n## Production\n\nApples are washed, crushed, and pressed to extract the juice. [ 2 ] [ 8 ] Autochthonous or inoculated yeasts , mainly Saccharomyces cerevisiae , initiate alcoholic fermentation , converting the sugars in the juice into ethanol and producing apple cider . The apple cider is then inoculated with either a pure culture of acetic acid bacteria or a proportion of 'mother vinegar' , resulting in a secondary acetic fermentation which then converts the ethanol in the cider to acetic acid , yielding apple cider vinegar. [ 1 ] [ 2 ] [ 8 ] The \"mother\" is a cellulose-rich biofilm of acetic bacteria that may remain in unfiltered vinegar. [ 9 ]\n\n## Nutrition\n\nApple cider vinegar is 94% water and 5% acetic acid with 1% carbohydrates and no fat or protein . In a 100 gram reference amount, it provides 90 kilojoules (22 kcal) of energy, with negligible content of micronutrients . [ 12 ]\n\n## Health effects\n\nEvidence for apple cider vinegar having any health effect is poor, such as for weight loss , glycemic control or skin infections . [ 2 ] [ 1 ] [ 13 ] Its use is not recommended for any therapy in medical guidelines of major public health organizations or regulatory agencies . [ 14 ]\n\n## Safety concerns\n\nModerate consumption of apple cider vinegar is safe, particularly if it is diluted, and the chance of side effects when it is consumed as directed and in the recommended amounts appears to be low. [ 13 ] Reported adverse effects include esophageal damage due to incomplete swallowing of apple cider vinegar tablets, tooth enamel damage due to swallowing excessive quantities of apple cider vinegar, and increased frequency of burping , flatulence , and bowel movements . Consumption of vinegar can increase dentin hypersensitivity . [ 13 ] Irritation and redness are common when the eyes come into contact with vinegar, and corneal injury can occur. [ 14 ] Using vinegar as a topical medication , ear cleaning solution, or eye wash is hazardous. [ 14 ] Although small amounts of apple cider vinegar may be used as a food flavoring , [ 14 ] it may be unsafe for use by pregnant and breastfeeding women and by children. [ 1 ] Different commercial brands of apple cider vinegar were found to have inconsistent acid levels, with some contaminated by molds and yeast . [ 2 ]\n\nIf used as a homemade cleaning agent , apple cider vinegar, like any kind of vinegar, should not be mixed with chlorine bleach , the combination of which may release chlorine gas and irritate airways, eyes, nose and throat. [ 14 ]\n\nPeople with allergies to apples may experience allergic reactions to apple cider vinegar. [ 2 ] Topical use of apple cider vinegar to treat skin diseases may cause burns. [ 2 ] The use of apple cider vinegar may cause untoward interactions with prescription drugs , such as insulin or diuretics . [ 5 ]\n\n## See also\n\n- United States v. Ninety-Five Barrels Alleged Apple Cider Vinegar\n\n## References\n\n- 1 2 3 4 5 Ulbricht CE, ed. (2010). \"Apple Cider Vinegar\" . Natural Standard Herb & Supplement Guide: An Evidence-Based Reference (1st ed.). Elsevier. p. 59. ISBN 978-0-323-07295-3 .\n\n- 1 2 3 4 5 6 7 8 9 \"Apple cider vinegar\" . Drugs.com. 29 May 2018 . Retrieved 29 August 2019 .\n\n- ↑ Oehler, Nellie (18 August 2020). \"Preserving foods: Fruit juice and apple cider\" . Family & Community Health .\n\n- ↑ \"Minn. R. agency 105, ch. 1550, pt. 1550.0630 - VINEGAR\" . LII / Legal Information Institute . Retrieved 30 June 2026 .\n\n- 1 2 Katherine Zeratsky (16 May 2018). \"Apple cider vinegar\" . Mayo Clinic . Retrieved 29 August 2019 .\n\n- ↑ Clutton, Angela (2019). The Vinegar Cupboard . Bloomsbury Publishing. p. 54. ISBN 978-1-4729-5809-9 .\n\n- ↑ Copley, Esther (1810). The Cook's Complete Guide on the Principles of Frugality, Comfort, and Elegance: Including the Art of Carving, and the Most Approved Method of Setting-out a Table ... Instructions for Preserving Health and Attaining Old Age ... Rules for Cultivating a Garden and Numerous Useful Miscellaneous Receipts . George Virtue. p. 544.\n\n- 1 2 Downing, DL (1989). Processed apple products . New York: Van Nostrand Reinhold.\n\n- ↑ Clutton, Angela (7 March 2019). The Vinegar Cupboard: Winner of the Fortnum & Mason Debut Cookery Book Award . Bloomsbury Publishing. p. 138. ISBN 978-1-4729-5810-5 . Retrieved 26 August 2026 .\n\n- ↑ United States Food and Drug Administration (2024). \"Daily Value on the Nutrition and Supplement Facts Labels\" . FDA . Archived from the original on 27 March 2024 . Retrieved 28 March 2024 .\n\n- ↑ \"TABLE 4-7 Comparison of Potassium Adequate Intakes Established in This Report to Potassium Adequate Intakes Established in the 2005 DRI Report\" . p. 120. In: Stallings, Virginia A.; Harrison, Meghan; Oria, Maria, eds. (2019). \"Potassium: Dietary Reference Intakes for Adequacy\". Dietary Reference Intakes for Sodium and Potassium . pp. 101– 124. doi : 10.17226/25353 . ISBN 978-0-309-48834-1 . PMID 30844154 . NCBI NBK545428 .\n\n- ↑ \"Vinegar, cider (FDC ID 173469): nutrient contents per 100 ml\" . FoodData Central, US Department of Agriculture. 1 April 2019. Archived from the original on 3 April 2019 . Retrieved 4 November 2019 .\n\n- 1 2 3 Launholt TL, Kristiansen CB, Hjorth P (September 2020). \"Safety and side effects of apple vinegar intake and its effect on metabolic parameters and body weight: a systematic review\". European Journal of Nutrition (Systematic review). 59 (6): 2273– 2289. doi : 10.1007/s00394-020-02214-3 . PMID 32170375 . S2CID 212681609 .\n\n- 1 2 3 4 5 Mary Elizabeth May (2017). \"Vinegar: Not Just for Salad\" . National Capital Poison Center, Washington, DC . Retrieved 1 March 2017 .\n\n## External links\n\n- Dunning, Brian (28 January 2020). \"Skeptoid #712: Apple Cider Vinegar Woo\" . Skeptoid .\n\n- Acetic acid (vinegar essence)\n\n- Balsamic vinegar Traditional balsamic vinegar\n\n- Traditional balsamic vinegar\n\n- Rice vinegar Zhenjiang vinegar\n\n- Alcoholic Ciderkin Ice cider Scrumpy\n\n- United Kingdom List of producers\n\n- United States List of producers\n\n- Cider house Sagardotegi\n\n- Cheese Alfredo Caruso Cheddar Cheez Whiz Fondue Mornay Nacho cheese\n\n- Mayonnaise Kewpie Kielecki Miracle Whip\n\n- Garlic chive flower sauce\n\n- Chutney Green mango chutney\n\n- Relish Chicago-style relish\n\n- Watermelon rind preserves\n\n- Yeast extract Marmite Vegemite\n\n- Halford Leicestershire Table Sauce\n\n- Soy sauce Soup soy sauce Sweet soy sauce Toyomansi\n\n- Worcestershire sauce Tonkatsu sauce\n\n- Salsa Pico de gallo Salsa criolla\n\n- Balsamic Balsamic vinegar of Modena\n\n- Balsamic vinegar of Modena\n\n- Accompaniments to French fries\n\n- Salt and pepper shakers\n\n- Articles with short description\n\n- Short description is different from Wikidata\n\n- Use dmy dates from October 2020",
+      "paragraphs": [
+        "# Apple cider vinegar",
+        "Apple cider vinegar , or cider vinegar , is a vinegar made from cider , [ 1 ] and used in salad dressings, marinades , vinaigrettes , food preservatives , and chutneys . [ 2 ] First, apples are crushed [ 3 ] and pressed for juice. [ 4 ] The apple juice is then fermented by yeast which converts the sugars in the juice to ethanol . In a second fermentation step, the ethanol is converted into acetic acid by acetic acid-forming bacteria ( Acetobacter species), yielding cider vinegar. [ 2 ] The acetic acid, together with the malic acid naturally present in apple juice, contribute to the sour taste of this vinegar. [ 1 ]",
+        "There is no high-quality clinical evidence that regular consumption of apple cider vinegar helps to maintain or lose body weight , [ 5 ] or is effective to manage blood glucose and lipid levels. [ 2 ]",
+        "## History",
+        "Vinegar has historically been made with whatever sort of foods are available, and vinegars using fruits commonly available in the North Atlantic became popular in the early nineteenth century. [ 6 ] One 1810 cookbook includes recipes for apple cider vinegar, gooseberry vinegar, and raisin vinegar. [ 7 ]",
+        "## Production",
+        "Apples are washed, crushed, and pressed to extract the juice. [ 2 ] [ 8 ] Autochthonous or inoculated yeasts , mainly Saccharomyces cerevisiae , initiate alcoholic fermentation , converting the sugars in the juice into ethanol and producing apple cider . The apple cider is then inoculated with either a pure culture of acetic acid bacteria or a proportion of 'mother vinegar' , resulting in a secondary acetic fermentation which then converts the ethanol in the cider to acetic acid , yielding apple cider vinegar. [ 1 ] [ 2 ] [ 8 ] The \"mother\" is a cellulose-rich biofilm of acetic bacteria that may remain in unfiltered vinegar. [ 9 ]",
+        "## Nutrition",
+        "Apple cider vinegar is 94% water and 5% acetic acid with 1% carbohydrates and no fat or protein . In a 100 gram reference amount, it provides 90 kilojoules (22 kcal) of energy, with negligible content of micronutrients . [ 12 ]",
+        "## Health effects",
+        "Evidence for apple cider vinegar having any health effect is poor, such as for weight loss , glycemic control or skin infections . [ 2 ] [ 1 ] [ 13 ] Its use is not recommended for any therapy in medical guidelines of major public health organizations or regulatory agencies . [ 14 ]",
+        "## Safety concerns",
+        "Moderate consumption of apple cider vinegar is safe, particularly if it is diluted, and the chance of side effects when it is consumed as directed and in the recommended amounts appears to be low. [ 13 ] Reported adverse effects include esophageal damage due to incomplete swallowing of apple cider vinegar tablets, tooth enamel damage due to swallowing excessive quantities of apple cider vinegar, and increased frequency of burping , flatulence , and bowel movements . Consumption of vinegar can increase dentin hypersensitivity . [ 13 ] Irritation and redness are common when the eyes come into contact with vinegar, and corneal injury can occur. [ 14 ] Using vinegar as a topical medication , ear cleaning solution, or eye wash is hazardous. [ 14 ] Although small amounts of apple cider vinegar may be used as a food flavoring , [ 14 ] it may be unsafe for use by pregnant and breastfeeding women and by children. [ 1 ] Different commercial brands of apple cider vinegar were found to have inconsistent acid levels, with some contaminated by molds and yeast . [ 2 ]",
+        "If used as a homemade cleaning agent , apple cider vinegar, like any kind of vinegar, should not be mixed with chlorine bleach , the combination of which may release chlorine gas and irritate airways, eyes, nose and throat. [ 14 ]",
+        "People with allergies to apples may experience allergic reactions to apple cider vinegar. [ 2 ] Topical use of apple cider vinegar to treat skin diseases may cause burns. [ 2 ] The use of apple cider vinegar may cause untoward interactions with prescription drugs , such as insulin or diuretics . [ 5 ]",
+        "## See also",
+        "- United States v. Ninety-Five Barrels Alleged Apple Cider Vinegar",
+        "## References",
+        "- 1 2 3 4 5 Ulbricht CE, ed. (2010). \"Apple Cider Vinegar\" . Natural Standard Herb & Supplement Guide: An Evidence-Based Reference (1st ed.). Elsevier. p. 59. ISBN 978-0-323-07295-3 .",
+        "- 1 2 3 4 5 6 7 8 9 \"Apple cider vinegar\" . Drugs.com. 29 May 2018 . Retrieved 29 August 2019 .",
+        "- ↑ Oehler, Nellie (18 August 2020). \"Preserving foods: Fruit juice and apple cider\" . Family & Community Health .",
+        "- ↑ \"Minn. R. agency 105, ch. 1550, pt. 1550.0630 - VINEGAR\" . LII / Legal Information Institute . Retrieved 30 June 2026 .",
+        "- 1 2 Katherine Zeratsky (16 May 2018). \"Apple cider vinegar\" . Mayo Clinic . Retrieved 29 August 2019 .",
+        "- ↑ Clutton, Angela (2019). The Vinegar Cupboard . Bloomsbury Publishing. p. 54. ISBN 978-1-4729-5809-9 .",
+        "- ↑ Copley, Esther (1810). The Cook's Complete Guide on the Principles of Frugality, Comfort, and Elegance: Including the Art of Carving, and the Most Approved Method of Setting-out a Table ... Instructions for Preserving Health and Attaining Old Age ... Rules for Cultivating a Garden and Numerous Useful Miscellaneous Receipts . George Virtue. p. 544.",
+        "- 1 2 Downing, DL (1989). Processed apple products . New York: Van Nostrand Reinhold.",
+        "- ↑ Clutton, Angela (7 March 2019). The Vinegar Cupboard: Winner of the Fortnum & Mason Debut Cookery Book Award . Bloomsbury Publishing. p. 138. ISBN 978-1-4729-5810-5 . Retrieved 26 August 2026 .",
+        "- ↑ United States Food and Drug Administration (2024). \"Daily Value on the Nutrition and Supplement Facts Labels\" . FDA . Archived from the original on 27 March 2024 . Retrieved 28 March 2024 .",
+        "- ↑ \"TABLE 4-7 Comparison of Potassium Adequate Intakes Established in This Report to Potassium Adequate Intakes Established in the 2005 DRI Report\" . p. 120. In: Stallings, Virginia A.; Harrison, Meghan; Oria, Maria, eds. (2019). \"Potassium: Dietary Reference Intakes for Adequacy\". Dietary Reference Intakes for Sodium and Potassium . pp. 101– 124. doi : 10.17226/25353 . ISBN 978-0-309-48834-1 . PMID 30844154 . NCBI NBK545428 .",
+        "- ↑ \"Vinegar, cider (FDC ID 173469): nutrient contents per 100 ml\" . FoodData Central, US Department of Agriculture. 1 April 2019. Archived from the original on 3 April 2019 . Retrieved 4 November 2019 .",
+        "- 1 2 3 Launholt TL, Kristiansen CB, Hjorth P (September 2020). \"Safety and side effects of apple vinegar intake and its effect on metabolic parameters and body weight: a systematic review\". European Journal of Nutrition (Systematic review). 59 (6): 2273– 2289. doi : 10.1007/s00394-020-02214-3 . PMID 32170375 . S2CID 212681609 .",
+        "- 1 2 3 4 5 Mary Elizabeth May (2017). \"Vinegar: Not Just for Salad\" . National Capital Poison Center, Washington, DC . Retrieved 1 March 2017 .",
+        "## External links",
+        "- Dunning, Brian (28 January 2020). \"Skeptoid #712: Apple Cider Vinegar Woo\" . Skeptoid .",
+        "- Acetic acid (vinegar essence)",
+        "- Balsamic vinegar Traditional balsamic vinegar",
+        "- Traditional balsamic vinegar",
+        "- Rice vinegar Zhenjiang vinegar",
+        "- Alcoholic Ciderkin Ice cider Scrumpy",
+        "- United Kingdom List of producers",
+        "- United States List of producers",
+        "- Cider house Sagardotegi",
+        "- Cheese Alfredo Caruso Cheddar Cheez Whiz Fondue Mornay Nacho cheese",
+        "- Mayonnaise Kewpie Kielecki Miracle Whip",
+        "- Garlic chive flower sauce",
+        "- Chutney Green mango chutney",
+        "- Relish Chicago-style relish",
+        "- Watermelon rind preserves",
+        "- Yeast extract Marmite Vegemite",
+        "- Halford Leicestershire Table Sauce",
+        "- Soy sauce Soup soy sauce Sweet soy sauce Toyomansi",
+        "- Worcestershire sauce Tonkatsu sauce",
+        "- Salsa Pico de gallo Salsa criolla",
+        "- Balsamic Balsamic vinegar of Modena",
+        "- Balsamic vinegar of Modena",
+        "- Accompaniments to French fries",
+        "- Salt and pepper shakers",
+        "- Articles with short description",
+        "- Short description is different from Wikidata",
+        "- Use dmy dates from October 2020"
+      ],
+      "word_count": 1350,
+      "is_empty": false,
+      "author": "Contributors to Wikimedia projects",
+      "publisher": "Wikimedia Foundation, Inc.",
+      "published_date": "2026-11-12T07:21:08Z",
+      "fetched_at": "2026-12-30T07:12:57.477319+00:00",
+      "outbound_links": [
+        "https://ar.wikipedia.org/wiki/%D8%AE%D9%84_%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%AD",
+        "https://ast.wikipedia.org/wiki/Vinagre_de_sidra",
+        "https://bg.wikipedia.org/wiki/%D0%AF%D0%B1%D1%8A%D0%BB%D0%BA%D0%BE%D0%B2_%D0%BE%D1%86%D0%B5%D1%82",
+        "https://bn.wikipedia.org/wiki/%E0%A6%86%E0%A6%AA%E0%A7%87%E0%A6%B2_%E0%A6%B8%E0%A6%BF%E0%A6%A1%E0%A6%BE%E0%A6%B0_%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%97%E0%A6%BE%E0%A6%B0",
+        "https://ca.wikipedia.org/wiki/Vinagre_de_poma",
+        "https://cs.wikipedia.org/wiki/Jable%C4%8Dn%C3%BD_ocet",
+        "https://de.wikipedia.org/wiki/Apfelessig",
+        "https://es.wikipedia.org/wiki/Vinagre_de_sidra_de_manzana",
+        "https://fa.wikipedia.org/wiki/%D8%B3%D8%B1%DA%A9%D9%87_%D8%B3%DB%8C%D8%A8",
+        "https://fi.wikipedia.org/wiki/Omenaviinietikka",
+        "https://fr.wikipedia.org/wiki/Vinaigre_de_cidre",
+        "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%9E%D7%A5_%D7%AA%D7%A4%D7%95%D7%97%D7%99%D7%9D",
+        "https://hy.wikipedia.org/wiki/%D4%BD%D5%B6%D5%B1%D5%B8%D6%80%D5%AB_%D6%84%D5%A1%D6%81%D5%A1%D5%AD",
+        "https://jv.wikipedia.org/wiki/Cuka_sari_apel",
+        "https://ko.wikipedia.org/wiki/%EC%82%AC%EA%B3%BC%EC%8B%9D%EC%B4%88",
+        "https://pl.wikipedia.org/wiki/Ocet_jab%C5%82kowy",
+        "https://rsk.wikipedia.org/wiki/%D0%AF%D0%B1%D0%BB%D1%83%D0%BA%D0%BE%D0%B2_%D0%B5%D1%81%D0%B5%D0%BD%D1%86",
+        "https://ru.wikipedia.org/wiki/%D0%AF%D0%B1%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B9_%D1%83%D0%BA%D1%81%D1%83%D1%81",
+        "https://sl.wikipedia.org/wiki/Jabol%C4%8Dni_kis",
+        "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%B1%D1%83%D0%BA%D0%BE%D0%B2%D0%BE_%D1%81%D0%B8%D1%80%D1%9B%D0%B5",
+        "https://tg.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%BA%D0%BE%D0%B8_%D1%81%D0%B5%D0%B1",
+        "https://uk.wikipedia.org/wiki/%D0%AF%D0%B1%D0%BB%D1%83%D1%87%D0%BD%D0%B8%D0%B9_%D0%BE%D1%86%D0%B5%D1%82",
+        "https://vi.wikipedia.org/wiki/Gi%E1%BA%A5m_t%C3%A1o",
+        "https://zh-yue.wikipedia.org/wiki/%E8%98%8B%E6%9E%9C%E9%86%8B",
+        "https://zh.wikipedia.org/wiki/%E8%8B%B9%E6%9E%9C%E9%86%8B",
+        "https://www.wikidata.org/wiki/Special:EntityPage/Q618322#sitelinks-wikipedia",
+        "https://books.google.com/books?id=WB8PDQAAQBAJ&pg=PA59",
+        "https://www.drugs.com/npp/apple-cider-vinegar.html",
+        "https://extension.oregonstate.edu/catalog/sp-50-455-preserving-foods-fruit-juice-apple-cider",
+        "https://www.law.cornell.edu/regulations/minnesota/Minn-R-1550-0630",
+        "https://www.mayoclinic.org/healthy-lifestyle/weight-loss/expert-answers/apple-cider-vinegar-for-weight-loss/faq-20058394",
+        "https://www.google.com/books/edition/The_Vinegar_Cupboard/MJeHDwAAQBAJ?hl=en&gbpv=1&pg=PA54&printsec=frontcover",
+        "https://www.google.com/books/edition/The_Cook_s_Complete_Guide_on_the_Princip/WkpEAQAAMAAJ?hl=en&gbpv=1&pg=PA544&printsec=frontcover",
+        "https://www.google.com/books/edition/The_Vinegar_Cupboard/-h-FDwAAQBAJ?hl=en&gbpv=1&dq=apple+cider+vinegar+mother+definition&pg=PA138&printsec=frontcover",
+        "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels",
+        "https://web.archive.org/web/20240327175201/https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels",
+        "https://www.ncbi.nlm.nih.gov/books/NBK545428/table/tab_4_7/",
+        "https://doi.org/10.17226%2F25353",
+        "https://pubmed.ncbi.nlm.nih.gov/30844154",
+        "https://www.ncbi.nlm.nih.gov/books/NBK545428",
+        "https://fdc.nal.usda.gov/food-details/173469/nutrients",
+        "https://web.archive.org/web/20190403171801/https://fdc.nal.usda.gov/fdc-app.html#/food-details/173469/nutrients",
+        "https://doi.org/10.1007%2Fs00394-020-02214-3",
+        "https://pubmed.ncbi.nlm.nih.gov/32170375",
+        "https://api.semanticscholar.org/CorpusID:212681609",
+        "http://www.poison.org/articles/vinegar-164",
+        "https://skeptoid.com/episodes/4712",
+        "https://www.wikidata.org/wiki/Q618322#identifiers",
+        "https://d-nb.info/gnd/4428445-7",
+        "https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ph134837&CON_LNG=ENG"
+      ],
+      "citation_count": 50,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://www.allrecipes.com/recipe/8391899/apple-cider-vinaigrette/",
+      "title": "Apple Cider Vinaigrette",
+      "source_domain": "allrecipes.com",
+      "cleaned_text": "- Vinaigrette Dressing Recipes\n\n# Apple Cider Vinaigrette\n\nThis apple cider vinaigrette gives salads a sweet, tangy finish and a light, tangy taste that works with just about any bowl of greens.\n\n## Ingredients\n\nOriginal recipe (1X) yields 4 servings\n\n- 2 tablespoons apple cider vinegar\n\n- 2 teaspoons Dijon mustard\n\n- 1 1⁄2 teaspoons pure maple syrup\n\n- 1⁄4 teaspoon freshly ground black pepper\n\n- 3 tablespoons extra-virgin olive oil\n\n## Directions\n\n- Whisk apple cider vinegar, Dijon mustard, maple syrup, salt, and pepper together in a small bowl. Add olive oil and whisk until incorporated.\n\n- Pour vinaigrette into a screw-top jar or bottle; seal. Store in the refrigerator and shake before serving.\n\n### Cook’s Note\n\nThis recipe is easy to double or triple. If I’m making a bigger batch, I use an immersion blender to combine the ingredients.\n\n## Nutrition Facts (per serving)\n\n* Percent Daily Values are based on a 2,000 calorie diet. Your daily values may be higher or lower depending on your calorie needs.\n\n** Nutrient information is not available for all ingredients. Amount is based on available nutrient data.\n\n(-) Information is not currently available for this nutrient. If you are following a medically restrictive diet, please consult your doctor or registered dietitian before preparing this recipe for personal consumption.",
+      "paragraphs": [
+        "- Vinaigrette Dressing Recipes",
+        "# Apple Cider Vinaigrette",
+        "This apple cider vinaigrette gives salads a sweet, tangy finish and a light, tangy taste that works with just about any bowl of greens.",
+        "## Ingredients",
+        "Original recipe (1X) yields 4 servings",
+        "- 2 tablespoons apple cider vinegar",
+        "- 2 teaspoons Dijon mustard",
+        "- 1 1⁄2 teaspoons pure maple syrup",
+        "- 1⁄4 teaspoon freshly ground black pepper",
+        "- 3 tablespoons extra-virgin olive oil",
+        "## Directions",
+        "- Whisk apple cider vinegar, Dijon mustard, maple syrup, salt, and pepper together in a small bowl. Add olive oil and whisk until incorporated.",
+        "- Pour vinaigrette into a screw-top jar or bottle; seal. Store in the refrigerator and shake before serving.",
+        "### Cook’s Note",
+        "This recipe is easy to double or triple. If I’m making a bigger batch, I use an immersion blender to combine the ingredients.",
+        "## Nutrition Facts (per serving)",
+        "* Percent Daily Values are based on a 2,000 calorie diet. Your daily values may be higher or lower depending on your calorie needs.",
+        "** Nutrient information is not available for all ingredients. Amount is based on available nutrient data.",
+        "(-) Information is not currently available for this nutrient. If you are following a medically restrictive diet, please consult your doctor or registered dietitian before preparing this recipe for personal consumption."
+      ],
+      "word_count": 217,
+      "is_empty": false,
+      "author": "https://www.facebook.com/allrecipes",
+      "publisher": "Allrecipes",
+      "published_date": "2026-11-05T20:42:07-05:00",
+      "fetched_at": "2026-12-30T07:13:17.295578+00:00",
+      "outbound_links": [],
+      "citation_count": 0,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://www.allrecipes.com/apple-cider-marinade-recipe-11790245",
+      "title": "Apple Cider Marinade",
+      "source_domain": "allrecipes.com",
+      "cleaned_text": "# Apple Cider Marinade\n\nCider vinegar adds tangy, floral, and subtly sweet notes to everything it touches. Infuse pork, chicken, or tofu with bright apple flavor using this mustard-forward marinade. This recipe makes enough marinade for 2 to 3 pounds meat.\n\n## Ingredients\n\nOriginal recipe (1X) yields 6 servings\n\n- 2 tablespoons spicy brown mustard\n\n- 2 tablespoons minced shallot\n\n- 2 tablespoons chopped fresh parsley\n\n- 1 tablespoon chopped fresh rosemary\n\n- 1 teaspoon chopped fresh thyme\n\n- 1 teaspoon freshly ground black pepper\n\n## Directions\n\n- Whisk together cider, oil, vinegar, mustard, shallot, parsley, rosemary, salt, thyme, and pepper in a medium bowl. To use: Add meat or tofu to a large zip-top plastic bag set in a dish. Pour marinade over meat or tofu in bag; turn to coat meat. Seal bag and chill at least 4 hours (or up to overnight).\n\nWhisk together cider, oil, vinegar, mustard, shallot, parsley, rosemary, salt, thyme, and pepper in a medium bowl.\n\n### To use:\n\nAdd meat or tofu to a large zip-top plastic bag set in a dish. Pour marinade over meat or tofu in bag; turn to coat meat. Seal bag and chill at least 4 hours (or up to overnight).\n\n## Nutrition Facts (per serving)\n\n* Percent Daily Values are based on a 2,000 calorie diet. Your daily values may be higher or lower depending on your calorie needs.\n\n** Nutrient information is not available for all ingredients. Amount is based on available nutrient data.\n\n(-) Information is not currently available for this nutrient. If you are following a medically restrictive diet, please consult your doctor or registered dietitian before preparing this recipe for personal consumption.",
+      "paragraphs": [
+        "# Apple Cider Marinade",
+        "Cider vinegar adds tangy, floral, and subtly sweet notes to everything it touches. Infuse pork, chicken, or tofu with bright apple flavor using this mustard-forward marinade. This recipe makes enough marinade for 2 to 3 pounds meat.",
+        "## Ingredients",
+        "Original recipe (1X) yields 6 servings",
+        "- 2 tablespoons spicy brown mustard",
+        "- 2 tablespoons minced shallot",
+        "- 2 tablespoons chopped fresh parsley",
+        "- 1 tablespoon chopped fresh rosemary",
+        "- 1 teaspoon chopped fresh thyme",
+        "- 1 teaspoon freshly ground black pepper",
+        "## Directions",
+        "- Whisk together cider, oil, vinegar, mustard, shallot, parsley, rosemary, salt, thyme, and pepper in a medium bowl. To use: Add meat or tofu to a large zip-top plastic bag set in a dish. Pour marinade over meat or tofu in bag; turn to coat meat. Seal bag and chill at least 4 hours (or up to overnight).",
+        "Whisk together cider, oil, vinegar, mustard, shallot, parsley, rosemary, salt, thyme, and pepper in a medium bowl.",
+        "### To use:",
+        "Add meat or tofu to a large zip-top plastic bag set in a dish. Pour marinade over meat or tofu in bag; turn to coat meat. Seal bag and chill at least 4 hours (or up to overnight).",
+        "## Nutrition Facts (per serving)",
+        "* Percent Daily Values are based on a 2,000 calorie diet. Your daily values may be higher or lower depending on your calorie needs.",
+        "** Nutrient information is not available for all ingredients. Amount is based on available nutrient data.",
+        "(-) Information is not currently available for this nutrient. If you are following a medically restrictive diet, please consult your doctor or registered dietitian before preparing this recipe for personal consumption."
+      ],
+      "word_count": 279,
+      "is_empty": false,
+      "author": "https://www.facebook.com/allrecipes",
+      "publisher": "Allrecipes",
+      "published_date": "2025-08-19T21:00:00-04:00",
+      "fetched_at": "2026-12-30T07:13:17.438675+00:00",
+      "outbound_links": [],
+      "citation_count": 0,
+      "has_editorial_signals": true,
+      "editorial_notes": [
+        "Mentions 'editorial guidelines'"
+      ],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://savorysuitcase.com/the-role-of-apple-cider-vinegar-in-food-preservation/",
+      "title": "The Role of Apple Cider Vinegar in Food Preservation",
+      "source_domain": "savorysuitcase.com",
+      "cleaned_text": "# The Role of Apple Cider Vinegar in Food Preservation\n\n## TL;DR\n\n- Apple cider vinegar’s high acidity and antimicrobial properties make it an effective natural food preservative.\n\n- It can be used in various preservation methods including pickling, canning, and as a pre-treatment for drying and freezing.\n\n- Apple cider vinegar helps inhibit bacterial growth by creating an acidic environment unfavorable for harmful microorganisms.\n\n- Its versatility allows for practical applications in marinades, salad dressings, and homemade condiments, enhancing both flavor and shelf life.\n\n- The growing demand for natural preservatives is driving innovation in vinegar-based preservation techniques and product development.\n\n## Introduction\n\nEver wondered how our ancestors kept their food fresh without refrigerators? Enter apple cider vinegar, the unsung hero of food preservation. This tangy elixir has been a kitchen staple for centuries, not just for its flavor but for its remarkable ability to keep our food safe and delicious.\n\nIn this journey through time and taste, we’ll explore how this humble ingredient has revolutionized the way we store and enjoy our food. From ancient techniques to modern innovations, apple cider vinegar continues to prove its worth in our culinary adventures.\n\n## Historical Significance\n\nPicture a medieval kitchen, bustling with activity. Amid the chaos, a jug of apple cider vinegar stands proudly, ready to work its magic. This scene has played out for thousands of years across cultures worldwide.\n\nAncient Egyptians used vinegar for preserving food as far back as 3000 BCE. In colonial America, “shrub” drinks made with vinegar preserved fruit flavors long after harvest. These practices weren’t just about keeping food edible; they were about maintaining traditions and ensuring survival through lean times.\n\nApple cider vinegar, in particular, gained popularity due to the abundance of apples in many regions. Its sharp flavor and preservative properties made it a go-to choice for pickling vegetables, fruits, and even meats.\n\n## What is Apple Cider Vinegar?\n\nAt its core, apple cider vinegar is fermented apple juice. But don’t let its simple origins fool you – this liquid packs a powerful punch.\n\nThe magic lies in its acetic acid content, typically around 5-6%. This acidity creates an inhospitable environment for many harmful bacteria. Beyond acetic acid, apple cider vinegar contains trace amounts of vitamins, minerals, and beneficial bacteria.\n\nSome enthusiasts swear by the “mother” – a cloudy substance in unfiltered apple cider vinegar containing proteins, enzymes, and good bacteria. While its health benefits are debated, there’s no doubt about its role in the vinegar’s complex flavor profile.\n\n## Importance of Food Preservation\n\nWhy go through all this trouble to preserve food? The answer lies in our basic needs and desires.\n\nFood preservation isn’t just about preventing spoilage. It’s about maintaining quality, ensuring safety, and extending shelf life. These factors combine to reduce waste, save money, and allow us to enjoy seasonal foods year-round.\n\nImagine biting into a crisp pickle in the dead of winter, or savoring summer berries in your morning yogurt when snow blankets the ground. That’s the magic of food preservation.\n\nMoreover, in a world where food security is an increasing concern, effective preservation techniques can make a significant difference in reducing hunger and improving nutrition globally.\n\n## Methods of Food Preservation\n\n### Drying\n\nDrying is one of the oldest preservation methods known to humankind. It works by removing moisture, creating an environment where bacteria can’t thrive.\n\nBut where does apple cider vinegar fit in? It’s a game-changer for flavor and safety. A quick dip in diluted apple cider vinegar before drying can prevent oxidation, maintain color, and add a subtle tang to dried fruits and vegetables.\n\nTry it with apple slices for a zesty twist on a classic snack. The vinegar’s acidity will keep the apples from browning, while adding a depth of flavor that complements their natural sweetness.\n\n### Canning\n\nCanning might seem like a relic of your grandmother’s kitchen, but it’s experiencing a revival among food enthusiasts. Apple cider vinegar plays a starring role in this preservation method.\n\nIn canning, vinegar creates an acidic environment that prevents the growth of Clostridium botulinum, the bacterium responsible for botulism. This is particularly important for low-acid foods like vegetables.\n\nFor a modern twist, try canning spicy pickled carrots with apple cider vinegar. The vinegar’s tartness balances the heat of the peppers, creating a complex flavor profile that elevates any meal.\n\n### Fermentation\n\nFermentation is where science meets culinary art. It’s a controlled spoilage process that produces beneficial bacteria and unique flavors.\n\nApple cider vinegar can kickstart the fermentation process in recipes like homemade sauerkraut or kimchi. It provides an initial acidic environment that favors good bacteria over harmful ones.\n\nThe result? A probiotic-rich food with a complex, tangy flavor that’s both delicious and good for your gut health.\n\n### Refrigeration\n\nWhile refrigeration itself is a modern preservation method, apple cider vinegar can enhance its effectiveness.\n\nA vinegar wash can help extend the shelf life of berries by killing mold spores. Simply rinse your berries in a solution of one part vinegar to three parts water, then dry thoroughly before refrigerating.\n\nThis trick can keep your berries fresh for up to two weeks – no more sad, moldy strawberries hiding in the back of your fridge!\n\n### Freezing\n\nFreezing is a go-to method for long-term food storage, but it can sometimes lead to loss of flavor or texture. Apple cider vinegar can help mitigate these issues.\n\nFor fruits and vegetables, a quick blanch in water with a splash of apple cider vinegar before freezing can help maintain color and texture. The vinegar also adds a subtle flavor that can enhance the overall taste of your frozen produce.\n\nTry this with peaches or nectarines – you’ll be amazed at how fresh they taste even after months in the freezer.\n\n### Use of Preservatives\n\nIn the world of preservatives, apple cider vinegar stands out as a natural alternative to synthetic options. Its acidity makes it an effective preservative, comparable to other natural preservatives like salt and sugar.\n\nUnlike salt, which can make foods overly salty, or sugar, which adds calories, apple cider vinegar preserves while adding a complex, tangy flavor. It’s particularly effective in preserving vegetables, fruits, and even meats in the form of marinades.\n\nFor a quick and easy preservative, mix equal parts apple cider vinegar and water. Use this solution to store cut vegetables in the refrigerator – they’ll stay crisp and fresh for days longer than usual.\n\n## How Apple Cider Vinegar Preserves Food\n\n### Inhibiting Bacterial Growth\n\nThe secret to apple cider vinegar’s preservative power lies in its acidity. Most harmful bacteria thrive in a neutral pH environment. Apple cider vinegar, with its high acetic acid content, creates an acidic environment where these bacteria struggle to survive.\n\nThis acidity doesn’t just inhibit bacterial growth – it can actually kill existing bacteria. When you add apple cider vinegar to food, you’re essentially creating a protective barrier against harmful microorganisms.\n\nBut it’s not just about acidity. Apple cider vinegar also contains antimicrobial compounds that work alongside the acetic acid to keep food safe. These compounds can penetrate cell membranes of bacteria, disrupting their ability to function and reproduce.\n\n### Practical Applications\n\nThe applications of apple cider vinegar in food preservation are as varied as they are delicious. Let’s explore some practical ways to use this versatile ingredient:\n\n- Pickling: The most well-known use of vinegar in preservation. From classic dill pickles to exotic pickled fruits, apple cider vinegar adds flavor while ensuring safety.\n\n- Marinating: Not just for flavor, marinades with apple cider vinegar can help preserve meats by creating an acidic environment on the surface.\n\n- Salad Dressings: Vinaigrettes made with apple cider vinegar not only taste great but also help keep your salad greens fresh longer.\n\n- Fruit Preservation: A diluted apple cider vinegar solution can keep cut fruits from browning and extend their shelf life.\n\n- Homemade Condiments: Add apple cider vinegar to homemade ketchup or BBQ sauce for flavor and increased shelf life.\n\nRemember, the key is balance. Too much vinegar can overpower the natural flavors of your food, while too little won’t provide adequate preservation. Experiment to find the perfect ratio for your taste buds.\n\n## Future Trends in Vinegar Preservation\n\nAs consumers become more health-conscious and environmentally aware, the demand for natural preservatives like apple cider vinegar is on the rise. This trend is driving innovation in the food industry.\n\nWe’re seeing the development of vinegar-based preservative blends that combine the power of apple cider vinegar with other natural ingredients like herbs and spices. These blends offer enhanced flavor profiles while maintaining the preservative properties of vinegar.\n\nAnother exciting trend is the use of apple cider vinegar in new food categories. From beverages to snack foods, manufacturers are finding creative ways to incorporate this natural preservative into a wide range of products.\n\nLooking ahead, we can expect to see more research into the antimicrobial properties of different types of vinegar. This could lead to even more effective and targeted preservation techniques using vinegar as a base.\n\n## Conclusion\n\nFrom ancient kitchens to modern pantries, apple cider vinegar has proven its worth as a versatile and effective food preservative. Its ability to inhibit bacterial growth while enhancing flavor makes it a valuable tool for both home cooks and food manufacturers.\n\nAs we move towards a future that values natural, minimally processed foods, apple cider vinegar is poised to play an even more significant role in how we preserve and enjoy our food. So the next time you reach for that bottle of apple cider vinegar, remember – you’re not just adding flavor, you’re participating in a culinary tradition that spans millennia.",
+      "paragraphs": [
+        "# The Role of Apple Cider Vinegar in Food Preservation",
+        "## TL;DR",
+        "- Apple cider vinegar’s high acidity and antimicrobial properties make it an effective natural food preservative.",
+        "- It can be used in various preservation methods including pickling, canning, and as a pre-treatment for drying and freezing.",
+        "- Apple cider vinegar helps inhibit bacterial growth by creating an acidic environment unfavorable for harmful microorganisms.",
+        "- Its versatility allows for practical applications in marinades, salad dressings, and homemade condiments, enhancing both flavor and shelf life.",
+        "- The growing demand for natural preservatives is driving innovation in vinegar-based preservation techniques and product development.",
+        "## Introduction",
+        "Ever wondered how our ancestors kept their food fresh without refrigerators? Enter apple cider vinegar, the unsung hero of food preservation. This tangy elixir has been a kitchen staple for centuries, not just for its flavor but for its remarkable ability to keep our food safe and delicious.",
+        "In this journey through time and taste, we’ll explore how this humble ingredient has revolutionized the way we store and enjoy our food. From ancient techniques to modern innovations, apple cider vinegar continues to prove its worth in our culinary adventures.",
+        "## Historical Significance",
+        "Picture a medieval kitchen, bustling with activity. Amid the chaos, a jug of apple cider vinegar stands proudly, ready to work its magic. This scene has played out for thousands of years across cultures worldwide.",
+        "Ancient Egyptians used vinegar for preserving food as far back as 3000 BCE. In colonial America, “shrub” drinks made with vinegar preserved fruit flavors long after harvest. These practices weren’t just about keeping food edible; they were about maintaining traditions and ensuring survival through lean times.",
+        "Apple cider vinegar, in particular, gained popularity due to the abundance of apples in many regions. Its sharp flavor and preservative properties made it a go-to choice for pickling vegetables, fruits, and even meats.",
+        "## What is Apple Cider Vinegar?",
+        "At its core, apple cider vinegar is fermented apple juice. But don’t let its simple origins fool you – this liquid packs a powerful punch.",
+        "The magic lies in its acetic acid content, typically around 5-6%. This acidity creates an inhospitable environment for many harmful bacteria. Beyond acetic acid, apple cider vinegar contains trace amounts of vitamins, minerals, and beneficial bacteria.",
+        "Some enthusiasts swear by the “mother” – a cloudy substance in unfiltered apple cider vinegar containing proteins, enzymes, and good bacteria. While its health benefits are debated, there’s no doubt about its role in the vinegar’s complex flavor profile.",
+        "## Importance of Food Preservation",
+        "Why go through all this trouble to preserve food? The answer lies in our basic needs and desires.",
+        "Food preservation isn’t just about preventing spoilage. It’s about maintaining quality, ensuring safety, and extending shelf life. These factors combine to reduce waste, save money, and allow us to enjoy seasonal foods year-round.",
+        "Imagine biting into a crisp pickle in the dead of winter, or savoring summer berries in your morning yogurt when snow blankets the ground. That’s the magic of food preservation.",
+        "Moreover, in a world where food security is an increasing concern, effective preservation techniques can make a significant difference in reducing hunger and improving nutrition globally.",
+        "## Methods of Food Preservation",
+        "### Drying",
+        "Drying is one of the oldest preservation methods known to humankind. It works by removing moisture, creating an environment where bacteria can’t thrive.",
+        "But where does apple cider vinegar fit in? It’s a game-changer for flavor and safety. A quick dip in diluted apple cider vinegar before drying can prevent oxidation, maintain color, and add a subtle tang to dried fruits and vegetables.",
+        "Try it with apple slices for a zesty twist on a classic snack. The vinegar’s acidity will keep the apples from browning, while adding a depth of flavor that complements their natural sweetness.",
+        "### Canning",
+        "Canning might seem like a relic of your grandmother’s kitchen, but it’s experiencing a revival among food enthusiasts. Apple cider vinegar plays a starring role in this preservation method.",
+        "In canning, vinegar creates an acidic environment that prevents the growth of Clostridium botulinum, the bacterium responsible for botulism. This is particularly important for low-acid foods like vegetables.",
+        "For a modern twist, try canning spicy pickled carrots with apple cider vinegar. The vinegar’s tartness balances the heat of the peppers, creating a complex flavor profile that elevates any meal.",
+        "### Fermentation",
+        "Fermentation is where science meets culinary art. It’s a controlled spoilage process that produces beneficial bacteria and unique flavors.",
+        "Apple cider vinegar can kickstart the fermentation process in recipes like homemade sauerkraut or kimchi. It provides an initial acidic environment that favors good bacteria over harmful ones.",
+        "The result? A probiotic-rich food with a complex, tangy flavor that’s both delicious and good for your gut health.",
+        "### Refrigeration",
+        "While refrigeration itself is a modern preservation method, apple cider vinegar can enhance its effectiveness.",
+        "A vinegar wash can help extend the shelf life of berries by killing mold spores. Simply rinse your berries in a solution of one part vinegar to three parts water, then dry thoroughly before refrigerating.",
+        "This trick can keep your berries fresh for up to two weeks – no more sad, moldy strawberries hiding in the back of your fridge!",
+        "### Freezing",
+        "Freezing is a go-to method for long-term food storage, but it can sometimes lead to loss of flavor or texture. Apple cider vinegar can help mitigate these issues.",
+        "For fruits and vegetables, a quick blanch in water with a splash of apple cider vinegar before freezing can help maintain color and texture. The vinegar also adds a subtle flavor that can enhance the overall taste of your frozen produce.",
+        "Try this with peaches or nectarines – you’ll be amazed at how fresh they taste even after months in the freezer.",
+        "### Use of Preservatives",
+        "In the world of preservatives, apple cider vinegar stands out as a natural alternative to synthetic options. Its acidity makes it an effective preservative, comparable to other natural preservatives like salt and sugar.",
+        "Unlike salt, which can make foods overly salty, or sugar, which adds calories, apple cider vinegar preserves while adding a complex, tangy flavor. It’s particularly effective in preserving vegetables, fruits, and even meats in the form of marinades.",
+        "For a quick and easy preservative, mix equal parts apple cider vinegar and water. Use this solution to store cut vegetables in the refrigerator – they’ll stay crisp and fresh for days longer than usual.",
+        "## How Apple Cider Vinegar Preserves Food",
+        "### Inhibiting Bacterial Growth",
+        "The secret to apple cider vinegar’s preservative power lies in its acidity. Most harmful bacteria thrive in a neutral pH environment. Apple cider vinegar, with its high acetic acid content, creates an acidic environment where these bacteria struggle to survive.",
+        "This acidity doesn’t just inhibit bacterial growth – it can actually kill existing bacteria. When you add apple cider vinegar to food, you’re essentially creating a protective barrier against harmful microorganisms.",
+        "But it’s not just about acidity. Apple cider vinegar also contains antimicrobial compounds that work alongside the acetic acid to keep food safe. These compounds can penetrate cell membranes of bacteria, disrupting their ability to function and reproduce.",
+        "### Practical Applications",
+        "The applications of apple cider vinegar in food preservation are as varied as they are delicious. Let’s explore some practical ways to use this versatile ingredient:",
+        "- Pickling: The most well-known use of vinegar in preservation. From classic dill pickles to exotic pickled fruits, apple cider vinegar adds flavor while ensuring safety.",
+        "- Marinating: Not just for flavor, marinades with apple cider vinegar can help preserve meats by creating an acidic environment on the surface.",
+        "- Salad Dressings: Vinaigrettes made with apple cider vinegar not only taste great but also help keep your salad greens fresh longer.",
+        "- Fruit Preservation: A diluted apple cider vinegar solution can keep cut fruits from browning and extend their shelf life.",
+        "- Homemade Condiments: Add apple cider vinegar to homemade ketchup or BBQ sauce for flavor and increased shelf life.",
+        "Remember, the key is balance. Too much vinegar can overpower the natural flavors of your food, while too little won’t provide adequate preservation. Experiment to find the perfect ratio for your taste buds.",
+        "## Future Trends in Vinegar Preservation",
+        "As consumers become more health-conscious and environmentally aware, the demand for natural preservatives like apple cider vinegar is on the rise. This trend is driving innovation in the food industry.",
+        "We’re seeing the development of vinegar-based preservative blends that combine the power of apple cider vinegar with other natural ingredients like herbs and spices. These blends offer enhanced flavor profiles while maintaining the preservative properties of vinegar.",
+        "Another exciting trend is the use of apple cider vinegar in new food categories. From beverages to snack foods, manufacturers are finding creative ways to incorporate this natural preservative into a wide range of products.",
+        "Looking ahead, we can expect to see more research into the antimicrobial properties of different types of vinegar. This could lead to even more effective and targeted preservation techniques using vinegar as a base.",
+        "## Conclusion",
+        "From ancient kitchens to modern pantries, apple cider vinegar has proven its worth as a versatile and effective food preservative. Its ability to inhibit bacterial growth while enhancing flavor makes it a valuable tool for both home cooks and food manufacturers.",
+        "As we move towards a future that values natural, minimally processed foods, apple cider vinegar is poised to play an even more significant role in how we preserve and enjoy our food. So the next time you reach for that bottle of apple cider vinegar, remember – you’re not just adding flavor, you’re participating in a culinary tradition that spans millennia."
+      ],
+      "word_count": 1607,
+      "is_empty": false,
+      "author": "Kristina",
+      "publisher": "Savory Suitcase",
+      "published_date": "2023-12-02T15:40:15+00:00",
+      "fetched_at": "2026-12-30T07:13:17.538070+00:00",
+      "outbound_links": [],
+      "citation_count": 0,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6706486/",
+      "title": "Co-preparation of pectin and cellulose from apple pomace by a sequential process",
+      "source_domain": "pmc.ncbi.nlm.nih.gov",
+      "cleaned_text": "# Co-preparation of pectin and cellulose from apple pomace by a sequential process\n\n### Yicong Ma\n\n### Jing Luo\n\n### Yong Xu\n\n## Abstract\n\nApple pomace contains a plentiful pectin and cellulose resource which coexist with lignin and hemicellulose by a complex chemical and physical association in the plant cell walls. To increase the value and promote the utilization of apple pomace, it was used to produce pectin and cellulose by chemical treatments. In the case of 110 min, 10% (w/w) acetic acid and 100 °C, extraction yield of pectin reached 19.6%. Response surface methodology was applied to determine the main factors affecting the lignin removal rate (LR). LR was optimal at 70 °C, pH 4.0 and 6.0% NaClO 2 concentration for 2 h in a 20% (w/v) ratio. These conditions removed 89.8% lignin from depectinated apple pomace followed by sodium hydroxide treatment for the cellulose. Cellulose was achieved more than 80.7%. Consequently, a large-scale experimental analysis showed that 196.0 g of pectin and 243.9 g of cellulose (90.4% purity) was collectively prepared from 1000 g of apple pomace.\n\n### Electronic supplementary material\n\nThe online version of this article (10.1007/s13197-019-03877-5) contains supplementary material, which is available to authorized users.\n\nKeywords: Apple pomace, Pectin, Cellulose, Acetic acid extraction, Sodium chlorite treatment, Sequential process\n\n## Introduction\n\nApple pomace (AP), the main apple residue obtained after juice and cider making, was an abundant biomass source with an annual production of approximately 680 million metric tons worldwide (Wang et al. 2007 ). Due to the higher content of polygalacturonic acid, apple pomace was mainly used to extract pectin. Meanwhile, a small amount of tannin pigments and antioxidants were also extracted from apple pomace (Masoodi et al. 2002 ; Srivastava and Malviya 2011 ). The pectin and pigments compose only 20% of apple pomace weight, and therefore, more mass was usually left as solid waste after the above extraction processes (Sudha et al. 2007 ). Holocellulose-containing cellulose and hemicellulose, which were non-pectin carbohydrate constituents, are still contained in the solid waste and could be used for secondary food and non-food uses, especially in the production of value-added cellulose that was greatly beneficial for waste recourse processing economics (Schieber et al. 2003 ).\n\nIn most plants, the cellulose in the cell walls coexists with hemicellulose and lignin in the complex physical and chemical association. Depectinated apple pomace contained greater than 20% klason lignin due to insoluble polyphenols (Hijosa-Valsero et al. 2017 ). It was necessary to remove lignin for good holocellulose preparation and high purity cellulose production (Szymanska-Chargot et al. 2017 ). By chemical and biological treatments of plant materials, lignin could be separated from holocellulose by dissolution in hot alkali, as well as oxidant, enzymatic and bacterial degradation (Bhushan et al. 2008 ). Conventional alkaline pulping was widely used for woody delignification until sufficient concerns was raised with the severe environmental consequences (Canteri-Schemin et al. 2005 ). Oxidative delignification was more effective (Ćetković et al. 2008 ), and acid-chlorite treatment conducted under milder conditions, while utilizing a mixed solution of acetic acid and sodium chlorite (SC), has been considered to be one of the most well-established methods in lignin removal (LR) (Hubbell and Ragauskas 2010 ). Acidified sodium chlorite solution quickly dissociated into highly reactive chlorine anion (ClO 2 − ) and chloride anion (Cl − ) to primarily act on lignin while also affecting polysaccharides to a lesser extent (Abdel-Halim 2014 ).\n\nHerein, to obtain holocellulose, apple pomace was sequentially processed by depectination and delignification with acetic acid and sodium hydroxide, respectively. The delignification processing parameters were optimized and evaluated during SC treatment, and the oxidative degradation profiles were characterized by gas chromatography–mass spectrometry (GC–MS) analysis of lignin, cellulose, and hemicellulose constituents. Treatment with sodium hydroxide was therefore carried out for the separation of hemicellulose and cellulose. On the basis of a scaled-up experiment, a mass balance diagram was finally presented for pectin, holocellulose, and cellulose production from apple pomace.\n\n## Materials and methods\n\n### Materials\n\nFresh Gala apples was obtained from Shan Xi province. Sodium chlorite and acetic acid were purchased from Sinopharm Chemical Reagent Co. Ltd. (Nanjing, China). All other chemicals and solvents used in this study were of analytical grade. The organic solvents used for high-performance liquid chromatography (HPLC) and gas chromatography (GC) were from Thermo Fisher Scientific, USA.\n\n### Preparation of apple pomace\n\nTwo hundred fresh apples were squeezed in a fruit juicer, and the remaining pulp was washed thoroughly with 10 volumes of deionized water. The resulting solids were air-dried until the amount of moisture was below 8% and then were ground into 20-mesh powder. The apple pomace was then stored in sealed plastic bags at room temperature until processing and analysis were carried out.\n\n### Depectination of apple pomace\n\n500 g apple pomace was transferred to a 15-L stainless steel tank, and acetic acid was injected at a solid versus water ratio of 1:25 (w/v). Pectin extraction was carried out in a 100 °C water bath for 110 min. The liquid was filtered and then completely washed until the extracted apple pomace reached pH 5.0–6.0. Depectinated apple pomace (DAP) was obtained as an air-dried solid (moisture below 8%), and pectin was prepared by 60% ethanol precipitation of the extraction solution.\n\n### Lignin removal with SC treatment\n\n5 g DAP was mixed with 5 g NaClO 2 dissolved in 100 mL of deionized water, and then was transferred to a 500 mL beaker. The pH was adjusted to 4.0 with acetic acid. Lignin extraction was carried out in a 75 °C water bath for 60 min. Then, half the amount of NaClO 2 and acetic acid was subsequently added to the reaction system, and the reaction was subsequently carried out for 1 h. The holocellulose was obtained after washing with deionized water and air-drying until the moisture was less than 8%. The delignation was carried out according to a previously published method for the preparation of holocellulose (Huang et al. 2004 ).\n\n### Hemicellulose extraction\n\nBased on a single parameter and response surface methodology (RSM) experiments, the highest-LR group of raw holocellulose was used as the material to prepare cellulose from DAP. The raw holocellulose was added in a 15% (w/v) ratio with 10% NaOH and reacted in a water bath at 70 °C for 4 h. The mixture was rinsed with water until neutral pH was obtained. The content of each component in the product-raw cellulose after alkali extraction was determined according to the National Renewable Energy Laboratory procedures.\n\n### Scaled-up DAP processing experiment\n\nAccording to the RSM analysis, a verification experiment was performed with 1000 g of DAP in a 15-L tank. NaClO 2 was mixed with deionized water in a ratio of 1:20 (w/v). The pH was adjusted to 4.0 with the assistance of acetic acid. Lignin extraction was carried out in an oil bath for 60 min. Then, half the amount of NaClO 2 and acetic acid was added to the reaction system, and the reaction was carried out for an additional 1 h. Next, the product was treated with 10% NaOH in a 15% (w/v) ratio in a water bath at 70 °C for 4 h to remove hemicellulose and to prepare cellulose from DAP.\n\n### Main constituent analysis\n\nThe composition of all materials and products were determined using the NREL protocol, such as pectin, holocellulose (cellulose, hemicellulose) and lignin (Sluiter et al. 2008 ; Canteri-Schemin et al. 2005 ). Monosaccharide, organic acid, and furan/phenol chemicals were analyzed by HPLC (Agilent 1260 series, Agilent Technologies, USA) on a chromatograph equipped with an HPX-87H column and refractive index detector (RID) detector at 55 °C. The 0.05 M H 2 SO 4 mobile phase was run at a flow rate of 0.6 mL min −1 (Zhang et al. 2017 ). Sample separation was conducted using a Coregel-87H column (Transgenomic Technologies, New Haven, CT, USA). Analysis was conducted on degraded chemicals; polysaccharides, such as monosaccharides, were determined using HPLC, lignin fragments were identified using HPLC and GC–MS, and the two solids were examined using SEM.\n\nHolocellulose purity (HCP) was calculated using Eq. 2 below, in which the monosaccharides containing glucose, xylose, arabinose, mannose, and galactose, as mentioned in the NREL method\n\n### GC–MS analysis\n\nIt is necessary to modify the oxidized supernatant before derivatization. After centrifugation, 4 mL of supernatant was mixed with 4 mL of ethyl acetate and extracted for 15 min to remove water; the supernatant underwent two more 15-min extractions using 4 mL of ethyl acetate. Then, 400 μL N , O -bis(trimethylsilyl) trifluoroacetamide (BSTFA) and 100 μL pyridine were added to 500 μL of supernatant to derivatize for 30 min.\n\nLignin degradation was analyzed by gas chromatography-mass spectrometry (GC–MS) (Finnigan Trace GC Ultra-Trace DSQ, Thermo Fisher Scientific Company, USA) using an instrument equipped with an elastic quartz capillary column (DB-5, 30 m × 0.25 mm i.d., 0.25-μm film thickness) and flame ionization detector (FID). The sample injection volume was 1 μL in a splitless mode. The gas mobile phase was run at 1.0 mL min −1 H 2 (99.99%). The oven temperature program was as follows: 80 °C for 1 min, 10 °C min −1 to 180 °C, and 3.33 °C min −1 to 250 °C. Finally, the temperature was increased to 300 °C at a rate of 17 °C min −1 and was then maintained for 10 min. For MS, electron ionization (EI) was the selected ion source, with an ionization energy of 70 eV and ion source temperature of 250 °C. Scans ranged from 33 to 450 amu at 2.84 scans per second; the solvent delay time was 10 min.\n\n### Experimental design\n\n#### Single parameter experiment\n\nWithout alkali pulping, DPA was directly treated with SC to remove the lignin in acidic solution. The main three parameters, SC loading (4.0–8.0%), temperature (40–80 °C), and pH value (2–6), were tested with respect to lignin removal rate (LR), holocellulose purity (HCP), and total solid recovery (TSR).\n\n#### RSM experiment\n\nBased on the above data from the single parameter experiment, a central composite design (CCD) of the response surface methodology (RSM) experiment was therefore carried out to optimize the delignification process. The three response variables (LR, lignin removal rate; HCP, holocellulose recovery; and TSR, total solid recovery) were statistically analyzed towards the three independent factors (SC loading, temperature, and pH value) with the assistance of computer software (Expert-Design by Stat-Ease, Inc., USA). Seventeen experiments were conducted according to CCD as shown in Table S1. CCD was used to estimate the coefficient of a quadratic model as shown in Eq. 4 :\n\nwhere γ represents the response variable; β 0 was the interception coefficient; β i , β ii and β ij were linear term, quadratic term and interaction term, respectively. X i and X j were the independent variables studied.\n\n## Results and discussion\n\n### Pectin extraction and lignin removal from AP\n\nThe main contents from AP and DAP was compared in Table 1 . The analysis showed that 48.2% of the total carbohydrate of apple pomace consists of glucan, xylan, and pectin. As a common and abundant fruit processing waste, apple pomace supplied a sustainable feedstock for the industrial production of food-grade polysaccharides (Sholly et al. 2011 ). During acidic extraction of AP, acetic acid could provide much moderate hydrogen ions because of its weak acid-dissociation constant. It performed better for pectin release from AP and less corrosive to process equipments, compared with the conversional strong mineral acids processes. Moreover, holocellulose dominated DAP components after the effective depectination step that provides an accessible cellulose resource.\n\n#### Table 1.\n\nAnalysis of all components of different pomace (wt%)\n\nAP apple pomace, DAP depectinated apple pomace\n\nSC in acidic conditions was commonly used for the delignification of cell walls when studying their structure (Chen et al. 2018 ). To investigate the effect of SC treatment of DAP, the oxidation was conducted in a single parameter experiment about three variables of pH value, temperature, and SC loading, as well as three effects of LR, HCP and TSR. Statistical analyses in Fig. 1 a showed that the LR decreased from pH 2.0–6.0. It indicated that a higher H + concentration in the solution led to a more oxidative degradation and solution of lignin. With the addition of acetic acid, the LR reached the highest value of 90.3% at pH 2.0 while the recovery of the holocellulose and TSR were low (85.0% and 62.3%, respectively). According to a previous study (Nan et al. 2018 ), the loss of holocellulose was due to the fact that the glycosidic bonds of cellulose were significantly affected by the H + concentration in hot solution. Additionally, the high H + loading also damages the bonds between lignin–carbohydrate complex, resulting in a large amount of hemicellulose dissolve.\n\n#### Fig. 1.\n\nSingle parameter analysis of sodium chlorite (SC) oxidation on depectinated apple pomace (DAP); a effect of pH value (2–6) on the SC loading of 4.0% (w/v) at 70 °C; b effect of temperature (40–80 °C) on the SC loading of 4.0% (w/v) at pH 4; c effect of SC loading (4–8%) on the pH 4 at 70 °C\n\nAs shown in Fig. 1 b, the LR increased with the processing temperature rose. There was minimal LR between 70 and 80 °C, with a small increase of 3.8%, and LR reached the highest value of 88.3% at 80 °C. On the consideration of TSR and processing energy consumption, we would like to process DAP at 70 °C for holocellulose preparation.\n\nSC loading below 5.0% obviously influenced the LR as shown in Fig. 1 c. Specifically, the LR, cellulose recovery and hemicellulose recovery were 85.6%, 93.7%, and 91.7% respectively at the SC loading of 5.0%. However, the LR increased slowly within 5–8% of SC loading while TSR decreased markedly from 77.6 to 62.5%.\n\n### RSM experimental analysis of delignification process\n\nBased on the above data, a RSM experiment was therefore carried out to optimize the delignification process. Seventeen experiments were conducted according to CCD, as shown in Table 2 .\n\n#### Table 2.\n\nCentral composite design (CCD) for optimization of sodium chlorite (SC) degradation and the results of the lignin removal rate (LR), holocellulose purity (HCP), and total solid recovery (TSR)\n\nAccording to the CCD design, the central points presented were 90.47% ± 0.02% for LR, 95.25% ± 0.01% for HCP, and 69.79% ± 0.01% for TSR under the predicted conditions of pH 4.00 at 66.7 °C, and 5.50 w/v SC loading. The error of each central point was less than 10%. Additionally, the increased pH value prevented the improvement of LR, while it helped to maintain the amounts of HCP and TSR as what did by the low temperature and SC loading.\n\nANOVA was performed for the model adequacy, and the related data for LR, HCP, and TSR were presented in Table 3 . The model prob > F of LR, HCP, and TSR were all less than 0.0500 (0.0319, 0.0464, and 0.0071, respectively), which suggested three significant models. The model constructed was considered predictive according to the F-test. The F 9,7 (4.40) calculated for LR was higher than that of F 9,7 (4.11) at a 97% confidence level, which showed that the model adequately explained the experimental data variation. The F 5,2 (51.44) calculated for LR was lower than F 5,2 tabulated (62.39), indicating that the model could be used to make predictions. Additionally, the same situation was applied to HCP and TSR.\n\n#### Table 3.\n\nANOVA of response surface quadratic model\n\nLR lignin removal rate, HCP holocellulose purity, TSR total solid recovery\n\nAccording to Eqs. 2 , 3 , and 4 , the value of coefficient estimate for temperature and SC loading was negative towards HCP and TSR, which indicated that the increase of the two factors could decrease the HCP and TSR. As previously mentioned, high temperature would hence fracture both cellulose and hemicellulose, which was the main reason for the TSR following shrinkage.\n\nX i and X j were independent variables representing the experimental factor levels (X 1 = pH value, X 2 = temperature, and X 3 = SC loading); γ i and γ j were dependent variables that represent the predicted response (γ 1 = LR, γ 1 = HCP, γ 1 = TSR).",
+      "paragraphs": [
+        "# Co-preparation of pectin and cellulose from apple pomace by a sequential process",
+        "### Yicong Ma",
+        "### Jing Luo",
+        "### Yong Xu",
+        "## Abstract",
+        "Apple pomace contains a plentiful pectin and cellulose resource which coexist with lignin and hemicellulose by a complex chemical and physical association in the plant cell walls. To increase the value and promote the utilization of apple pomace, it was used to produce pectin and cellulose by chemical treatments. In the case of 110 min, 10% (w/w) acetic acid and 100 °C, extraction yield of pectin reached 19.6%. Response surface methodology was applied to determine the main factors affecting the lignin removal rate (LR). LR was optimal at 70 °C, pH 4.0 and 6.0% NaClO 2 concentration for 2 h in a 20% (w/v) ratio. These conditions removed 89.8% lignin from depectinated apple pomace followed by sodium hydroxide treatment for the cellulose. Cellulose was achieved more than 80.7%. Consequently, a large-scale experimental analysis showed that 196.0 g of pectin and 243.9 g of cellulose (90.4% purity) was collectively prepared from 1000 g of apple pomace.",
+        "### Electronic supplementary material",
+        "The online version of this article (10.1007/s13197-019-03877-5) contains supplementary material, which is available to authorized users.",
+        "Keywords: Apple pomace, Pectin, Cellulose, Acetic acid extraction, Sodium chlorite treatment, Sequential process",
+        "## Introduction",
+        "Apple pomace (AP), the main apple residue obtained after juice and cider making, was an abundant biomass source with an annual production of approximately 680 million metric tons worldwide (Wang et al. 2007 ). Due to the higher content of polygalacturonic acid, apple pomace was mainly used to extract pectin. Meanwhile, a small amount of tannin pigments and antioxidants were also extracted from apple pomace (Masoodi et al. 2002 ; Srivastava and Malviya 2011 ). The pectin and pigments compose only 20% of apple pomace weight, and therefore, more mass was usually left as solid waste after the above extraction processes (Sudha et al. 2007 ). Holocellulose-containing cellulose and hemicellulose, which were non-pectin carbohydrate constituents, are still contained in the solid waste and could be used for secondary food and non-food uses, especially in the production of value-added cellulose that was greatly beneficial for waste recourse processing economics (Schieber et al. 2003 ).",
+        "In most plants, the cellulose in the cell walls coexists with hemicellulose and lignin in the complex physical and chemical association. Depectinated apple pomace contained greater than 20% klason lignin due to insoluble polyphenols (Hijosa-Valsero et al. 2017 ). It was necessary to remove lignin for good holocellulose preparation and high purity cellulose production (Szymanska-Chargot et al. 2017 ). By chemical and biological treatments of plant materials, lignin could be separated from holocellulose by dissolution in hot alkali, as well as oxidant, enzymatic and bacterial degradation (Bhushan et al. 2008 ). Conventional alkaline pulping was widely used for woody delignification until sufficient concerns was raised with the severe environmental consequences (Canteri-Schemin et al. 2005 ). Oxidative delignification was more effective (Ćetković et al. 2008 ), and acid-chlorite treatment conducted under milder conditions, while utilizing a mixed solution of acetic acid and sodium chlorite (SC), has been considered to be one of the most well-established methods in lignin removal (LR) (Hubbell and Ragauskas 2010 ). Acidified sodium chlorite solution quickly dissociated into highly reactive chlorine anion (ClO 2 − ) and chloride anion (Cl − ) to primarily act on lignin while also affecting polysaccharides to a lesser extent (Abdel-Halim 2014 ).",
+        "Herein, to obtain holocellulose, apple pomace was sequentially processed by depectination and delignification with acetic acid and sodium hydroxide, respectively. The delignification processing parameters were optimized and evaluated during SC treatment, and the oxidative degradation profiles were characterized by gas chromatography–mass spectrometry (GC–MS) analysis of lignin, cellulose, and hemicellulose constituents. Treatment with sodium hydroxide was therefore carried out for the separation of hemicellulose and cellulose. On the basis of a scaled-up experiment, a mass balance diagram was finally presented for pectin, holocellulose, and cellulose production from apple pomace.",
+        "## Materials and methods",
+        "### Materials",
+        "Fresh Gala apples was obtained from Shan Xi province. Sodium chlorite and acetic acid were purchased from Sinopharm Chemical Reagent Co. Ltd. (Nanjing, China). All other chemicals and solvents used in this study were of analytical grade. The organic solvents used for high-performance liquid chromatography (HPLC) and gas chromatography (GC) were from Thermo Fisher Scientific, USA.",
+        "### Preparation of apple pomace",
+        "Two hundred fresh apples were squeezed in a fruit juicer, and the remaining pulp was washed thoroughly with 10 volumes of deionized water. The resulting solids were air-dried until the amount of moisture was below 8% and then were ground into 20-mesh powder. The apple pomace was then stored in sealed plastic bags at room temperature until processing and analysis were carried out.",
+        "### Depectination of apple pomace",
+        "500 g apple pomace was transferred to a 15-L stainless steel tank, and acetic acid was injected at a solid versus water ratio of 1:25 (w/v). Pectin extraction was carried out in a 100 °C water bath for 110 min. The liquid was filtered and then completely washed until the extracted apple pomace reached pH 5.0–6.0. Depectinated apple pomace (DAP) was obtained as an air-dried solid (moisture below 8%), and pectin was prepared by 60% ethanol precipitation of the extraction solution.",
+        "### Lignin removal with SC treatment",
+        "5 g DAP was mixed with 5 g NaClO 2 dissolved in 100 mL of deionized water, and then was transferred to a 500 mL beaker. The pH was adjusted to 4.0 with acetic acid. Lignin extraction was carried out in a 75 °C water bath for 60 min. Then, half the amount of NaClO 2 and acetic acid was subsequently added to the reaction system, and the reaction was subsequently carried out for 1 h. The holocellulose was obtained after washing with deionized water and air-drying until the moisture was less than 8%. The delignation was carried out according to a previously published method for the preparation of holocellulose (Huang et al. 2004 ).",
+        "### Hemicellulose extraction",
+        "Based on a single parameter and response surface methodology (RSM) experiments, the highest-LR group of raw holocellulose was used as the material to prepare cellulose from DAP. The raw holocellulose was added in a 15% (w/v) ratio with 10% NaOH and reacted in a water bath at 70 °C for 4 h. The mixture was rinsed with water until neutral pH was obtained. The content of each component in the product-raw cellulose after alkali extraction was determined according to the National Renewable Energy Laboratory procedures.",
+        "### Scaled-up DAP processing experiment",
+        "According to the RSM analysis, a verification experiment was performed with 1000 g of DAP in a 15-L tank. NaClO 2 was mixed with deionized water in a ratio of 1:20 (w/v). The pH was adjusted to 4.0 with the assistance of acetic acid. Lignin extraction was carried out in an oil bath for 60 min. Then, half the amount of NaClO 2 and acetic acid was added to the reaction system, and the reaction was carried out for an additional 1 h. Next, the product was treated with 10% NaOH in a 15% (w/v) ratio in a water bath at 70 °C for 4 h to remove hemicellulose and to prepare cellulose from DAP.",
+        "### Main constituent analysis",
+        "The composition of all materials and products were determined using the NREL protocol, such as pectin, holocellulose (cellulose, hemicellulose) and lignin (Sluiter et al. 2008 ; Canteri-Schemin et al. 2005 ). Monosaccharide, organic acid, and furan/phenol chemicals were analyzed by HPLC (Agilent 1260 series, Agilent Technologies, USA) on a chromatograph equipped with an HPX-87H column and refractive index detector (RID) detector at 55 °C. The 0.05 M H 2 SO 4 mobile phase was run at a flow rate of 0.6 mL min −1 (Zhang et al. 2017 ). Sample separation was conducted using a Coregel-87H column (Transgenomic Technologies, New Haven, CT, USA). Analysis was conducted on degraded chemicals; polysaccharides, such as monosaccharides, were determined using HPLC, lignin fragments were identified using HPLC and GC–MS, and the two solids were examined using SEM.",
+        "Holocellulose purity (HCP) was calculated using Eq. 2 below, in which the monosaccharides containing glucose, xylose, arabinose, mannose, and galactose, as mentioned in the NREL method",
+        "### GC–MS analysis",
+        "It is necessary to modify the oxidized supernatant before derivatization. After centrifugation, 4 mL of supernatant was mixed with 4 mL of ethyl acetate and extracted for 15 min to remove water; the supernatant underwent two more 15-min extractions using 4 mL of ethyl acetate. Then, 400 μL N , O -bis(trimethylsilyl) trifluoroacetamide (BSTFA) and 100 μL pyridine were added to 500 μL of supernatant to derivatize for 30 min.",
+        "Lignin degradation was analyzed by gas chromatography-mass spectrometry (GC–MS) (Finnigan Trace GC Ultra-Trace DSQ, Thermo Fisher Scientific Company, USA) using an instrument equipped with an elastic quartz capillary column (DB-5, 30 m × 0.25 mm i.d., 0.25-μm film thickness) and flame ionization detector (FID). The sample injection volume was 1 μL in a splitless mode. The gas mobile phase was run at 1.0 mL min −1 H 2 (99.99%). The oven temperature program was as follows: 80 °C for 1 min, 10 °C min −1 to 180 °C, and 3.33 °C min −1 to 250 °C. Finally, the temperature was increased to 300 °C at a rate of 17 °C min −1 and was then maintained for 10 min. For MS, electron ionization (EI) was the selected ion source, with an ionization energy of 70 eV and ion source temperature of 250 °C. Scans ranged from 33 to 450 amu at 2.84 scans per second; the solvent delay time was 10 min.",
+        "### Experimental design",
+        "#### Single parameter experiment",
+        "Without alkali pulping, DPA was directly treated with SC to remove the lignin in acidic solution. The main three parameters, SC loading (4.0–8.0%), temperature (40–80 °C), and pH value (2–6), were tested with respect to lignin removal rate (LR), holocellulose purity (HCP), and total solid recovery (TSR).",
+        "#### RSM experiment",
+        "Based on the above data from the single parameter experiment, a central composite design (CCD) of the response surface methodology (RSM) experiment was therefore carried out to optimize the delignification process. The three response variables (LR, lignin removal rate; HCP, holocellulose recovery; and TSR, total solid recovery) were statistically analyzed towards the three independent factors (SC loading, temperature, and pH value) with the assistance of computer software (Expert-Design by Stat-Ease, Inc., USA). Seventeen experiments were conducted according to CCD as shown in Table S1. CCD was used to estimate the coefficient of a quadratic model as shown in Eq. 4 :",
+        "where γ represents the response variable; β 0 was the interception coefficient; β i , β ii and β ij were linear term, quadratic term and interaction term, respectively. X i and X j were the independent variables studied.",
+        "## Results and discussion",
+        "### Pectin extraction and lignin removal from AP",
+        "The main contents from AP and DAP was compared in Table 1 . The analysis showed that 48.2% of the total carbohydrate of apple pomace consists of glucan, xylan, and pectin. As a common and abundant fruit processing waste, apple pomace supplied a sustainable feedstock for the industrial production of food-grade polysaccharides (Sholly et al. 2011 ). During acidic extraction of AP, acetic acid could provide much moderate hydrogen ions because of its weak acid-dissociation constant. It performed better for pectin release from AP and less corrosive to process equipments, compared with the conversional strong mineral acids processes. Moreover, holocellulose dominated DAP components after the effective depectination step that provides an accessible cellulose resource.",
+        "#### Table 1.",
+        "Analysis of all components of different pomace (wt%)",
+        "AP apple pomace, DAP depectinated apple pomace",
+        "SC in acidic conditions was commonly used for the delignification of cell walls when studying their structure (Chen et al. 2018 ). To investigate the effect of SC treatment of DAP, the oxidation was conducted in a single parameter experiment about three variables of pH value, temperature, and SC loading, as well as three effects of LR, HCP and TSR. Statistical analyses in Fig. 1 a showed that the LR decreased from pH 2.0–6.0. It indicated that a higher H + concentration in the solution led to a more oxidative degradation and solution of lignin. With the addition of acetic acid, the LR reached the highest value of 90.3% at pH 2.0 while the recovery of the holocellulose and TSR were low (85.0% and 62.3%, respectively). According to a previous study (Nan et al. 2018 ), the loss of holocellulose was due to the fact that the glycosidic bonds of cellulose were significantly affected by the H + concentration in hot solution. Additionally, the high H + loading also damages the bonds between lignin–carbohydrate complex, resulting in a large amount of hemicellulose dissolve.",
+        "#### Fig. 1.",
+        "Single parameter analysis of sodium chlorite (SC) oxidation on depectinated apple pomace (DAP); a effect of pH value (2–6) on the SC loading of 4.0% (w/v) at 70 °C; b effect of temperature (40–80 °C) on the SC loading of 4.0% (w/v) at pH 4; c effect of SC loading (4–8%) on the pH 4 at 70 °C",
+        "As shown in Fig. 1 b, the LR increased with the processing temperature rose. There was minimal LR between 70 and 80 °C, with a small increase of 3.8%, and LR reached the highest value of 88.3% at 80 °C. On the consideration of TSR and processing energy consumption, we would like to process DAP at 70 °C for holocellulose preparation.",
+        "SC loading below 5.0% obviously influenced the LR as shown in Fig. 1 c. Specifically, the LR, cellulose recovery and hemicellulose recovery were 85.6%, 93.7%, and 91.7% respectively at the SC loading of 5.0%. However, the LR increased slowly within 5–8% of SC loading while TSR decreased markedly from 77.6 to 62.5%.",
+        "### RSM experimental analysis of delignification process",
+        "Based on the above data, a RSM experiment was therefore carried out to optimize the delignification process. Seventeen experiments were conducted according to CCD, as shown in Table 2 .",
+        "#### Table 2.",
+        "Central composite design (CCD) for optimization of sodium chlorite (SC) degradation and the results of the lignin removal rate (LR), holocellulose purity (HCP), and total solid recovery (TSR)",
+        "According to the CCD design, the central points presented were 90.47% ± 0.02% for LR, 95.25% ± 0.01% for HCP, and 69.79% ± 0.01% for TSR under the predicted conditions of pH 4.00 at 66.7 °C, and 5.50 w/v SC loading. The error of each central point was less than 10%. Additionally, the increased pH value prevented the improvement of LR, while it helped to maintain the amounts of HCP and TSR as what did by the low temperature and SC loading.",
+        "ANOVA was performed for the model adequacy, and the related data for LR, HCP, and TSR were presented in Table 3 . The model prob > F of LR, HCP, and TSR were all less than 0.0500 (0.0319, 0.0464, and 0.0071, respectively), which suggested three significant models. The model constructed was considered predictive according to the F-test. The F 9,7 (4.40) calculated for LR was higher than that of F 9,7 (4.11) at a 97% confidence level, which showed that the model adequately explained the experimental data variation. The F 5,2 (51.44) calculated for LR was lower than F 5,2 tabulated (62.39), indicating that the model could be used to make predictions. Additionally, the same situation was applied to HCP and TSR.",
+        "#### Table 3.",
+        "ANOVA of response surface quadratic model",
+        "LR lignin removal rate, HCP holocellulose purity, TSR total solid recovery",
+        "According to Eqs. 2 , 3 , and 4 , the value of coefficient estimate for temperature and SC loading was negative towards HCP and TSR, which indicated that the increase of the two factors could decrease the HCP and TSR. As previously mentioned, high temperature would hence fracture both cellulose and hemicellulose, which was the main reason for the TSR following shrinkage.",
+        "X i and X j were independent variables representing the experimental factor levels (X 1 = pH value, X 2 = temperature, and X 3 = SC loading); γ i and γ j were dependent variables that represent the predicted response (γ 1 = LR, γ 1 = HCP, γ 1 = TSR)."
+      ],
+      "word_count": 2705,
+      "is_empty": false,
+      "author": "✉ Corresponding author.",
+      "publisher": "PubMed Central (PMC)",
+      "published_date": "",
+      "fetched_at": "2026-12-30T07:13:24.675097+00:00",
+      "outbound_links": [
+        "https://doi.org/10.1007/s13197-019-03877-5",
+        "https://pubmed.ncbi.nlm.nih.gov/?term=\"Ma%20Y\"[Author]",
+        "https://pubmed.ncbi.nlm.nih.gov/?term=\"Luo%20J\"[Author]",
+        "https://pubmed.ncbi.nlm.nih.gov/?term=\"Xu%20Y\"[Author]",
+        "https://pubmed.ncbi.nlm.nih.gov/31477980/",
+        "https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=6706486_13197_2019_3877_Fig1_HTML.jpg",
+        "https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=6706486_13197_2019_3877_Fig2_HTML.jpg",
+        "https://www.ncbi.nlm.nih.gov/core/lw/2.0/html/tileshop_pmc/tileshop_pmc_inline.html?title=Click%20on%20image%20to%20zoom&p=PMC3&id=6706486_13197_2019_3877_Fig3_HTML.jpg",
+        "https://doi.org/10.1016/j.arabjc.2013.05.006",
+        "https://scholar.google.com/scholar_lookup?journal=Arab%20J%20Chem&title=Chemical%20modification%20of%20cellulose%20extracted%20from%20sugarcane%20bagasse:%20preparation%20of%20hydroxyethyl%20cellulose&author=ES%20Abdel-Halim&volume=7&issue=3&publication_year=2014&pages=362-371&doi=10.1016/j.arabjc.2013.05.006&",
+        "https://doi.org/10.1080/07388550802368895",
+        "https://pubmed.ncbi.nlm.nih.gov/19051107/",
+        "https://scholar.google.com/scholar_lookup?journal=Crit%20Rev%20Biotechnol&title=Processing%20of%20apple%20pomace%20for%20bioactive%20molecules&author=S%20Bhushan&author=K%20Kalia&author=M%20Sharma&author=B%20Singh&author=PS%20Ahuja&volume=28&issue=4&publication_year=2008&pages=285-296&pmid=19051107&doi=10.1080/07388550802368895&",
+        "https://doi.org/10.1016/j.compscitech.2007.04.013",
+        "https://scholar.google.com/scholar_lookup?journal=Compos%20Sci%20Technol&title=Supermolecular%20structure%20and%20thermal%20properties%20of%20poly(ethylene%20terephthalate)/lignin%20composites&author=M%20Canetti&author=F%20Bertini&volume=67&issue=15%E2%80%9316&publication_year=2007&pages=3151-3157&doi=10.1016/j.compscitech.2007.04.013&",
+        "https://doi.org/10.1590/S1516-89132005000200013",
+        "https://scholar.google.com/scholar_lookup?journal=Braz%20Arch%20Biol%20Technol&title=Extraction%20of%20pectin%20from%20apple%20pomace&author=MH%20Canteri-Schemin&author=HCR%20Fertonani&author=N%20Waszczynskyj&author=G%20Wosiacki&volume=48&issue=2&publication_year=2005&pages=259-266&doi=10.1590/S1516-89132005000200013&",
+        "https://doi.org/10.1016/j.foodchem.2007.12.046",
+        "https://pubmed.ncbi.nlm.nih.gov/26003356/",
+        "https://scholar.google.com/scholar_lookup?journal=Food%20Chem&title=Assessment%20of%20polyphenolic%20content%20and%20in%20vitro%20antiradical%20characteristics%20of%20apple%20pomace&author=G%20%C4%86etkovi%C4%87&author=J%20%C4%8Canadanovi%C4%87-Brunet&author=S%20Djilas&author=S%20Savatovi%C4%87&author=A%20Mandi%C4%87&volume=109&issue=2&publication_year=2008&pages=340-347&pmid=26003356&doi=10.1016/j.foodchem.2007.12.046&",
+        "https://doi.org/10.1016/j.indcrop.2018.08.071",
+        "https://scholar.google.com/scholar_lookup?journal=Ind%20Crops%20Prod&title=Evaluating%20the%20production%20of%20monosaccharides%20and%20xylooligosaccharides%20from%20the%20pre-hydrolysis%20liquor%20of%20kraft%20pulping%20process%20by%20acid%20and%20enzymatic%20hydrolysis&author=X%20Chen&author=X%20Cao&author=S%20Sun&author=T%20Yuan&author=Q%20Shi&volume=124&publication_year=2018&pages=906-911&doi=10.1016/j.indcrop.2018.08.071&",
+        "https://doi.org/10.1007/s10924-017-1164-5",
+        "https://scholar.google.com/scholar_lookup?journal=J%20Polym%20Environ&title=Cellulose%20fiber%20isolation%20and%20characterization%20from%20sweet%20blue%20lupin%20hull%20and%20canola%20straw&author=D%20Ciftci&author=RA%20Flores&author=MDA%20Salda%C3%B1a&volume=26&issue=7&publication_year=2018&pages=2773-2781&doi=10.1007/s10924-017-1164-5&",
+        "https://doi.org/10.1089/ees.2017.0262",
+        "https://scholar.google.com/scholar_lookup?journal=Environ%20Eng%20Sci&title=Comparing%20acidic%20sodium%20hypochlorite%20and%20sodium%20chlorite%20solutions%20for%20controlling%20nitrogen%20oxides%20emission&author=BR%20Deshwal&author=N%20Kundu&volume=35&issue=5&publication_year=2018&pages=430-436&doi=10.1089/ees.2017.0262&",
+        "https://doi.org/10.1007/s00253-017-8522-z",
+        "https://pubmed.ncbi.nlm.nih.gov/28932978/",
+        "https://scholar.google.com/scholar_lookup?journal=Appl%20Microbiol%20Biotechnol&title=Biobutanol%20production%20from%20apple%20pomace:%20the%20importance%20of%20pretreatment%20methods%20on%20the%20fermentability%20of%20lignocellulosic%20agro-food%20wastes&author=M%20Hijosa-Valsero&author=AI%20Paniagua-Garc%C3%ADa&author=R%20D%C3%ADez-Antol%C3%ADnez&volume=101&issue=21&publication_year=2017&pages=8041-8052&pmid=28932978&doi=10.1007/s00253-017-8522-z&",
+        "https://doi.org/10.1002/app.20478",
+        "https://scholar.google.com/scholar_lookup?journal=J%20Appl%20Polym%20Sci&title=Soy%20protein%20isolate/kraft%20lignin%20composites%20compatibilized%20with%20methylene%20diphenyl%20diisocyanate&author=J%20Huang&author=L%20Zhang&author=H%20Wei&author=X%20Cao&volume=93&issue=2&publication_year=2004&pages=624-629&doi=10.1002/app.20478&",
+        "https://doi.org/10.1016/j.biortech.2010.04.029",
+        "https://pubmed.ncbi.nlm.nih.gov/20471250/",
+        "https://scholar.google.com/scholar_lookup?journal=Bioresour%20Technol&title=Effect%20of%20acid-chlorite%20delignification%20on%20cellulose%20degree%20of%20polymerization&author=CA%20Hubbell&author=AJ%20Ragauskas&volume=101&issue=19&publication_year=2010&pages=7410-7415&pmid=20471250&doi=10.1016/j.biortech.2010.04.029&",
+        "https://doi.org/10.1023/A:1015264032164",
+        "https://pubmed.ncbi.nlm.nih.gov/12049144/",
+        "https://scholar.google.com/scholar_lookup?journal=Plant%20Foods%20Hum%20Nutr&title=Use%20of%20apple%20pomace%20as%20a%20source%20of%20dietary%20fiber%20in%20cakes&author=FA%20Masoodi&author=B%20Sharma&author=GS%20Chauhan&volume=57&issue=2&publication_year=2002&pages=121-128&pmid=12049144&doi=10.1023/A:1015264032164&",
+        "https://doi.org/10.1016/j.biortech.2018.03.106",
+        "https://pubmed.ncbi.nlm.nih.gov/29669312/",
+        "https://scholar.google.com/scholar_lookup?journal=Bioresour%20Technol&title=Simplified%20sodium%20chlorite%20pretreatment%20for%20carbohydrates%20retention%20and%20efficient%20enzymatic%20saccharification%20of%20silvergrass&author=Y%20Nan&author=L%20Jia&author=M%20Yang&author=D%20Xin&author=Y%20Qin&volume=261&publication_year=2018&pages=223-231&pmid=29669312&doi=10.1016/j.biortech.2018.03.106&",
+        "https://doi.org/10.1016/S1466-8564(02)00087-5",
+        "https://scholar.google.com/scholar_lookup?journal=Innov%20Food%20Sci%20Emerg%20Technol&title=A%20new%20process%20for%20the%20combined%20recovery%20of%20pectin%20and%20phenolic%20compounds%20from%20apple%20pomace&author=A%20Schieber&author=P%20Hilt&author=HU%20Endre%C3%9F&author=C%20Rentschler&author=R%20Carle&volume=4&issue=1&publication_year=2003&pages=99-107&doi=10.1016/S1466-8564(02)00087-5&",
+        "https://doi.org/10.2527/jas.2010-2891",
+        "https://pubmed.ncbi.nlm.nih.gov/21317344/",
+        "https://scholar.google.com/scholar_lookup?journal=J%20Anim%20Sci&title=Effect%20of%20fermentation%20of%20cereals%20on%20the%20degradation%20of%20polysaccharides%20and%20other%20macronutrients%20in%20the%20gastrointestinal%20tract%20of%20growing%20pigs&author=DM%20Sholly&author=H%20J%C3%B8rgensen&author=AL%20Sutton&author=BT%20Richert&author=KE%20Bach%20Knudsen&volume=89&issue=7&publication_year=2011&pages=2096-2105&pmid=21317344&doi=10.2527/jas.2010-2891&",
+        "https://scholar.google.com/scholar_lookup?journal=Indian%20J%20Nat%20Prod%20Resour&title=Sources%20of%20pectin,%20extraction%20and%20its%20applications%20in%20pharmaceutical%20industry%E2%80%94an%20overview&author=P%20Srivastava&author=R%20Malviya&volume=2&publication_year=2011&pages=10-18&",
+        "https://doi.org/10.1016/j.foodchem.2006.12.016",
+        "https://scholar.google.com/scholar_lookup?journal=Food%20Chem&title=Apple%20pomace%20as%20a%20source%20of%20dietary%20fiber%20and%20polyphenols%20and%20its%20effect%20on%20the%20rheological%20characteristics%20and%20cake%20making&author=ML%20Sudha&author=V%20Baskaran&author=K%20Leelavathi&volume=104&issue=2&publication_year=2007&pages=686-692&doi=10.1016/j.foodchem.2006.12.016&",
+        "https://doi.org/10.3390/polym9100495",
+        "https://pubmed.ncbi.nlm.nih.gov/30965797/"
+      ],
+      "citation_count": 50,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    }
+  ],
+  "failed_urls": [
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0926669026017437",
+      "error": "Skipped because robots.txt disallows automated access."
+    },
+    {
+      "url": "https://www.researchgate.net/publication/367304265_New_Sources_of_Pectin_Extraction_Processing_and_Industrial_Applications",
+      "error": "Access restricted or rate-limited (HTTP 403)."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0023643819309831",
+      "error": "Skipped because robots.txt disallows automated access."
+    },
+    {
+      "url": "https://www.mdpi.com/2079-6412/11/8/922",
+      "error": "Skipped because robots.txt disallows automated access."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S2405844022019429",
+      "error": "Skipped because robots.txt disallows automated access."
+    },
+    {
+      "url": "https://www.mdpi.com/2079-6412/11/8/922",
+      "error": "Skipped because robots.txt disallows automated access."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0141813024028071",
+      "error": "Skipped because robots.txt disallows automated access."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S2772753X23000126",
+      "error": "Skipped because robots.txt disallows automated access."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-001",
+      "claim_text": "Apple pomace is a primary source of pectin.",
+      "source_url": "https://www.intechopen.com/chapters/85664",
+      "source_title": "New Sources of Pectin: Extraction, Processing, and Industrial Applications",
+      "supporting_text": "This class of natural polysaccharide is found primarily in citrus fruits and apple pomace.",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim_text": "Pectin is used in the food industry.",
+      "source_url": "https://www.intechopen.com/chapters/85664",
+      "source_title": "New Sources of Pectin: Extraction, Processing, and Industrial Applications",
+      "supporting_text": "Pectin has been used in different sectors of the industry, among which the food, pharmaceutical, cosmetic, and paper industries stand out.",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim_text": "Pectin is used in the pharmaceutical industry.",
+      "source_url": "https://www.intechopen.com/chapters/85664",
+      "source_title": "New Sources of Pectin: Extraction, Processing, and Industrial Applications",
+      "supporting_text": "Pectin has been used in different sectors of the industry, among which the food, pharmaceutical, cosmetic, and paper industries stand out.",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim_text": "Apple cider vinegar is used in salad dressings.",
+      "source_url": "https://en.wikipedia.org/wiki/Apple_cider_vinegar",
+      "source_title": "Apple cider vinegar - Wikipedia",
+      "supporting_text": "Apple cider vinegar , or cider vinegar , is a vinegar made from cider , [ 1 ] and used in salad dressings, marinades , vinaigrettes , food preservatives , and chutneys .",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-005",
+      "claim_text": "Apple cider vinegar is used in marinades.",
+      "source_url": "https://en.wikipedia.org/wiki/Apple_cider_vinegar",
+      "source_title": "Apple cider vinegar - Wikipedia",
+      "supporting_text": "Apple cider vinegar , or cider vinegar , is a vinegar made from cider , [ 1 ] and used in salad dressings, marinades , vinaigrettes , food preservatives , and chutneys .",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-006",
+      "claim_text": "Apple cider vinegar is used as a food preservative.",
+      "source_url": "https://en.wikipedia.org/wiki/Apple_cider_vinegar",
+      "source_title": "Apple cider vinegar - Wikipedia",
+      "supporting_text": "Apple cider vinegar , or cider vinegar , is a vinegar made from cider , [ 1 ] and used in salad dressings, marinades , vinaigrettes , food preservatives , and chutneys .",
+      "claim_type": "factual"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EVD-001",
+      "claim_id": "CLM-006",
+      "source_url": "https://www.intechopen.com/chapters/85664",
+      "source_title": "New Sources of Pectin: Extraction, Processing, and Industrial Applications",
+      "source_domain": "intechopen.com",
+      "passage": "One of the most important polysaccharides in the vegetal kingdom is pectin. This class of natural polysaccharide is found primarily in citrus fruits and apple pomace. Pectin has been used in different sectors of the industry, among which the food, pharmaceutical, cosmetic, and paper industries stand out. Today, there is a growing demand for this type of hydrocolloid, where both the scientific and industrial fields have focused on using new sources of pectin and developing novel extraction methods. This chapter describes the chemical structure of pectin and its main chemical characteristics. Th",
+      "retrieved_at": "2026-12-30T07:12:57.474793+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-002",
+      "claim_id": "CLM-002",
+      "source_url": "https://savorysuitcase.com/the-role-of-apple-cider-vinegar-in-food-preservation/",
+      "source_title": "The Role of Apple Cider Vinegar in Food Preservation",
+      "source_domain": "savorysuitcase.com",
+      "passage": "As consumers become more health-conscious and environmentally aware, the demand for natural preservatives like apple cider vinegar is on the rise. This trend is driving innovation in the food industry.",
+      "retrieved_at": "2026-12-30T07:13:17.538070+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-003",
+      "claim_id": "CLM-004",
+      "source_url": "https://www.allrecipes.com/recipe/8391899/apple-cider-vinaigrette/",
+      "source_title": "Apple Cider Vinaigrette",
+      "source_domain": "allrecipes.com",
+      "passage": "- Whisk apple cider vinegar, Dijon mustard, maple syrup, salt, and pepper together in a small bowl. Add olive oil and whisk until incorporated.",
+      "retrieved_at": "2026-12-30T07:13:17.295578+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-004",
+      "claim_id": "CLM-004",
+      "source_url": "https://www.allrecipes.com/apple-cider-marinade-recipe-11790245",
+      "source_title": "Apple Cider Marinade",
+      "source_domain": "allrecipes.com",
+      "passage": "Cider vinegar adds tangy, floral, and subtly sweet notes to everything it touches. Infuse pork, chicken, or tofu with bright apple flavor using this mustard-forward marinade. This recipe makes enough marinade for 2 to 3 pounds meat.",
+      "retrieved_at": "2026-12-30T07:13:17.438675+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-005",
+      "claim_id": "CLM-005",
+      "source_url": "https://www.allrecipes.com/recipe/8391899/apple-cider-vinaigrette/",
+      "source_title": "Apple Cider Vinaigrette",
+      "source_domain": "allrecipes.com",
+      "passage": "- Whisk apple cider vinegar, Dijon mustard, maple syrup, salt, and pepper together in a small bowl. Add olive oil and whisk until incorporated.",
+      "retrieved_at": "2026-12-30T07:13:17.295578+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-006",
+      "claim_id": "CLM-005",
+      "source_url": "https://www.allrecipes.com/apple-cider-marinade-recipe-11790245",
+      "source_title": "Apple Cider Marinade",
+      "source_domain": "allrecipes.com",
+      "passage": "Cider vinegar adds tangy, floral, and subtly sweet notes to everything it touches. Infuse pork, chicken, or tofu with bright apple flavor using this mustard-forward marinade. This recipe makes enough marinade for 2 to 3 pounds meat.",
+      "retrieved_at": "2026-12-30T07:13:17.438675+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-007",
+      "claim_id": "CLM-006",
+      "source_url": "https://www.allrecipes.com/recipe/8391899/apple-cider-vinaigrette/",
+      "source_title": "Apple Cider Vinaigrette",
+      "source_domain": "allrecipes.com",
+      "passage": "- Whisk apple cider vinegar, Dijon mustard, maple syrup, salt, and pepper together in a small bowl. Add olive oil and whisk until incorporated.",
+      "retrieved_at": "2026-12-30T07:13:17.295578+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-008",
+      "claim_id": "CLM-006",
+      "source_url": "https://www.allrecipes.com/apple-cider-marinade-recipe-11790245",
+      "source_title": "Apple Cider Marinade",
+      "source_domain": "allrecipes.com",
+      "passage": "Cider vinegar adds tangy, floral, and subtly sweet notes to everything it touches. Infuse pork, chicken, or tofu with bright apple flavor using this mustard-forward marinade. This recipe makes enough marinade for 2 to 3 pounds meat.",
+      "retrieved_at": "2026-12-30T07:13:17.438675+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-009",
+      "claim_id": "CLM-006",
+      "source_url": "https://savorysuitcase.com/the-role-of-apple-cider-vinegar-in-food-preservation/",
+      "source_title": "The Role of Apple Cider Vinegar in Food Preservation",
+      "source_domain": "savorysuitcase.com",
+      "passage": "- Apple cider vinegar’s high acidity and antimicrobial properties make it an effective natural food preservative.",
+      "retrieved_at": "2026-12-30T07:13:17.538070+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-010",
+      "claim_id": "CLM-001",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6706486/",
+      "source_title": "Co-preparation of pectin and cellulose from apple pomace by a sequential process",
+      "source_domain": "pmc.ncbi.nlm.nih.gov",
+      "passage": "Apple pomace (AP), the main apple residue obtained after juice and cider making, was an abundant biomass source with an annual production of approximately 680 million metric tons worldwide (Wang et al. 2007 ). Due to the higher content of polygalacturonic acid, apple pomace was mainly used to extract pectin. Meanwhile, a small amount of tannin pigments and antioxidants were also extracted from apple pomace (Masoodi et al. 2002 ; Srivastava and Malviya 2011 ). The pectin and pigments compose only 20% of apple pomace weight, and therefore, more mass was usually left as solid waste after the abov",
+      "retrieved_at": "2026-12-30T07:13:24.675097+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-011",
+      "claim_id": "CLM-002",
+      "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6706486/",
+      "source_title": "Co-preparation of pectin and cellulose from apple pomace by a sequential process",
+      "source_domain": "pmc.ncbi.nlm.nih.gov",
+      "passage": "Apple pomace (AP), the main apple residue obtained after juice and cider making, was an abundant biomass source with an annual production of approximately 680 million metric tons worldwide (Wang et al. 2007 ). Due to the higher content of polygalacturonic acid, apple pomace was mainly used to extract pectin. Meanwhile, a small amount of tannin pigments and antioxidants were also extracted from apple pomace (Masoodi et al. 2002 ; Srivastava and Malviya 2011 ). The pectin and pigments compose only 20% of apple pomace weight, and therefore, more mass was usually left as solid waste after the abov",
+      "retrieved_at": "2026-12-30T07:13:24.675097+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    }
+  ],
+  "verification_results": [
+    {
+      "claim_id": "CLM-001",
+      "claim_text": "Apple pomace is a primary source of pectin.",
+      "status": "SUPPORTED",
+      "explanation": "EVD-010 states that apple pomace is the main apple residue and is mainly used to extract pectin, indicating it is a primary source of pectin.",
+      "supporting_evidence_ids": [
+        "EVD-010"
+      ],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.95,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim_text": "Pectin is used in the food industry.",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "explanation": "The provided passages (EVD-002 and EVD-011) discuss apple pomace extraction of pectin and a trend toward natural preservatives, but none explicitly state that pectin is used in the food industry, so the claim cannot be verified from the given evidence.",
+      "supporting_evidence_ids": [],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.8,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim_text": "Pectin is used in the pharmaceutical industry.",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "explanation": "No independent evidence passages were retrieved for this claim, so it cannot be verified from available sources.",
+      "supporting_evidence_ids": [],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.0,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": "No external evidence retrieved."
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim_text": "Apple cider vinegar is used in salad dressings.",
+      "status": "PARTIALLY_SUPPORTED",
+      "explanation": "EVD-003 gives a recipe that mixes apple cider vinegar with oil and seasonings, which is typical of a vinaigrette dressing, but the passage does not explicitly label it as a \"salad dressing.\" EVD-004 describes a marinade, not a salad dressing. Therefore the claim is partially supported.",
+      "supporting_evidence_ids": [
+        "EVD-003"
+      ],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.8,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-005",
+      "claim_text": "Apple cider vinegar is used in marinades.",
+      "status": "SUPPORTED",
+      "explanation": "EVD-006 explicitly mentions a \"mustard-forward marinade\" that uses apple cider vinegar, directly confirming that apple cider vinegar is used in marinades.",
+      "supporting_evidence_ids": [
+        "EVD-006"
+      ],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.9,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-006",
+      "claim_text": "Apple cider vinegar is used as a food preservative.",
+      "status": "SUPPORTED",
+      "explanation": "EVD-009 directly notes that apple cider vinegar’s high acidity and antimicrobial properties make it an effective natural food preservative, confirming the claim.",
+      "supporting_evidence_ids": [
+        "EVD-009"
+      ],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.95,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    }
+  ],
+  "reliability_scores": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Apple_cider_vinegar",
+      "title": "Apple cider vinegar - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "total_score": 83.0,
+      "rating_band": "High Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 13.0,
+          "max_score": 20.0,
+          "explanation": "Collective attribution present ('Contributors to Wikimedia projects')."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Wikimedia Foundation, Inc.' (en.wikipedia.org)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "50 external reference links detected in the article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (1350 words), frequent data/study references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-11-12, ~0.1 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6706486/",
+      "title": "Co-preparation of pectin and cellulose from apple pomace by a sequential process",
+      "source_domain": "pmc.ncbi.nlm.nih.gov",
+      "total_score": 82.0,
+      "rating_band": "High Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: '✉ Corresponding author.'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'PubMed Central (PMC)' (pmc.ncbi.nlm.nih.gov)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "50 external reference links detected in the article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (2705 words), frequent data/study references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No publication or update date found in page metadata."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://www.intechopen.com/chapters/85664",
+      "title": "New Sources of Pectin: Extraction, Processing, and Industrial Applications",
+      "source_domain": "intechopen.com",
+      "total_score": 69.5,
+      "rating_band": "Moderate Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Stefani Cortés-Camargo'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'IntechOpen' (intechopen.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 8.0,
+          "max_score": 20.0,
+          "explanation": "1 external reference link(s) found inside the article."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 11.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (2745 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 5.5,
+          "max_score": 10.0,
+          "explanation": "Moderately dated (2023-01-13, ~4.0 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 7.0,
+          "max_score": 10.0,
+          "explanation": "Observable review/editorial signals: Mentions 'peer-reviewed'."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://www.allrecipes.com/apple-cider-marinade-recipe-11790245",
+      "title": "Apple Cider Marinade",
+      "source_domain": "allrecipes.com",
+      "total_score": 56.0,
+      "rating_band": "Limited Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'https://www.facebook.com/allrecipes'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Allrecipes' (allrecipes.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No external reference links detected in the main article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 3.0,
+          "max_score": 20.0,
+          "explanation": "Based on brief content (279 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 8.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated fairly recently (2025-08-19, ~1.4 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 7.0,
+          "max_score": 10.0,
+          "explanation": "Observable review/editorial signals: Mentions 'editorial guidelines'."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://savorysuitcase.com/the-role-of-apple-cider-vinegar-in-food-preservation/",
+      "title": "The Role of Apple Cider Vinegar in Food Preservation",
+      "source_domain": "savorysuitcase.com",
+      "total_score": 54.5,
+      "rating_band": "Limited Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Kristina'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Savory Suitcase' (savorysuitcase.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No external reference links detected in the main article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 9.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (1607 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 5.5,
+          "max_score": 10.0,
+          "explanation": "Moderately dated (2023-12-02, ~3.1 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://www.allrecipes.com/recipe/8391899/apple-cider-vinaigrette/",
+      "title": "Apple Cider Vinaigrette",
+      "source_domain": "allrecipes.com",
+      "total_score": 53.0,
+      "rating_band": "Limited Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'https://www.facebook.com/allrecipes'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Allrecipes' (allrecipes.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No external reference links detected in the main article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 3.0,
+          "max_score": 20.0,
+          "explanation": "Based on brief content (217 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-11-05, ~0.1 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    }
+  ],
+  "final_report": "# Autonomous Web Research Report\n\n*Generated: 2026-12-30 07:13 UTC*\n\n## 1. Research Question\n\n> tell me the uses of apples\n\n**Objective:** To comprehensively catalog and analyze the diverse applications of apples across culinary, industrial, medicinal, and agricultural domains.\n\n**Subtopics investigated:** Culinary applications including fresh consumption, baking, preservation methods (jams, cider), and global culinary traditions., Industrial and commercial uses such as apple cider vinegar production, pectin extraction for food processing, and apple-based spirits., Medicinal and health-related benefits, including nutritional value, potential disease prevention properties, and traditional medicine uses., Agricultural and ecological roles, such as orchard management, pollinator support, and the use of apple byproducts in animal feed or composting., Economic significance and market trends, including global production statistics, trade dynamics, and value-added product markets., Limitations and risks associated with apple consumption and use, such as pesticide residues, allergenic potential, and environmental impacts of large-scale orcharding.\n\n## 2. Executive Summary\n\nThis report examines the diverse applications of apples, focusing on industrial byproducts and culinary derivatives. The evidence strongly supports the role of apple pomace as a primary source for pectin extraction [CLM-001]. In the culinary domain, apple cider vinegar is verified as a key ingredient in marinades [CLM-005] and functions as an effective natural food preservative due to its acidity and antimicrobial properties [CLM-006]. While apple cider vinegar is commonly associated with salad dressings, the available evidence only partially supports this specific application, as it confirms usage in vinaigrette-style recipes but lacks explicit labeling as a salad dressing [CLM-004].\n\n**Verification Snapshot:** `SUPPORTED`: 3 | `PARTIALLY_SUPPORTED`: 1 | `CONTRADICTED`: 0 | `INSUFFICIENT_EVIDENCE`: 2\n\n## 3. Research Methodology\n\nThis report was produced using a modular LangGraph pipeline: question analysis, diverse query generation, DuckDuckGo web search, headless Chromium page fetching (Playwright with URL/SSRF safety guards and `robots.txt` checks), BeautifulSoup HTML extraction, content cleaning, atomic factual claim extraction, independent evidence retrieval (1 retry round(s)), meaning-based claim verification, and transparent source reliability scoring.\n\n**Initial search queries:**\n- apple pectin extraction industrial food processing uses\n- apple cider vinegar production commercial applications\n- apple byproducts animal feed composting agricultural\n- apple pesticide residues health risks consumption\n\n**Claim-level evidence queries:**\n- Apple pomace pectin source\n- Pectin food industry applications\n- Pectin pharmaceutical industry uses\n- Apple cider vinegar salad dressings\n- Apple cider vinegar marinades\n- Apple cider vinegar food preservative\n- apple pomace primary source pectin\n- pectin applications food industry\n- pectin pharmaceutical industry applications\n\n## 4. Main Findings\n\n- Apple pomace is confirmed as a primary source for the extraction of pectin [CLM-001].\n- Apple cider vinegar is explicitly used in marinades, such as mustard-forward preparations [CLM-005].\n- Apple cider vinegar serves as a natural food preservative owing to its high acidity and antimicrobial properties [CLM-006].\n- The use of apple cider vinegar in salad dressings is partially supported; while it appears in vinaigrette recipes, the sources do not explicitly categorize these as salad dressings [CLM-004].\n- Claims regarding the use of pectin in the food and pharmaceutical industries remain unverified due to insufficient evidence in the provided sources [CLM-002, CLM-003].\n\n## 5. Individual Factual Claims\n\n- **CLM-001:** Apple pomace is a primary source of pectin. [[1]](https://www.intechopen.com/chapters/85664)\n  - *Source excerpt:* \"This class of natural polysaccharide is found primarily in citrus fruits and apple pomace.\"\n- **CLM-002:** Pectin is used in the food industry. [[1]](https://www.intechopen.com/chapters/85664)\n  - *Source excerpt:* \"Pectin has been used in different sectors of the industry, among which the food, pharmaceutical, cosmetic, and paper industries stand out.\"\n- **CLM-003:** Pectin is used in the pharmaceutical industry. [[1]](https://www.intechopen.com/chapters/85664)\n  - *Source excerpt:* \"Pectin has been used in different sectors of the industry, among which the food, pharmaceutical, cosmetic, and paper industries stand out.\"\n- **CLM-004:** Apple cider vinegar is used in salad dressings. [[2]](https://en.wikipedia.org/wiki/Apple_cider_vinegar)\n  - *Source excerpt:* \"Apple cider vinegar , or cider vinegar , is a vinegar made from cider , [ 1 ] and used in salad dressings, marinades , vinaigrettes , food preservatives , and chutneys .\"\n- **CLM-005:** Apple cider vinegar is used in marinades. [[2]](https://en.wikipedia.org/wiki/Apple_cider_vinegar)\n  - *Source excerpt:* \"Apple cider vinegar , or cider vinegar , is a vinegar made from cider , [ 1 ] and used in salad dressings, marinades , vinaigrettes , food preservatives , and chutneys .\"\n- **CLM-006:** Apple cider vinegar is used as a food preservative. [[2]](https://en.wikipedia.org/wiki/Apple_cider_vinegar)\n  - *Source excerpt:* \"Apple cider vinegar , or cider vinegar , is a vinegar made from cider , [ 1 ] and used in salad dressings, marinades , vinaigrettes , food preservatives , and chutneys .\"\n\n## 6. Claim Verification Status\n\n| Claim ID | Status | Est. Confidence* | Explanation |\n| :--- | :--- | :---: | :--- |\n| **CLM-001** | `SUPPORTED` | 0.95 | EVD-010 states that apple pomace is the main apple residue and is mainly used to extract pectin, indicating it is a primary source of pectin. |\n| **CLM-002** | `INSUFFICIENT_EVIDENCE` | 0.80 | The provided passages (EVD-002 and EVD-011) discuss apple pomace extraction of pectin and a trend toward natural preservatives, but none explicitly state that pectin is used in the food industry, so the claim cannot be verified from the given evidence. |\n| **CLM-003** | `INSUFFICIENT_EVIDENCE` | 0.00 | No independent evidence passages were retrieved for this claim, so it cannot be verified from available sources. |\n| **CLM-004** | `PARTIALLY_SUPPORTED` | 0.80 | EVD-003 gives a recipe that mixes apple cider vinegar with oil and seasonings, which is typical of a vinaigrette dressing, but the passage does not explicitly label it as a \"salad dressing.\" EVD-004 describes a marinade, not a salad dressing. Therefore the claim is partially supported. |\n| **CLM-005** | `SUPPORTED` | 0.90 | EVD-006 explicitly mentions a \"mustard-forward marinade\" that uses apple cider vinegar, directly confirming that apple cider vinegar is used in marinades. |\n| **CLM-006** | `SUPPORTED` | 0.95 | EVD-009 directly notes that apple cider vinegar’s high acidity and antimicrobial properties make it an effective natural food preservative, confirming the claim. |\n\n*\\*Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.*\n\n## 7. Supporting Evidence\n\n- **CLM-001 ← EVD-010** ([6] [Co-preparation of pectin and cellulose from apple pomace by a sequential process](https://pmc.ncbi.nlm.nih.gov/articles/PMC6706486/), retrieved 2026-12-30, independence: `independent`)\n  - > Apple pomace (AP), the main apple residue obtained after juice and cider making, was an abundant biomass source with an annual production of approximately 680 million metric tons worldwide (Wang et al. 2007 ). Due to the higher content of polygalacturonic acid, apple pomace was mainly used to extract pectin. Meanwhile, a small amount of tannin pigments and antioxidants were also extracted from apple pomace (Masoodi et al. 2002 ; Srivastava and Ma\n  - *Independence note:* Different domain with no detected copied text or shared outbound links.\n- **CLM-004 ← EVD-003** ([3] [Apple Cider Vinaigrette](https://www.allrecipes.com/recipe/8391899/apple-cider-vinaigrette/), retrieved 2026-12-30, independence: `independent`)\n  - > - Whisk apple cider vinegar, Dijon mustard, maple syrup, salt, and pepper together in a small bowl. Add olive oil and whisk until incorporated.\n  - *Independence note:* Different domain with no detected copied text or shared outbound links.\n- **CLM-005 ← EVD-006** ([4] [Apple Cider Marinade](https://www.allrecipes.com/apple-cider-marinade-recipe-11790245), retrieved 2026-12-30, independence: `independent`)\n  - > Cider vinegar adds tangy, floral, and subtly sweet notes to everything it touches. Infuse pork, chicken, or tofu with bright apple flavor using this mustard-forward marinade. This recipe makes enough marinade for 2 to 3 pounds meat.\n  - *Independence note:* Different domain with no detected copied text or shared outbound links.\n- **CLM-006 ← EVD-009** ([5] [The Role of Apple Cider Vinegar in Food Preservation](https://savorysuitcase.com/the-role-of-apple-cider-vinegar-in-food-preservation/), retrieved 2026-12-30, independence: `independent`)\n  - > - Apple cider vinegar’s high acidity and antimicrobial properties make it an effective natural food preservative.\n  - *Independence note:* Different domain with no detected copied text or shared outbound links.\n\n## 8. Contradicting Evidence\n\nNo contradicting evidence passages were identified in retrieved sources.\n\n## 9. Source Reliability Scores\n\n| Ref | Source | Domain | Score (0–100) | Transparency Band |\n| :---: | :--- | :--- | :---: | :--- |\n| [2] | [Apple cider vinegar - Wikipedia](https://en.wikipedia.org/wiki/Apple_cider_vinegar) | en.wikipedia.org | **83.0/100** | High Transparency |\n| [6] | [Co-preparation of pectin and cellulose from apple pomace by a sequential process](https://pmc.ncbi.nlm.nih.gov/articles/PMC6706486/) | pmc.ncbi.nlm.nih.gov | **82.0/100** | High Transparency |\n| [1] | [New Sources of Pectin: Extraction, Processing, and Industrial Applications](https://www.intechopen.com/chapters/85664) | intechopen.com | **69.5/100** | Moderate Transparency |\n| [4] | [Apple Cider Marinade](https://www.allrecipes.com/apple-cider-marinade-recipe-11790245) | allrecipes.com | **56.0/100** | Limited Transparency |\n| [5] | [The Role of Apple Cider Vinegar in Food Preservation](https://savorysuitcase.com/the-role-of-apple-cider-vinegar-in-food-preservation/) | savorysuitcase.com | **54.5/100** | Limited Transparency |\n| [3] | [Apple Cider Vinaigrette](https://www.allrecipes.com/recipe/8391899/apple-cider-vinaigrette/) | allrecipes.com | **53.0/100** | Limited Transparency |\n\n*Note: Source reliability reflects observable transparency signals (author, publisher, citations, evidence quality, freshness, editorial cues) and does NOT guarantee that an individual claim on that page is true.*\n\n### Criterion Breakdown\n\n**Apple cider vinegar - Wikipedia** (`83.0/100`)\n- Author transparency: 13.0/20.0 — Collective attribution present ('Contributors to Wikimedia projects').\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Wikimedia Foundation, Inc.' (en.wikipedia.org).\n- References and citations: 20.0/20.0 — 50 external reference links detected in the article body.\n- Evidence quality: 20.0/20.0 — Based on substantial length (1350 words), frequent data/study references.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-11-12, ~0.1 years ago).\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**Co-preparation of pectin and cellulose from apple pomace by a sequential process** (`82.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: '✉ Corresponding author.'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'PubMed Central (PMC)' (pmc.ncbi.nlm.nih.gov).\n- References and citations: 20.0/20.0 — 50 external reference links detected in the article body.\n- Evidence quality: 20.0/20.0 — Based on substantial length (2705 words), frequent data/study references.\n- Publication date and freshness: 2.0/10.0 — No publication or update date found in page metadata.\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**New Sources of Pectin: Extraction, Processing, and Industrial Applications** (`69.5/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Stefani Cortés-Camargo'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'IntechOpen' (intechopen.com).\n- References and citations: 8.0/20.0 — 1 external reference link(s) found inside the article.\n- Evidence quality: 11.0/20.0 — Based on substantial length (2745 words), few explicit data or study cues.\n- Publication date and freshness: 5.5/10.0 — Moderately dated (2023-01-13, ~4.0 years ago).\n- Editorial transparency: 7.0/10.0 — Observable review/editorial signals: Mentions 'peer-reviewed'.\n\n**Apple Cider Marinade** (`56.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'https://www.facebook.com/allrecipes'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Allrecipes' (allrecipes.com).\n- References and citations: 0.0/20.0 — No external reference links detected in the main article body.\n- Evidence quality: 3.0/20.0 — Based on brief content (279 words), few explicit data or study cues.\n- Publication date and freshness: 8.0/10.0 — Published/updated fairly recently (2025-08-19, ~1.4 years ago).\n- Editorial transparency: 7.0/10.0 — Observable review/editorial signals: Mentions 'editorial guidelines'.\n\n**The Role of Apple Cider Vinegar in Food Preservation** (`54.5/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Kristina'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Savory Suitcase' (savorysuitcase.com).\n- References and citations: 0.0/20.0 — No external reference links detected in the main article body.\n- Evidence quality: 9.0/20.0 — Based on substantial length (1607 words), few explicit data or study cues.\n- Publication date and freshness: 5.5/10.0 — Moderately dated (2023-12-02, ~3.1 years ago).\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**Apple Cider Vinaigrette** (`53.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'https://www.facebook.com/allrecipes'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Allrecipes' (allrecipes.com).\n- References and citations: 0.0/20.0 — No external reference links detected in the main article body.\n- Evidence quality: 3.0/20.0 — Based on brief content (217 words), few explicit data or study cues.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-11-05, ~0.1 years ago).\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n## 10. Final Conclusion\n\nThe available evidence confirms significant industrial and culinary uses for apples, specifically the extraction of pectin from pomace and the application of apple cider vinegar in marinades and food preservation. However, the report highlights limitations in the current evidence base; while pectin extraction is well-supported, its downstream industrial applications in food and pharmaceutical sectors lack sufficient verification. Additionally, the culinary use of apple cider vinegar in salad dressings is only partially substantiated. Future research with more specific source material is required to fully validate the broader industrial utility of pectin and the precise culinary categorizations of apple-derived products.\n\n## 11. Limitations\n\n- Search snippets are never used as evidence; only accessible, non-paywalled public webpages were inspected.\n- Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.\n- Unresolved or partially verified claims requiring follow-up: CLM-002, CLM-003, CLM-004.\n- 8 candidate page(s) could not be fetched or were skipped:\n  - `https://www.sciencedirect.com/science/article/pii/S0926669026017437` — Skipped because robots.txt disallows automated access.\n  - `https://www.researchgate.net/publication/367304265_New_Sources_of_Pectin_Extraction_Processing_and_Industrial_Applications` — Access restricted or rate-limited (HTTP 403).\n  - `https://www.sciencedirect.com/science/article/pii/S0023643819309831` — Skipped because robots.txt disallows automated access.\n  - `https://www.mdpi.com/2079-6412/11/8/922` — Skipped because robots.txt disallows automated access.\n  - `https://www.sciencedirect.com/science/article/pii/S2405844022019429` — Skipped because robots.txt disallows automated access.\n  - `https://www.mdpi.com/2079-6412/11/8/922` — Skipped because robots.txt disallows automated access.\n  - `https://www.sciencedirect.com/science/article/pii/S0141813024028071` — Skipped because robots.txt disallows automated access.\n  - `https://www.sciencedirect.com/science/article/pii/S2772753X23000126` — Skipped because robots.txt disallows automated access.\n\n## 12. References\n\n1. [New Sources of Pectin: Extraction, Processing, and Industrial Applications](https://www.intechopen.com/chapters/85664) (Author: Stefani Cortés-Camargo; Publisher: IntechOpen; Date: 2023-01-13; Retrieved: 2026-12-30)\n2. [Apple cider vinegar - Wikipedia](https://en.wikipedia.org/wiki/Apple_cider_vinegar) (Author: Contributors to Wikimedia projects; Publisher: Wikimedia Foundation, Inc.; Date: 2026-11-12; Retrieved: 2026-12-30)\n3. [Apple Cider Vinaigrette](https://www.allrecipes.com/recipe/8391899/apple-cider-vinaigrette/) (Author: https://www.facebook.com/allrecipes; Publisher: Allrecipes; Date: 2026-11-05; Retrieved: 2026-12-30)\n4. [Apple Cider Marinade](https://www.allrecipes.com/apple-cider-marinade-recipe-11790245) (Author: https://www.facebook.com/allrecipes; Publisher: Allrecipes; Date: 2025-08-19; Retrieved: 2026-12-30)\n5. [The Role of Apple Cider Vinegar in Food Preservation](https://savorysuitcase.com/the-role-of-apple-cider-vinegar-in-food-preservation/) (Author: Kristina; Publisher: Savory Suitcase; Date: 2023-12-02; Retrieved: 2026-12-30)\n6. [Co-preparation of pectin and cellulose from apple pomace by a sequential process](https://pmc.ncbi.nlm.nih.gov/articles/PMC6706486/) (Author: ✉ Corresponding author.; Publisher: PubMed Central (PMC); Retrieved: 2026-12-30)\n",
+  "stage_history": [
+    "Question Analysis",
+    "Query Generation",
+    "Web Search",
+    "Website Extraction & Cleaning",
+    "Claim Extraction",
+    "Evidence Retrieval",
+    "Claim Verification",
+    "Evidence Retrieval (Retry 1)",
+    "Claim Verification",
+    "Source Reliability Scoring",
+    "Report Generation"
+  ],
+  "stage_timings": [
+    {
+      "stage": "Question Analysis",
+      "seconds": 1.04
+    },
+    {
+      "stage": "Query Generation",
+      "seconds": 1.03
+    },
+    {
+      "stage": "Web Search",
+      "seconds": 5.38
+    },
+    {
+      "stage": "Website Extraction & Cleaning",
+      "seconds": 3.75
+    },
+    {
+      "stage": "Claim Extraction",
+      "seconds": 1.46
+    },
+    {
+      "stage": "Evidence Retrieval",
+      "seconds": 18.08
+    },
+    {
+      "stage": "Claim Verification",
+      "seconds": 1.85
+    },
+    {
+      "stage": "Evidence Retrieval (Retry 1)",
+      "seconds": 3.43
+    },
+    {
+      "stage": "Claim Verification",
+      "seconds": 1.58
+    },
+    {
+      "stage": "Source Reliability Scoring",
+      "seconds": 0.01
+    },
+    {
+      "stage": "Report Generation",
+      "seconds": 1.36
+    }
+  ],
+  "current_stage": "Completed",
+  "errors": [],
+  "quota_exhausted": false,
+  "status": "completed"
+}

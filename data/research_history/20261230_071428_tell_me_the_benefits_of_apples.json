@@ -1,0 +1,1192 @@
+{
+  "research_question": "tell me the benefits of apples",
+  "max_search_queries": 2,
+  "max_search_results": 6,
+  "max_pages_to_fetch": 3,
+  "max_claims_per_doc": 3,
+  "max_total_claims": 4,
+  "max_retries": 1,
+  "retry_count": 0,
+  "research_objective": "To comprehensively evaluate the health benefits of consuming apples, including nutritional value, disease prevention, and potential limitations.",
+  "subtopics": [
+    "Nutritional profile of apples, including fiber, vitamins, minerals, and antioxidant content.",
+    "Impact of apple consumption on cardiovascular health, blood sugar regulation, and weight management.",
+    "Role of apples in gut health and microbiome diversity due to prebiotic fibers like pectin.",
+    "Potential risks, allergies, or contraindications associated with apple consumption.",
+    "Comparison of health benefits between raw apples and processed apple products (e.g., juice, dried apples)."
+  ],
+  "search_queries": [
+    "apple nutritional profile fiber antioxidants vitamins",
+    "apples cardiovascular health blood sugar weight management"
+  ],
+  "evidence_queries": [
+    "medium apple fiber grams daily value",
+    "apple glycemic index range 42 44"
+  ],
+  "search_results": [
+    {
+      "title": "Apples 101: Nutrition Facts and Health Benefits",
+      "url": "https://www.healthline.com/nutrition/foods/apples",
+      "snippet": "Jan 20, 2025 · Apples are high in fiber, vitamin C, and various antioxidants. They are also very filling, considering their low calorie count.",
+      "source": "healthline.com",
+      "query": "apple nutritional profile fiber antioxidants vitamins",
+      "normalized_url": "https://healthline.com/nutrition/foods/apples"
+    },
+    {
+      "title": "Apples - The Nutrition Source",
+      "url": "https://nutritionsource.hsph.harvard.edu/food-features/apples/",
+      "snippet": "Fresh, whole apples offer the most nutrients. Discarding the skin removes much of the fiber and the majority of flavonoids. Dehydrating or drying the apples removes vitamin C, which is predominantly in the flesh. In addition, sugar (along with extra calories) is often added to dried apples.",
+      "source": "nutritionsource.hsph.harvard.edu",
+      "query": "apple nutritional profile fiber antioxidants vitamins",
+      "normalized_url": "https://nutritionsource.hsph.harvard.edu/food-features/apples"
+    },
+    {
+      "title": "What’s the Healthiest Apple?",
+      "url": "https://www.healthline.com/nutrition/what-is-the-healthiest-apple",
+      "snippet": "Red Delicious. When I think of apples, Red Delicious apples’ dark red color and sweet flavor come to mind, resembling the classic red apple pictured in movies, cartoons, and paintings. Granny Smith. You may easily recognize Granny Smith apples by their bright green color and slightly tart flavor. Research shows that they contain no anthocyanidins, as demonstrated by their lack of red, blue, or purple color. Golden Delicious. As the name implies, Golden Delicious apples are not red but yellow-skinned. This is due to their content of carotenoids, the pigments responsible for yellow and orange colors in fruits and vegetables (11). Fuji. Fuji apples have a sweet flavor, a yellow and red peel, and a juicy, crisp texture — all factors that may contribute to their widespread popularity (14).",
+      "source": "healthline.com",
+      "query": "apple nutritional profile fiber antioxidants vitamins",
+      "normalized_url": "https://healthline.com/nutrition/what-is-the-healthiest-apple"
+    },
+    {
+      "title": "What Is the Nutritional Value of an Apple? - Biology Insights",
+      "url": "https://biologyinsights.com/what-is-the-nutritional-value-of-an-apple/",
+      "snippet": "Apples offer fiber, vitamin C, and antioxidants, especially in the skin. Here’s what you actually get nutritionally from eating one. A medium raw apple (about 182 grams) contains roughly 95 calories, 25 grams of carbohydrates, 4.4 grams of dietary fiber, and 19 grams of natural sugar.",
+      "source": "biologyinsights.com",
+      "query": "apple nutritional profile fiber antioxidants vitamins",
+      "normalized_url": "https://biologyinsights.com/what-is-the-nutritional-value-of-an-apple"
+    },
+    {
+      "title": "Apple Nutrition: Fiber, Antioxidants, and Health Benefits",
+      "url": "https://plantopedia.ai/food/apple",
+      "snippet": "Apples are a high-fiber fruit providing 4.4 grams of fiber and 95 calories per medium serving. They are uniquely rich in free phenolics, which are highly bioavailable antioxidants that provide cellular protection.",
+      "source": "plantopedia.ai",
+      "query": "apple nutritional profile fiber antioxidants vitamins",
+      "normalized_url": "https://plantopedia.ai/food/apple"
+    },
+    {
+      "title": "Eat Apples for Blood Sugar, Yogurt for Heart Health—and 3 ...",
+      "url": "https://www.verywellhealth.com/blood-sugar-heart-health-roundups-12202367",
+      "snippet": "Nov 3, 2026 · Choose apples with the peel for blood sugar support because they have more fiber and a lower glycemic index than grapes. Pair apples or grapes with protein or healthy fat, such as peanut butter, almonds, or low-fat cheese, to help keep blood sugar stable.",
+      "source": "verywellhealth.com",
+      "query": "apples cardiovascular health blood sugar weight management",
+      "normalized_url": "https://verywellhealth.com/blood-sugar-heart-health-roundups-12202367"
+    }
+  ],
+  "extracted_documents": [
+    {
+      "url": "https://www.healthline.com/nutrition/foods/apples",
+      "title": "Apples 101: Nutrition Facts and Health Benefits",
+      "source_domain": "healthline.com",
+      "cleaned_text": "Apples contain key nutrients, including fiber and antioxidants. They may offer health benefits, including lowering blood sugar levels and benefitting heart health.\n\nApples are among the world’s most popular fruits.\n\nThey grow on the apple tree (Malus domestica), originally from Central Asia.\n\nApples are high in fiber, vitamin C, and various antioxidants. They are also very filling, considering their low calorie count.\n\nPeople usually eat apples raw, and you can also use them in various recipes, juices, and drinks. There are different types of apples, with a variety of colors and sizes.\n\nThis article tells you everything you need to know about apples.\n\n## Apple nutrition facts\n\nHere are the nutrition facts for one raw, unpeeled, medium-sized apple (182 grams):\n\n- Calories: 94.6 grams (g)\n\n### Carbohydrates in apples\n\nApples are mainly composed of carbs and water. They’re rich in simple sugars, such as fructose, sucrose, and glucose.\n\nTheir glycemic index (GI) is low to moderate, ranging from 42 to 44 . The GI is a measure of how food affects the rise in blood sugar levels after eating. Low values are associated with various health benefits.\n\nDue to their high fiber and polyphenol counts, fruits often have a low or moderate GI score.\n\n### Fiber\n\nApples are very rich in fiber. A single medium-sized apple (182 grams) contains 4.37 grams of this nutrient, which is approximately 16% of the 28 g Daily Value (DV) .\n\nA portion of the fiber comes from soluble fibers called pectin. Soluble fiber is associated with numerous health benefits , such as helping manage blood sugar and cholesterol. Apple skin also contains insoluble fiber.\n\n> SUMMARY Apples are mainly made up of carbs and water. They also contain fiber, which moderates blood sugar levels and promotes gut health.\n\n## Vitamins and minerals\n\nApples are usually a good source of vitamins and minerals, including vitamin C and potassium.\n\n- Vitamin C: Also called ascorbic acid, vitamin C is a common antioxidant in fruits. It’s an essential dietary nutrient that has many important functions in your body.\n\n- Potassium: Potassium may benefit heart health when consumed in high amounts.\n\n## Other plant compounds\n\nApples are high in various antioxidant plant compounds, which are responsible for many of their health benefits. These include:\n\n- Quercetin: A nutrient that also occurs in many plant foods, quercetin may have anti-inflammatory, antiviral, anticancer, and antidepressant effects.\n\n- Catechin: Catechin is a natural antioxidant. It is present in large amounts in green tea, and it is also present in apples. It may help improve mitochondrial health. Mitochondria are the powerhouse of the cell, where your body uses oxygen to make energy.\n\n- Chlorogenic acid : Chlorogenic acid is present in apples, as well as coffee. It may help lower blood sugar.\n\n> SUMMARY Apples are a good source of several antioxidants, including quercetin, catechin, and chlorogenic acid. These plant compounds are responsible for many of apples’ benefits.\n\n## Apples and weight loss\n\nTwo properties of apples — their high fiber and low calorie contents — generally make them a weight-loss-friendly food .\n\nIn one 12-week study from 2003 , women with overweight who were instructed to eat 300 g of apple per day lost 1.22 kilograms (kg) over the course of the study.\n\nA 2020 review points to several studies that suggest consuming apples may help with weight loss. Other fruits mayu also be beneficial.\n\nFor this reason, this fruit might be a beneficial dessert or addition to a meal to add sweetness.\n\n> SUMMARY Apples may compliment a healthy weight loss diet largely due to their high fiber and low calorie counts.\n\n## Health benefits of apples\n\nApples may offer a wide range of health benefits.\n\n### Blood sugar management\n\nApples generally have a low to moderate GI score, so eating apples may help with managing blood sugar levels.\n\nSome of the antioxidants in apples may slow down your digestion and absorption of sugars. Fiber can also help with blood glucose control.\n\n### Blood cholesterol and heart disease\n\nStudies have examined the effects of apples on risk factors for heart disease.\n\nA 2020 study of volunteers with high cholesterol found that apples can reduce LDL cholesterol and triglyceride levels and improve overall blood flow. However, the study saw no discernible effect on blood pressure.\n\nManaging cholesterol may help lower the risk of heart disease.\n\n### Cancer\n\nMore research into the possible benefits of apples in protecting against cancer is necessary. However, some test-tube and animal studies suggest that apple phytonutrients can protect against cancers of the lungs and colon.\n\nPotential evidence exists from studies in people as well.\n\nA 2005 study indicated that those who consumed 1 or more apples per day were at a lower risk of cancer, including a 20% and 18% lower risk of colorectal and breast cancers, respectively.\n\nAccordig to the National Cancer Institute , consuming a diet rich in fruits and vegetables may help lower the risk of certain cancers, such as cancers of the:\n\nIt may also help lower the risk of other cancers. However, more research is necessary.\n\nLearn more about the possible health benefits of apples .\n\n> SUMMARY Some studies indicate that apples may help protect against diabetes, heart disease, and cancer.\n\n## Potential downsides of apples\n\nPeople generally tolerate apples well.\n\nHowever, they may cause problems for people with irritable bowel syndrome (IBS) because they contain FODMAPs , a wide category of fibers that cause digestive symptoms, including gas and abdominal pain, in some people. If you have IBS, you may wish to avoid apples.\n\nTheir fructose content may also be problematic for people with fructose intolerance.\n\n> SUMMARY Apples are generally healthy but may cause digestive problems in some people.\n\n## The bottom line\n\nApples are a good source of fiber and antioxidants. They may have several health benefits, including managing blood sugar and cholesterol levels.\n\nMost people can tolerate apples well, but you may wish to limit your intake or avoid them if you have IBS or fructose intolerance.\n\nYou can speak with your doctor or a registered dietitian for more information about the possible benefits of apples and ways to incorporate them into your diet.",
+      "paragraphs": [
+        "Apples contain key nutrients, including fiber and antioxidants. They may offer health benefits, including lowering blood sugar levels and benefitting heart health.",
+        "Apples are among the world’s most popular fruits.",
+        "They grow on the apple tree (Malus domestica), originally from Central Asia.",
+        "Apples are high in fiber, vitamin C, and various antioxidants. They are also very filling, considering their low calorie count.",
+        "People usually eat apples raw, and you can also use them in various recipes, juices, and drinks. There are different types of apples, with a variety of colors and sizes.",
+        "This article tells you everything you need to know about apples.",
+        "## Apple nutrition facts",
+        "Here are the nutrition facts for one raw, unpeeled, medium-sized apple (182 grams):",
+        "- Calories: 94.6 grams (g)",
+        "### Carbohydrates in apples",
+        "Apples are mainly composed of carbs and water. They’re rich in simple sugars, such as fructose, sucrose, and glucose.",
+        "Their glycemic index (GI) is low to moderate, ranging from 42 to 44 . The GI is a measure of how food affects the rise in blood sugar levels after eating. Low values are associated with various health benefits.",
+        "Due to their high fiber and polyphenol counts, fruits often have a low or moderate GI score.",
+        "### Fiber",
+        "Apples are very rich in fiber. A single medium-sized apple (182 grams) contains 4.37 grams of this nutrient, which is approximately 16% of the 28 g Daily Value (DV) .",
+        "A portion of the fiber comes from soluble fibers called pectin. Soluble fiber is associated with numerous health benefits , such as helping manage blood sugar and cholesterol. Apple skin also contains insoluble fiber.",
+        "> SUMMARY Apples are mainly made up of carbs and water. They also contain fiber, which moderates blood sugar levels and promotes gut health.",
+        "## Vitamins and minerals",
+        "Apples are usually a good source of vitamins and minerals, including vitamin C and potassium.",
+        "- Vitamin C: Also called ascorbic acid, vitamin C is a common antioxidant in fruits. It’s an essential dietary nutrient that has many important functions in your body.",
+        "- Potassium: Potassium may benefit heart health when consumed in high amounts.",
+        "## Other plant compounds",
+        "Apples are high in various antioxidant plant compounds, which are responsible for many of their health benefits. These include:",
+        "- Quercetin: A nutrient that also occurs in many plant foods, quercetin may have anti-inflammatory, antiviral, anticancer, and antidepressant effects.",
+        "- Catechin: Catechin is a natural antioxidant. It is present in large amounts in green tea, and it is also present in apples. It may help improve mitochondrial health. Mitochondria are the powerhouse of the cell, where your body uses oxygen to make energy.",
+        "- Chlorogenic acid : Chlorogenic acid is present in apples, as well as coffee. It may help lower blood sugar.",
+        "> SUMMARY Apples are a good source of several antioxidants, including quercetin, catechin, and chlorogenic acid. These plant compounds are responsible for many of apples’ benefits.",
+        "## Apples and weight loss",
+        "Two properties of apples — their high fiber and low calorie contents — generally make them a weight-loss-friendly food .",
+        "In one 12-week study from 2003 , women with overweight who were instructed to eat 300 g of apple per day lost 1.22 kilograms (kg) over the course of the study.",
+        "A 2020 review points to several studies that suggest consuming apples may help with weight loss. Other fruits mayu also be beneficial.",
+        "For this reason, this fruit might be a beneficial dessert or addition to a meal to add sweetness.",
+        "> SUMMARY Apples may compliment a healthy weight loss diet largely due to their high fiber and low calorie counts.",
+        "## Health benefits of apples",
+        "Apples may offer a wide range of health benefits.",
+        "### Blood sugar management",
+        "Apples generally have a low to moderate GI score, so eating apples may help with managing blood sugar levels.",
+        "Some of the antioxidants in apples may slow down your digestion and absorption of sugars. Fiber can also help with blood glucose control.",
+        "### Blood cholesterol and heart disease",
+        "Studies have examined the effects of apples on risk factors for heart disease.",
+        "A 2020 study of volunteers with high cholesterol found that apples can reduce LDL cholesterol and triglyceride levels and improve overall blood flow. However, the study saw no discernible effect on blood pressure.",
+        "Managing cholesterol may help lower the risk of heart disease.",
+        "### Cancer",
+        "More research into the possible benefits of apples in protecting against cancer is necessary. However, some test-tube and animal studies suggest that apple phytonutrients can protect against cancers of the lungs and colon.",
+        "Potential evidence exists from studies in people as well.",
+        "A 2005 study indicated that those who consumed 1 or more apples per day were at a lower risk of cancer, including a 20% and 18% lower risk of colorectal and breast cancers, respectively.",
+        "Accordig to the National Cancer Institute , consuming a diet rich in fruits and vegetables may help lower the risk of certain cancers, such as cancers of the:",
+        "It may also help lower the risk of other cancers. However, more research is necessary.",
+        "Learn more about the possible health benefits of apples .",
+        "> SUMMARY Some studies indicate that apples may help protect against diabetes, heart disease, and cancer.",
+        "## Potential downsides of apples",
+        "People generally tolerate apples well.",
+        "However, they may cause problems for people with irritable bowel syndrome (IBS) because they contain FODMAPs , a wide category of fibers that cause digestive symptoms, including gas and abdominal pain, in some people. If you have IBS, you may wish to avoid apples.",
+        "Their fructose content may also be problematic for people with fructose intolerance.",
+        "> SUMMARY Apples are generally healthy but may cause digestive problems in some people.",
+        "## The bottom line",
+        "Apples are a good source of fiber and antioxidants. They may have several health benefits, including managing blood sugar and cholesterol levels.",
+        "Most people can tolerate apples well, but you may wish to limit your intake or avoid them if you have IBS or fructose intolerance.",
+        "You can speak with your doctor or a registered dietitian for more information about the possible benefits of apples and ways to incorporate them into your diet."
+      ],
+      "word_count": 1028,
+      "is_empty": false,
+      "author": "Atli Arnarson BSc, PhD",
+      "publisher": "Healthline",
+      "published_date": "2019-05-08T07:00:00.000Z",
+      "fetched_at": "2026-12-30T07:14:04.213680+00:00",
+      "outbound_links": [
+        "https://fdc.nal.usda.gov/fdc-app.html#/food-details/171688/nutrients",
+        "https://glycemicindex.com/gi-search/?food_name=apples&product_category=&country=&gi=&gi_filter=&serving_size_(g)=&serving_size_(g)_filter=&carbs_per_serve_(g)=&carbs_per_serve_(g)_filter=&gl=&gl_filter=",
+        "https://www.fda.gov/food/new-nutrition-facts-label/daily-value-new-nutrition-and-supplement-facts-labels",
+        "https://www.cdc.gov/diabetes/healthy-eating/fiber-helps-diabetes.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10384403/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6429083/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9569714/",
+        "https://www.sciencedirect.com/science/article/abs/pii/S0889157521003562",
+        "https://www.mdpi.com/2072-6643/16/7/924",
+        "https://www.sciencedirect.com/science/article/abs/pii/S089990070200850X",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7399879/",
+        "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6014790/",
+        "https://pubmed.ncbi.nlm.nih.gov/31840162/",
+        "https://pubmed.ncbi.nlm.nih.gov/18855307/",
+        "https://pubmed.ncbi.nlm.nih.gov/15802299/",
+        "https://pubmed.ncbi.nlm.nih.gov/16091428/",
+        "https://progressreport.cancer.gov/prevention/diet_alcohol/fruit_vegetable",
+        "https://www.gloshospitals.nhs.uk/media/documents/FODMAP_dietsheet_for_website.pdf",
+        "https://fdc.nal.usda.gov/food-details/171688/nutrients"
+      ],
+      "citation_count": 19,
+      "has_editorial_signals": true,
+      "editorial_notes": [
+        "Mentions 'editorial policy'",
+        "Mentions 'fact checked by'",
+        "Mentions 'medically reviewed'",
+        "Mentions 'peer-reviewed'"
+      ],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://nutritionsource.hsph.harvard.edu/food-features/apples/",
+      "title": "Apples • The Nutrition Source",
+      "source_domain": "nutritionsource.hsph.harvard.edu",
+      "cleaned_text": "# Apples\n\nDoes eating an apple every day really keep the doctor away? Apples are certainly popular—ranking among the top three fruits produced around the world. They are easy to store and transport, and as a result, are typically available year-round in the U.S. In this piece we’ll explore how apples may benefit health and the best types for baking versus munching straight off the core.\n\n## Source Of\n\n- Fiber , insoluble and soluble\n\n- Phytochemicals (quercetin, catechin, chlorogenic acid, anthocyanin)\n\nOne serving, or one medium apple, provides about 95 calories, 0 gram fat, 1 gram protein, 25 grams carbohydrate, 19 grams sugar (naturally occurring), and 3 grams fiber.\n\n## Apples and Health\n\nApples are rich in quercetin and pectin, both of which are credited for supplying apples with their health benefits. [1] Quercetin is a flavonoid, a type of naturally occurring plant chemical that has antioxidant and anti-inflammatory effects. Pectin is a type of soluble fiber that may help prevent constipation and have a modest effect on lowering LDL, the “bad” cholesterol. Pectin is also fermented by beneficial bacteria in the colon, which produces short chain fatty acids that may play a role in the prevention of chronic diseases, including certain cancers and bowel disorders. [2,3]\n\nFresh, whole apples offer the most nutrients. Discarding the skin removes much of the fiber and the majority of flavonoids. Dehydrating or drying the apples removes vitamin C, which is predominantly in the flesh. In addition, sugar (along with extra calories) is often added to dried apples. Clear apple juice undergoes filtering and pasteurization, which removes most of the flavonoids and fibers. [3]\n\nOverall research shows a benefit when adding apples to the diet. The studies below looked at the health effects of apples in the diet over time, or examined the effects of specific phytochemicals in apples.\n\nAnimal studies have shown that plant chemicals, particularly in the apple peel, combined with pectin fiber can help to protect against free radical damage in the heart and blood vessels and have cholesterol-lowering effects. [3,4] Human intervention studies using fresh apples, apple cider, or apple supplements show mixed results, showing no effect or other times lowering cholesterol. [3] A review of five clinical trials noted the effects of fruits on cardiovascular diseases, and found an improvement in cardiovascular parameters (decreased triglycerides and LDL cholesterol) with intakes of whole fresh apples or dried apples, though not with apple juice. [4]\n\nPopulation studies on coronary heart disease and flavonoid intake, including quercetin from apples, also show mixed results:\n\n- A study of more than 66,000 women from the Nurses’ Health Study found that, when comparing the highest and lowest intakes of flavonoids, there was no difference in rates of heart attack or deaths from heart disease. [5] A cohort study following almost 75,000 Swedish men and women for 10 years found a significant association: lower risk of stroke was seen in the group with the highest intakes of apples compared with the lowest intakes. [6]\n\n- A study of more than 66,000 women from the Nurses’ Health Study found that, when comparing the highest and lowest intakes of flavonoids, there was no difference in rates of heart attack or deaths from heart disease. [5]\n\n- A cohort study following almost 75,000 Swedish men and women for 10 years found a significant association: lower risk of stroke was seen in the group with the highest intakes of apples compared with the lowest intakes. [6]\n\nThe antioxidant effect of flavonoids in apples may protect cells from damage in the pancreas, an organ responsible for secreting insulin in response to extra sugar in the blood. An epidemiological study of more than 38,000 women in the Women’s Health Study followed for almost nine years supported a beneficial relation between apple intake and risk of type 2 diabetes. Those who ate one or more apples a day had a 28% lower risk of type 2 diabetes compared with those who ate none. Although the study established a link with apples in the diet, it did not show an association when examining specific flavonoids like quercetin. [7]\n\nThe fibers in apples can slow digestion, helping one to feel greater satisfaction after eating. After following three large prospective cohorts of 133,468 men and women for 24 years, researchers found that higher intakes of fiber-rich fruits with a low glycemic load , particularly apples and pears, were associated with the least amount of weight gain over time. Eating low glycemic load foods tends to produce fewer and smaller spikes in blood sugar, which may lessen hunger later on and prevent overeating. [8]\n\nThe phytochemicals and fiber in apples have antioxidant effects that may protect a cell’s DNA from oxidative damage, which is a precursor to cancer. Animal and cell studies have found that these chemicals can prevent new cancer cells from growing and the spread of existing cancer cells. Results from human studies are mixed, depending on the type of study performed.\n\n- Specific cancers: Evidence suggests that a decreased risk of lung cancer with higher intakes of all fruits (including apples) applies mainly to smokers and former smokers. [9,10] In a meta-analysis of 41 case-control and cohort studies found that when comparing the highest with lowest levels of apple intake, there was a lower risk of lung cancer in both types of studies. It also found a lower risk of colorectal, breast, and digestive tract cancers in the case-control studies but not cohort studies. [11] Other epidemiological studies have shown a small association of higher intakes of fruit and a lower risk of colon and upper digestive tract cancers (e.g., esophageal, mouth, larynx). [10]\n\n#### Should I be concerned about pesticides?\n\nHowever, the U.S. Department of Agriculture and the Environmental Protection Agency (EPA) have developed a national pesticide residue database called the Pesticide Data Program (PDP) to collect data each year on pesticide residues in food. One of the most common pesticides used on apples after harvest is diphenylamine, used to prevent apple scald or browning of the skin that can occur during storage. A 2016 analysis from the PDP found that 80% of 531 apple samples contained residues of this chemical at 0.002-3.8 ppm, which is below the EPA’s tolerance level of 10 ppm. [12] A tolerance level is the maximum amount of residue allowed on a raw food. This amount is based on a review of numerous scientific studies to determine possible harmful effects the chemical could have on humans, the amount of residue likely to remain in or on the food, and the amount of the food that people typically eat.\n\nAlthough some pesticide residue can permeate into the flesh, washing and peeling the apple skin removes much of the pesticide. Apple skin supplies the majority of healthy phytochemicals and fiber, so it is not best to remove it. If one eats several apples a week and is unsure of the amount of pesticides used, purchasing organically grown apples may be an option, although direct evidence is not available that there is an important difference in health effects.\n\nSome general tips for cleaning apples:\n\n- The Food and Drug Administration recommends washing all produce thoroughly (including organic) under running water before preparing or eating. Firm produce like apples may be scrubbed with a clean produce brush. They do not recommend washing produce with soap, detergent, or even commercial produce washes. The washes are intended for killing bacteria rather than removing pesticides, and studies have shown that water is just as, if not more, effective than produce washes for removing bacteria. [13]\n\n- Baking soda is effective at removing bacteria and breaking down pesticide residues so they are more easily rinsed off, but this method requires a few extra steps. Soak the apple in a baking soda solution of 1 teaspoon of baking soda and 2 cups water for 10-15 minutes, then rinse well. To save time, soak a large batch of apples, rinse well, and then dry each thoroughly with a towel before storing in the refrigerator (as any remaining excess moisture can promote mold or spoilage).\n\nKeep in mind that the health benefits of eating fruits and vegetables outweigh potential pesticide risks, and should not deter one from including apples as part of a healthful diet.\n\n## Storage\n\n- To prolong freshness, store in the refrigerator in the crisper drawer. They will usually remain fresh for at least 1-2 months, if not longer. Apples are a climacteric fruit, meaning that they continue to ripen after harvesting due to emitting a gas called ethylene. Cold temperatures slow down the production of ethylene. Even so, apples will still emit some ethylene when refrigerated and can speed the ripening of other produce stored nearby. Store apples in their own drawer apart from other produce to prevent this from happening.\n\n- If stored at room temperature, the enzymes and ethylene gas in apples quicken ripening. They will last on your counter for about 1-2 weeks but the texture can change during this time.\n\n## Serve\n\nThere are at least a dozen types of apples found in U.S. supermarkets, but up to 100 varieties are available. Check out local farms and farmers markets for more unusual heirloom varieties. Some are best for cooking and baking, and others are enjoyed raw for snacking. They range from sweet to tart, and may produce a hearty crunch or a light crispy bite.\n\n- Tart, mildly sweet apples with firm crisp flesh that don’t become mushy at high temperatures are best for baking: Jonagolds, Granny Smith, Honeycrisp, Melrose, Cortland, Braeburn.\n\n- Juicy and sweet flavors are often chosen for eating: Gala, Red and Golden Delicious, Fuji, McIntosh. If you prefer tart over sweet, baking apples can certainly be eaten as well!\n\n- Some fun ways to enjoy apples: Cut one apple into thin slices and spread with nut or seed butter. Enjoy a sweet/salty, crunchy/creamy combo by pairing apple slices with thin slices of cheddar cheese. Apple sandwich: Remove the center and seeds of an apple with a corer and slice the apple into rounds about a 1⁄2-inch thick. Spread one apple slice with nut or seed butter and sprinkle with granola or trail mix. Then place another apple slice on top. Oven-baked apple chips: Core apple and slice very thinly or with a mandoline. Place on a lightly greased baking sheet or parchment paper. Sprinkle with cinnamon. Bake at 225 degrees F for one hour (higher temperatures can burn the apples). Flip apple slices and bake for up to 1 hour more or until apple chips feel dry. Transfer to a cooling rack and let cool completely. Waldorf salad: Chop 2 large apples into small chunks and add to large bowl with 1⁄2 cup walnuts, 1 sliced celery rib, and 1⁄4 cup raisins. Sprinkle with lemon juice. Prepare the dressing by combining 1⁄2 cup nonfat plain yogurt, 1-2 tablespoons mayonnaise, teaspoon of lemon zest, and pinch of pepper. Fold dressing into apple mixture and stir well. Apple, fennel, and endive salad: Thinly slice 2 large apples, 1 bulb of fennel, and 3 small endives. Squeeze over half of a lemon and add white balsamic vinegar, olive oil, salt and pepper to taste. Add chopped pecans for an additional crunch.\n\n- Cut one apple into thin slices and spread with nut or seed butter.\n\n- Enjoy a sweet/salty, crunchy/creamy combo by pairing apple slices with thin slices of cheddar cheese.\n\n- Apple sandwich: Remove the center and seeds of an apple with a corer and slice the apple into rounds about a 1⁄2-inch thick. Spread one apple slice with nut or seed butter and sprinkle with granola or trail mix. Then place another apple slice on top.\n\n- Oven-baked apple chips: Core apple and slice very thinly or with a mandoline. Place on a lightly greased baking sheet or parchment paper. Sprinkle with cinnamon. Bake at 225 degrees F for one hour (higher temperatures can burn the apples). Flip apple slices and bake for up to 1 hour more or until apple chips feel dry. Transfer to a cooling rack and let cool completely.\n\n- Waldorf salad: Chop 2 large apples into small chunks and add to large bowl with 1⁄2 cup walnuts, 1 sliced celery rib, and 1⁄4 cup raisins. Sprinkle with lemon juice. Prepare the dressing by combining 1⁄2 cup nonfat plain yogurt, 1-2 tablespoons mayonnaise, teaspoon of lemon zest, and pinch of pepper. Fold dressing into apple mixture and stir well.\n\n- Apple, fennel, and endive salad: Thinly slice 2 large apples, 1 bulb of fennel, and 3 small endives. Squeeze over half of a lemon and add white balsamic vinegar, olive oil, salt and pepper to taste. Add chopped pecans for an additional crunch.\n\nMore recipes featuring apples:\n\n- Chicken, Shrimp, and Fruit Salad\n\n- Roasted Butternut Squash Soup\n\n## Did You Know?\n\nApple juice and apple cider are different!\n\n- Cider is produced when raw apples are mashed and pressed to extract the liquid. It is not filtered and sold either pasteurized or unpasteurized. This causes cider to appear cloudy, as it contains pulp and sediment. It is more acidic and contains more flavonoids than apple juice.\n\n- Apple juice has been filtered to remove solids and pasteurized so that it remains fresher longer. Sugar is sometimes added. During filtration, the tart and bitter flavors from the natural apple flavonoids may be removed, so apple juice typically has a uniform sweet flavor.\n\n#### How do apples get their shape?\n\n- Wojdyło A, Oszmiański J, Laskowski P. Polyphenolic compounds and antioxidant activity of new and old apple varieties. Journal of Agricultural and Food Chemistry . 2008 Jul 9;56(15):6520-30.\n\n- Gerhauser C. Cancer chemopreventive potential of apples, apple juice, and apple components. Planta medica . 2008 Oct;74(13):1608-24.\n\n- Koutsos A, Tuohy KM, Lovegrove JA. Apples and cardiovascular health—is the gut microbiota a core consideration?. Nutrients . 2015 May 26;7(6):3959-98.\n\n- Zhao CN, Meng X, Li Y, Li S, Liu Q, Tang GY, Li HB. Fruits for prevention and treatment of cardiovascular diseases. Nutrients . 2017 Jun 13;9(6):598.\n\n- Lin J, Rexrode KM, Hu F, Albert CM, Chae CU, Rimm EB, Stampfer MJ, Manson JE. Dietary intakes of flavonols and flavones and coronary heart disease in US women. American journal of epidemiology . 2007 Mar 22;165(11):1305-13.\n\n- Larsson SC, Virtamo J, Wolk A. Total and specific fruit and vegetable consumption and risk of stroke: a prospective study. Atherosclerosis . 2013 Mar 1;227(1):147-52.\n\n- Song Y, Manson JE, Buring JE, Sesso HD, Liu S. Associations of dietary flavonoids with risk of type 2 diabetes, and markers of insulin resistance and systemic inflammation in women: a prospective study and cross-sectional analysis. Journal of the American College of Nutrition . 2005 Oct 1;24(5):376-84.\n\n- Bertoia ML, Mukamal KJ, Cahill LE, Hou T, Ludwig DS, Mozaffarian D, Willett WC, Hu FB, Rimm EB. Changes in intake of fruits and vegetables and weight change in United States men and women followed for up to 24 years: analysis from three prospective cohort studies. PLoS medicine . 2015 Sep 22;12(9):e1001878.\n\n- American Institute for Cancer Research. Diet, nutrition, physical activity and lung cancer. Revised 2018. http://www.aicr.org/continuous-update-project/reports/lung-cancer-2018.pdf . Accessed 9/17/18.\n\n- Bradbury KE, Appleby PN, Key TJ. Fruit, vegetable, and fiber intake in relation to cancer risk: findings from the European Prospective Investigation into Cancer and Nutrition (EPIC)–. The American journal of clinical nutrition . 2014 Jun 11;100(suppl_1):394S-8S.\n\n- Fabiani R, Minelli L, Rosignoli P. Apple intake and cancer risk: a systematic review and meta-analysis of observational studies. Public health nutrition . 2016 Oct;19(14):2603-17.\n\n- USDA Pesticide Data Program. Annual Summary, Calendar Year 2016. https://www.ams.usda.gov/sites/default/files/media/2016PDPAnnualSummary.pdf.pdf . Accessed 9/27/18.\n\n- Produce: Selecting and Serving it Safely. https://www.fda.gov/Food/ResourcesForYou/Consumers/ucm114299.htm . Accessed 9/27/18.",
+      "paragraphs": [
+        "# Apples",
+        "Does eating an apple every day really keep the doctor away? Apples are certainly popular—ranking among the top three fruits produced around the world. They are easy to store and transport, and as a result, are typically available year-round in the U.S. In this piece we’ll explore how apples may benefit health and the best types for baking versus munching straight off the core.",
+        "## Source Of",
+        "- Fiber , insoluble and soluble",
+        "- Phytochemicals (quercetin, catechin, chlorogenic acid, anthocyanin)",
+        "One serving, or one medium apple, provides about 95 calories, 0 gram fat, 1 gram protein, 25 grams carbohydrate, 19 grams sugar (naturally occurring), and 3 grams fiber.",
+        "## Apples and Health",
+        "Apples are rich in quercetin and pectin, both of which are credited for supplying apples with their health benefits. [1] Quercetin is a flavonoid, a type of naturally occurring plant chemical that has antioxidant and anti-inflammatory effects. Pectin is a type of soluble fiber that may help prevent constipation and have a modest effect on lowering LDL, the “bad” cholesterol. Pectin is also fermented by beneficial bacteria in the colon, which produces short chain fatty acids that may play a role in the prevention of chronic diseases, including certain cancers and bowel disorders. [2,3]",
+        "Fresh, whole apples offer the most nutrients. Discarding the skin removes much of the fiber and the majority of flavonoids. Dehydrating or drying the apples removes vitamin C, which is predominantly in the flesh. In addition, sugar (along with extra calories) is often added to dried apples. Clear apple juice undergoes filtering and pasteurization, which removes most of the flavonoids and fibers. [3]",
+        "Overall research shows a benefit when adding apples to the diet. The studies below looked at the health effects of apples in the diet over time, or examined the effects of specific phytochemicals in apples.",
+        "Animal studies have shown that plant chemicals, particularly in the apple peel, combined with pectin fiber can help to protect against free radical damage in the heart and blood vessels and have cholesterol-lowering effects. [3,4] Human intervention studies using fresh apples, apple cider, or apple supplements show mixed results, showing no effect or other times lowering cholesterol. [3] A review of five clinical trials noted the effects of fruits on cardiovascular diseases, and found an improvement in cardiovascular parameters (decreased triglycerides and LDL cholesterol) with intakes of whole fresh apples or dried apples, though not with apple juice. [4]",
+        "Population studies on coronary heart disease and flavonoid intake, including quercetin from apples, also show mixed results:",
+        "- A study of more than 66,000 women from the Nurses’ Health Study found that, when comparing the highest and lowest intakes of flavonoids, there was no difference in rates of heart attack or deaths from heart disease. [5] A cohort study following almost 75,000 Swedish men and women for 10 years found a significant association: lower risk of stroke was seen in the group with the highest intakes of apples compared with the lowest intakes. [6]",
+        "- A study of more than 66,000 women from the Nurses’ Health Study found that, when comparing the highest and lowest intakes of flavonoids, there was no difference in rates of heart attack or deaths from heart disease. [5]",
+        "- A cohort study following almost 75,000 Swedish men and women for 10 years found a significant association: lower risk of stroke was seen in the group with the highest intakes of apples compared with the lowest intakes. [6]",
+        "The antioxidant effect of flavonoids in apples may protect cells from damage in the pancreas, an organ responsible for secreting insulin in response to extra sugar in the blood. An epidemiological study of more than 38,000 women in the Women’s Health Study followed for almost nine years supported a beneficial relation between apple intake and risk of type 2 diabetes. Those who ate one or more apples a day had a 28% lower risk of type 2 diabetes compared with those who ate none. Although the study established a link with apples in the diet, it did not show an association when examining specific flavonoids like quercetin. [7]",
+        "The fibers in apples can slow digestion, helping one to feel greater satisfaction after eating. After following three large prospective cohorts of 133,468 men and women for 24 years, researchers found that higher intakes of fiber-rich fruits with a low glycemic load , particularly apples and pears, were associated with the least amount of weight gain over time. Eating low glycemic load foods tends to produce fewer and smaller spikes in blood sugar, which may lessen hunger later on and prevent overeating. [8]",
+        "The phytochemicals and fiber in apples have antioxidant effects that may protect a cell’s DNA from oxidative damage, which is a precursor to cancer. Animal and cell studies have found that these chemicals can prevent new cancer cells from growing and the spread of existing cancer cells. Results from human studies are mixed, depending on the type of study performed.",
+        "- Specific cancers: Evidence suggests that a decreased risk of lung cancer with higher intakes of all fruits (including apples) applies mainly to smokers and former smokers. [9,10] In a meta-analysis of 41 case-control and cohort studies found that when comparing the highest with lowest levels of apple intake, there was a lower risk of lung cancer in both types of studies. It also found a lower risk of colorectal, breast, and digestive tract cancers in the case-control studies but not cohort studies. [11] Other epidemiological studies have shown a small association of higher intakes of fruit and a lower risk of colon and upper digestive tract cancers (e.g., esophageal, mouth, larynx). [10]",
+        "#### Should I be concerned about pesticides?",
+        "However, the U.S. Department of Agriculture and the Environmental Protection Agency (EPA) have developed a national pesticide residue database called the Pesticide Data Program (PDP) to collect data each year on pesticide residues in food. One of the most common pesticides used on apples after harvest is diphenylamine, used to prevent apple scald or browning of the skin that can occur during storage. A 2016 analysis from the PDP found that 80% of 531 apple samples contained residues of this chemical at 0.002-3.8 ppm, which is below the EPA’s tolerance level of 10 ppm. [12] A tolerance level is the maximum amount of residue allowed on a raw food. This amount is based on a review of numerous scientific studies to determine possible harmful effects the chemical could have on humans, the amount of residue likely to remain in or on the food, and the amount of the food that people typically eat.",
+        "Although some pesticide residue can permeate into the flesh, washing and peeling the apple skin removes much of the pesticide. Apple skin supplies the majority of healthy phytochemicals and fiber, so it is not best to remove it. If one eats several apples a week and is unsure of the amount of pesticides used, purchasing organically grown apples may be an option, although direct evidence is not available that there is an important difference in health effects.",
+        "Some general tips for cleaning apples:",
+        "- The Food and Drug Administration recommends washing all produce thoroughly (including organic) under running water before preparing or eating. Firm produce like apples may be scrubbed with a clean produce brush. They do not recommend washing produce with soap, detergent, or even commercial produce washes. The washes are intended for killing bacteria rather than removing pesticides, and studies have shown that water is just as, if not more, effective than produce washes for removing bacteria. [13]",
+        "- Baking soda is effective at removing bacteria and breaking down pesticide residues so they are more easily rinsed off, but this method requires a few extra steps. Soak the apple in a baking soda solution of 1 teaspoon of baking soda and 2 cups water for 10-15 minutes, then rinse well. To save time, soak a large batch of apples, rinse well, and then dry each thoroughly with a towel before storing in the refrigerator (as any remaining excess moisture can promote mold or spoilage).",
+        "Keep in mind that the health benefits of eating fruits and vegetables outweigh potential pesticide risks, and should not deter one from including apples as part of a healthful diet.",
+        "## Storage",
+        "- To prolong freshness, store in the refrigerator in the crisper drawer. They will usually remain fresh for at least 1-2 months, if not longer. Apples are a climacteric fruit, meaning that they continue to ripen after harvesting due to emitting a gas called ethylene. Cold temperatures slow down the production of ethylene. Even so, apples will still emit some ethylene when refrigerated and can speed the ripening of other produce stored nearby. Store apples in their own drawer apart from other produce to prevent this from happening.",
+        "- If stored at room temperature, the enzymes and ethylene gas in apples quicken ripening. They will last on your counter for about 1-2 weeks but the texture can change during this time.",
+        "## Serve",
+        "There are at least a dozen types of apples found in U.S. supermarkets, but up to 100 varieties are available. Check out local farms and farmers markets for more unusual heirloom varieties. Some are best for cooking and baking, and others are enjoyed raw for snacking. They range from sweet to tart, and may produce a hearty crunch or a light crispy bite.",
+        "- Tart, mildly sweet apples with firm crisp flesh that don’t become mushy at high temperatures are best for baking: Jonagolds, Granny Smith, Honeycrisp, Melrose, Cortland, Braeburn.",
+        "- Juicy and sweet flavors are often chosen for eating: Gala, Red and Golden Delicious, Fuji, McIntosh. If you prefer tart over sweet, baking apples can certainly be eaten as well!",
+        "- Some fun ways to enjoy apples: Cut one apple into thin slices and spread with nut or seed butter. Enjoy a sweet/salty, crunchy/creamy combo by pairing apple slices with thin slices of cheddar cheese. Apple sandwich: Remove the center and seeds of an apple with a corer and slice the apple into rounds about a 1⁄2-inch thick. Spread one apple slice with nut or seed butter and sprinkle with granola or trail mix. Then place another apple slice on top. Oven-baked apple chips: Core apple and slice very thinly or with a mandoline. Place on a lightly greased baking sheet or parchment paper. Sprinkle with cinnamon. Bake at 225 degrees F for one hour (higher temperatures can burn the apples). Flip apple slices and bake for up to 1 hour more or until apple chips feel dry. Transfer to a cooling rack and let cool completely. Waldorf salad: Chop 2 large apples into small chunks and add to large bowl with 1⁄2 cup walnuts, 1 sliced celery rib, and 1⁄4 cup raisins. Sprinkle with lemon juice. Prepare the dressing by combining 1⁄2 cup nonfat plain yogurt, 1-2 tablespoons mayonnaise, teaspoon of lemon zest, and pinch of pepper. Fold dressing into apple mixture and stir well. Apple, fennel, and endive salad: Thinly slice 2 large apples, 1 bulb of fennel, and 3 small endives. Squeeze over half of a lemon and add white balsamic vinegar, olive oil, salt and pepper to taste. Add chopped pecans for an additional crunch.",
+        "- Cut one apple into thin slices and spread with nut or seed butter.",
+        "- Enjoy a sweet/salty, crunchy/creamy combo by pairing apple slices with thin slices of cheddar cheese.",
+        "- Apple sandwich: Remove the center and seeds of an apple with a corer and slice the apple into rounds about a 1⁄2-inch thick. Spread one apple slice with nut or seed butter and sprinkle with granola or trail mix. Then place another apple slice on top.",
+        "- Oven-baked apple chips: Core apple and slice very thinly or with a mandoline. Place on a lightly greased baking sheet or parchment paper. Sprinkle with cinnamon. Bake at 225 degrees F for one hour (higher temperatures can burn the apples). Flip apple slices and bake for up to 1 hour more or until apple chips feel dry. Transfer to a cooling rack and let cool completely.",
+        "- Waldorf salad: Chop 2 large apples into small chunks and add to large bowl with 1⁄2 cup walnuts, 1 sliced celery rib, and 1⁄4 cup raisins. Sprinkle with lemon juice. Prepare the dressing by combining 1⁄2 cup nonfat plain yogurt, 1-2 tablespoons mayonnaise, teaspoon of lemon zest, and pinch of pepper. Fold dressing into apple mixture and stir well.",
+        "- Apple, fennel, and endive salad: Thinly slice 2 large apples, 1 bulb of fennel, and 3 small endives. Squeeze over half of a lemon and add white balsamic vinegar, olive oil, salt and pepper to taste. Add chopped pecans for an additional crunch.",
+        "More recipes featuring apples:",
+        "- Chicken, Shrimp, and Fruit Salad",
+        "- Roasted Butternut Squash Soup",
+        "## Did You Know?",
+        "Apple juice and apple cider are different!",
+        "- Cider is produced when raw apples are mashed and pressed to extract the liquid. It is not filtered and sold either pasteurized or unpasteurized. This causes cider to appear cloudy, as it contains pulp and sediment. It is more acidic and contains more flavonoids than apple juice.",
+        "- Apple juice has been filtered to remove solids and pasteurized so that it remains fresher longer. Sugar is sometimes added. During filtration, the tart and bitter flavors from the natural apple flavonoids may be removed, so apple juice typically has a uniform sweet flavor.",
+        "#### How do apples get their shape?",
+        "- Wojdyło A, Oszmiański J, Laskowski P. Polyphenolic compounds and antioxidant activity of new and old apple varieties. Journal of Agricultural and Food Chemistry . 2008 Jul 9;56(15):6520-30.",
+        "- Gerhauser C. Cancer chemopreventive potential of apples, apple juice, and apple components. Planta medica . 2008 Oct;74(13):1608-24.",
+        "- Koutsos A, Tuohy KM, Lovegrove JA. Apples and cardiovascular health—is the gut microbiota a core consideration?. Nutrients . 2015 May 26;7(6):3959-98.",
+        "- Zhao CN, Meng X, Li Y, Li S, Liu Q, Tang GY, Li HB. Fruits for prevention and treatment of cardiovascular diseases. Nutrients . 2017 Jun 13;9(6):598.",
+        "- Lin J, Rexrode KM, Hu F, Albert CM, Chae CU, Rimm EB, Stampfer MJ, Manson JE. Dietary intakes of flavonols and flavones and coronary heart disease in US women. American journal of epidemiology . 2007 Mar 22;165(11):1305-13.",
+        "- Larsson SC, Virtamo J, Wolk A. Total and specific fruit and vegetable consumption and risk of stroke: a prospective study. Atherosclerosis . 2013 Mar 1;227(1):147-52.",
+        "- Song Y, Manson JE, Buring JE, Sesso HD, Liu S. Associations of dietary flavonoids with risk of type 2 diabetes, and markers of insulin resistance and systemic inflammation in women: a prospective study and cross-sectional analysis. Journal of the American College of Nutrition . 2005 Oct 1;24(5):376-84.",
+        "- Bertoia ML, Mukamal KJ, Cahill LE, Hou T, Ludwig DS, Mozaffarian D, Willett WC, Hu FB, Rimm EB. Changes in intake of fruits and vegetables and weight change in United States men and women followed for up to 24 years: analysis from three prospective cohort studies. PLoS medicine . 2015 Sep 22;12(9):e1001878.",
+        "- American Institute for Cancer Research. Diet, nutrition, physical activity and lung cancer. Revised 2018. http://www.aicr.org/continuous-update-project/reports/lung-cancer-2018.pdf . Accessed 9/17/18.",
+        "- Bradbury KE, Appleby PN, Key TJ. Fruit, vegetable, and fiber intake in relation to cancer risk: findings from the European Prospective Investigation into Cancer and Nutrition (EPIC)–. The American journal of clinical nutrition . 2014 Jun 11;100(suppl_1):394S-8S.",
+        "- Fabiani R, Minelli L, Rosignoli P. Apple intake and cancer risk: a systematic review and meta-analysis of observational studies. Public health nutrition . 2016 Oct;19(14):2603-17.",
+        "- USDA Pesticide Data Program. Annual Summary, Calendar Year 2016. https://www.ams.usda.gov/sites/default/files/media/2016PDPAnnualSummary.pdf.pdf . Accessed 9/27/18.",
+        "- Produce: Selecting and Serving it Safely. https://www.fda.gov/Food/ResourcesForYou/Consumers/ucm114299.htm . Accessed 9/27/18."
+      ],
+      "word_count": 2615,
+      "is_empty": false,
+      "author": "Jessie Powell",
+      "publisher": "The Nutrition Source - Harvard Chan School",
+      "published_date": "2018-10-01T19:55:33-04:00",
+      "fetched_at": "2026-12-30T07:14:04.214840+00:00",
+      "outbound_links": [
+        "https://www.seas.harvard.edu/news/2021/10/how-apples-get-their-shapes",
+        "https://pubs.acs.org/doi/abs/10.1021/jf800510j",
+        "https://www.dkfz-heidelberg.de/en/tox/download/gerh/pdf-files/Gerhauser_-_Planta_Medica_2008.pdf",
+        "https://www.mdpi.com/2072-6643/7/6/3959",
+        "https://www.mdpi.com/2072-6643/9/6/598/htm",
+        "https://academic.oup.com/aje/article-abstract/165/11/1305/90419",
+        "https://www.sciencedirect.com/science/article/pii/S0021915012008830",
+        "https://www.tandfonline.com/doi/abs/10.1080/07315724.2005.10719488",
+        "http://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001878",
+        "http://www.aicr.org/continuous-update-project/reports/lung-cancer-2018.pdf",
+        "https://academic.oup.com/ajcn/article-abstract/100/suppl_1/394S/4576521",
+        "https://www.cambridge.org/core/journals/public-health-nutrition/article/apple-intake-and-cancer-risk-a-systematic-review-and-metaanalysis-of-observational-studies/FA751EC6DB3CA3627E0218950AC106CC",
+        "https://www.ams.usda.gov/sites/default/files/media/2016PDPAnnualSummary.pdf.pdf",
+        "https://www.fda.gov/Food/ResourcesForYou/Consumers/ucm114299.htm"
+      ],
+      "citation_count": 14,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://www.healthline.com/nutrition/what-is-the-healthiest-apple",
+      "title": "What’s the Healthiest Apple?",
+      "source_domain": "healthline.com",
+      "cleaned_text": "Apples are rich in fiber, vitamins, minerals, and polyphenols. Polyphenols are a group of antioxidants, molecules that fight free radicals in your body.\n\nPolyphenols found in apples include:\n\n- flavonoids: quercetin, catechin, epicatechin, procyanidins, anthocyanidins (e.g., cyanidin)\n\n- phenolic acids: chlorogenic acid, caffeic acid, p-Coumaric acid, gallic acid\n\n- tannins: proanthocyanidins\n\n- other polyphenols: phloridzin, phloretin\n\n## Red Delicious\n\nRed Delicious apples are high in total phenols and epicatechin .\n\nRed-skinned apples also have more anthocyanidins than other apple varieties. These pigments are responsible for the red, blue, and purple hues in fruits and vegetables.\n\nAlthough red apples are often sweeter, the anthocyanidin is not responsible for this sweet taste. This is due to the differing sugar content between apples.\n\nAnthocyanins may be the polyphenol with the most antidiabetic effect .\n\n## Granny Smith\n\nGranny Smith apples are easily recognized by their bright green color and slightly sharp flavor. This is due in part to their high flavonoid content, particularly quercetin and catechin.\n\nAlthough they do not contain anthocyanidins, as evidenced by their lack of red, blue, or purple color, they offer other benefits.\n\nOne 2019 animal study found that fiber from Granny Smith apples may positively affect the gut microbiome, suggesting potential weight-control capacity.\n\nThis is because the composition of your gut microbiota — the friendly bacteria in your gut — may influence your weight. Some research from 2017 suggests that people with lean bodies have a greater Bacteroidete to Firmicute ratio than people with obesity.\n\nHowever, this research does not show that either bacteria is purely causative or purely preventive of obesity.\n\n## Fuji\n\nFuji apples have a sweet flavor, a yellow and red peel, and a juicy, crisp texture — all factors that may contribute to their widespread popularity.\n\nIn several studies, Fuji apples consistently show a higher polyphenol content than other apple varieties. They contain high levels of chlorogenic acid and catechin, compounds that may have anti-inflammatory properties.\n\nOne animal study determined that polyphenols from Fuji apples may help prevent heart and liver injury by lowering blood cholesterol levels and improving liver enzyme markers.\n\nA 2019 study also indicates that Fuji apples may help reduce oxidative stress in hemodialysis patients.\n\n## Gala\n\nGala apples are another red, sweet type of apple.\n\nThey contain high levels of polyphenols, with catechin being the main type.\n\nWhat’s more, they appear to protect against heart disease by lowering the main risk factors.\n\nOne 6-week study in 46 people observed that eating three Gala apples per day reduced obesity-associated inflammation, which is directly linked to increased heart disease risk.\n\nA 13-day study in rats found that Gala apple juice significantly reduced total cholesterol, triglycerides, and LDL (bad) cholesterol, while increasing HDL (good) cholesterol.\n\nStill, keep in mind that larger human studies are needed before researchers can draw any firm conclusions.\n\n## Vitamins and minerals\n\nAlong with polyphenols , apples contain multiple beneficial vitamins and minerals.\n\nHere is a comparison table of vitamins and minerals of four apple types (per 100g raw apples with skin ):\n\n## Takeaway\n\nApples are tasty, versatile, and nutrient-rich fruits full of fiber and beneficial plant compounds.\n\nWhile some varieties contain more of certain antioxidants than others, these differences are what give them their unique tastes and health benefits.\n\nApples are rich in beneficial plant compounds and offer multiple health benefits.\n\n### Just one thing\n\nTry this today: If you like one type of apple more than others, stick with it!\n\nThe best apple is the one you’ll eat.\n\nI often opt for Fuji when craving something sweet, but choose Granny Smith with lime juice and a pinch of salt when I feel like switching things up.\n\nHere are some delicious ways you can incorporate more apples into your diet:\n\n- Peanut Butter Yogurt Dip with Apple Slices\n\n- Salmon with Apple-Walnut Crust and Roasted Broccolini\n\n- Autumn-Inspired Chicken Thighs with Apples and Root Veggies",
+      "paragraphs": [
+        "Apples are rich in fiber, vitamins, minerals, and polyphenols. Polyphenols are a group of antioxidants, molecules that fight free radicals in your body.",
+        "Polyphenols found in apples include:",
+        "- flavonoids: quercetin, catechin, epicatechin, procyanidins, anthocyanidins (e.g., cyanidin)",
+        "- phenolic acids: chlorogenic acid, caffeic acid, p-Coumaric acid, gallic acid",
+        "- tannins: proanthocyanidins",
+        "- other polyphenols: phloridzin, phloretin",
+        "## Red Delicious",
+        "Red Delicious apples are high in total phenols and epicatechin .",
+        "Red-skinned apples also have more anthocyanidins than other apple varieties. These pigments are responsible for the red, blue, and purple hues in fruits and vegetables.",
+        "Although red apples are often sweeter, the anthocyanidin is not responsible for this sweet taste. This is due to the differing sugar content between apples.",
+        "Anthocyanins may be the polyphenol with the most antidiabetic effect .",
+        "## Granny Smith",
+        "Granny Smith apples are easily recognized by their bright green color and slightly sharp flavor. This is due in part to their high flavonoid content, particularly quercetin and catechin.",
+        "Although they do not contain anthocyanidins, as evidenced by their lack of red, blue, or purple color, they offer other benefits.",
+        "One 2019 animal study found that fiber from Granny Smith apples may positively affect the gut microbiome, suggesting potential weight-control capacity.",
+        "This is because the composition of your gut microbiota — the friendly bacteria in your gut — may influence your weight. Some research from 2017 suggests that people with lean bodies have a greater Bacteroidete to Firmicute ratio than people with obesity.",
+        "However, this research does not show that either bacteria is purely causative or purely preventive of obesity.",
+        "## Fuji",
+        "Fuji apples have a sweet flavor, a yellow and red peel, and a juicy, crisp texture — all factors that may contribute to their widespread popularity.",
+        "In several studies, Fuji apples consistently show a higher polyphenol content than other apple varieties. They contain high levels of chlorogenic acid and catechin, compounds that may have anti-inflammatory properties.",
+        "One animal study determined that polyphenols from Fuji apples may help prevent heart and liver injury by lowering blood cholesterol levels and improving liver enzyme markers.",
+        "A 2019 study also indicates that Fuji apples may help reduce oxidative stress in hemodialysis patients.",
+        "## Gala",
+        "Gala apples are another red, sweet type of apple.",
+        "They contain high levels of polyphenols, with catechin being the main type.",
+        "What’s more, they appear to protect against heart disease by lowering the main risk factors.",
+        "One 6-week study in 46 people observed that eating three Gala apples per day reduced obesity-associated inflammation, which is directly linked to increased heart disease risk.",
+        "A 13-day study in rats found that Gala apple juice significantly reduced total cholesterol, triglycerides, and LDL (bad) cholesterol, while increasing HDL (good) cholesterol.",
+        "Still, keep in mind that larger human studies are needed before researchers can draw any firm conclusions.",
+        "## Vitamins and minerals",
+        "Along with polyphenols , apples contain multiple beneficial vitamins and minerals.",
+        "Here is a comparison table of vitamins and minerals of four apple types (per 100g raw apples with skin ):",
+        "## Takeaway",
+        "Apples are tasty, versatile, and nutrient-rich fruits full of fiber and beneficial plant compounds.",
+        "While some varieties contain more of certain antioxidants than others, these differences are what give them their unique tastes and health benefits.",
+        "Apples are rich in beneficial plant compounds and offer multiple health benefits.",
+        "### Just one thing",
+        "Try this today: If you like one type of apple more than others, stick with it!",
+        "The best apple is the one you’ll eat.",
+        "I often opt for Fuji when craving something sweet, but choose Granny Smith with lime juice and a pinch of salt when I feel like switching things up.",
+        "Here are some delicious ways you can incorporate more apples into your diet:",
+        "- Peanut Butter Yogurt Dip with Apple Slices",
+        "- Salmon with Apple-Walnut Crust and Roasted Broccolini",
+        "- Autumn-Inspired Chicken Thighs with Apples and Root Veggies"
+      ],
+      "word_count": 648,
+      "is_empty": false,
+      "author": "Ariane Lang, BSc, MBA, Shanika Wigley, BSc (Hons), PgDip",
+      "publisher": "Healthline",
+      "published_date": "2021-06-15T06:00:00.000Z",
+      "fetched_at": "2026-12-30T07:14:04.215765+00:00",
+      "outbound_links": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6033816/",
+        "https://www.sciencedirect.com/science/article/pii/S2161831324001807",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6417679",
+        "https://pubmed.ncbi.nlm.nih.gov/29038988",
+        "https://pubmed.ncbi.nlm.nih.gov/28239698/",
+        "https://www.sciencedirect.com/science/article/abs/pii/S0271531718305827?via%3Dihub",
+        "https://pubmed.ncbi.nlm.nih.gov/33964852/",
+        "https://pubmed.ncbi.nlm.nih.gov/33977685/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12039532/",
+        "https://fdc.nal.usda.gov/food-search?query=apples"
+      ],
+      "citation_count": 10,
+      "has_editorial_signals": true,
+      "editorial_notes": [
+        "Mentions 'editorial policy'",
+        "Mentions 'fact checked by'",
+        "Mentions 'medically reviewed'",
+        "Mentions 'peer-reviewed'"
+      ],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://nutritionhealthinfo.com/how-much-fiber-is-in-an-apple/",
+      "title": "How Much Fiber Is in an Apple? Fiber, Size, and Skin: Daily Needs",
+      "source_domain": "nutritionhealthinfo.com",
+      "cleaned_text": "# How Much Fiber Is in an Apple? Fiber, Size, and Skin: Daily Needs\n\nA medium apple with skin provides about 4.4 grams of dietary fiber, equal to roughly 16% of the adult Daily Value. That 4.4-gram estimate comes from the standard 182-gram reference portion recorded in U.S. Department of Agriculture data.\n\nYou’ll see how size, variety, ripeness, peeling, cooking, and juicing affect the total, with practical ways to fit apples into your meals.\n\n## A Medium Apple Provides a Useful Fiber Serving\n\nA 182-gram apple with skin contributes 4.4 grams of dietary fiber and about 95 calories. FoodData Central, the U.S. Department of Agriculture database that supplies reference composition data, lists both values for the same standard portion.\n\nThat serving covers approximately one-sixth of the 28-gram dietary fiber Daily Value established for adults by the U.S. Food and Drug Administration. The Daily Value gives you a label reference rather than a personalized prescription.\n\nFiber adds bulk without calories, while water in the apple flesh contributes to fullness. You receive fiber and water from the same fruit, with approximately 95 calories accompanying the standard serving.\n\n> Fiber and calorie figures are estimates based on standard reference portions. Your apple may differ because variety, ripeness, growing conditions, and actual weight affect its composition.\n\nYour medium apple remains a meaningful portion even when another food contributes more fiber. For example, the 4.4 grams equal about 16% of the adult Daily Value, while almonds, oats, or whole grains can raise the total in a paired snack or meal.\n\n## Apple Weight Changes the Serving\n\nWeight is the main reason a small apple provides less fiber than a large one. A small piece contains less edible flesh, while a large piece contains more fruit tissue that can carry fiber.\n\nAn apple weighing twice as much may contain close to twice the fiber, although the relationship is only an estimate. Seeds, variety, water content, and density keep each piece from matching a strict mathematical ratio.\n\nYour serving choice can follow your hunger and schedule. A medium apple fits many snack plans, while a large piece may carry you through a longer gap between meals and contribute nearly one-fifth of the adult Daily Value.\n\nVariety and ripeness create smaller changes than total weight. A Granny Smith and a Gala may differ in sweetness, water content, texture, and firmness, but those differences do not erase the usefulness of the 4.4-gram medium estimate.\n\n## The Skin Preserves Structural Fiber\n\nPeeling an apple removes much of the structural fiber left in the fruit when eaten whole. The peel also contains pectin, the soluble fiber associated with apples, pears, and citrus fruit.\n\nYour best estimate improves when you account for edible weight and preparation. A 4.4-gram value applies to a standard medium apple with skin, not to a peeled apple or a drink made primarily from apple juice.\n\n- Keep the whole fruit. Eating the peel and flesh preserves more of the fiber in your apple.\n\n- Wash before cutting. Running water removes surface dirt without dissolving the peel.\n\n- Slice for easier eating. Cutting the fruit into wedges changes its shape without removing edible fiber.\n\n- Peel only when needed. Texture preferences, allergies, or medical advice may require you to remove it.\n\n> For a baked apple, leave the peel on during cooking. The center becomes softer without discarding one of the fruit’s main fiber sources.\n\nSlicing alone has little effect on the total. Your wedges retain close to the medium apple’s 4.4 grams when you eat the peel and flesh, although dividing the fruit can make portion tracking less exact.\n\nKeeping the peel retains much of the fruit’s fiber, but understanding how that fiber is classified clarifies its nutritional role.\n\n## Apples Contain Two Main Fiber Types\n\nApples contain soluble and insoluble fiber. Pectin is a soluble type derived from fruit cell walls, while cellulose and other structural compounds account for much of the insoluble fiber that supports texture.\n\n### Pectin Absorbs Water and Forms a Gel\n\nWater-swollen pectin creates a gel, which is why it helps jam and jelly set. In an apple, it comes from cell walls and becomes softer as the fruit ripens or cooks.\n\nYour apple also provides insoluble fiber through tougher structural material. This material adds bulk and gives the flesh part of its crisp texture, especially near the skin and outer cells.\n\n### Skin Adds Both Texture and Pectin\n\nThe apple skin helps explain why peeling causes a substantial fiber loss. Keeping it preserves structural material, while the flesh still contributes pectin and other fruit fibers.\n\nYou don’t need to measure each type separately to make a useful food choice. Eating the peel and flesh supplies both soluble and insoluble components, whereas juicing removes nearly all of the pulp and peel.\n\nVariety can influence the proportion of soluble fiber, but the practical difference remains preparation-driven. Pectin is a natural apple component, yet package data may report only total dietary fiber rather than a full soluble and insoluble breakdown.\n\n## Pairing Apples Raises Meal Fiber\n\nA whole medium apple contributes 4.4 grams before you add another food. Pairing it with nuts, yogurt, seeds, oats, or whole grains can raise the fiber in the same snack or breakfast.\n\n### Build a More Filling Snack\n\n- Add almonds. A small handful contributes fiber, fat, and protein alongside your apple.\n\n- Choose plain yogurt. Yogurt supplies protein and may add fiber through milk or plant-based ingredients.\n\n- Use seeds. Chia, flax, or pumpkin seeds add fiber and texture to sliced apple.\n\n- Top with oats. An apple-oat bowl combines fruit fiber with oats containing soluble and insoluble fiber.\n\nYour portion can stay practical even when you add another source. For example, a medium apple beside a small handful of almonds contributes more than the apple’s 16% of the adult Daily Value on its own.\n\n### Keep the Solids During Cooking\n\nBaking or simmering softens apple flesh, but it doesn’t create extra fiber. Water can evaporate during cooking, so a smaller baked portion may still contain close to the same number of grams as the starting fruit.\n\nCooking can change texture without necessarily reducing total fiber when you retain the peel and pulp. Your portion matters because concentrating moisture away from the fruit can make a smaller serving appear similar in fiber to the original apple.\n\nJuicing creates a sharper change. Pressing separates the juice from nearly all the pulp and peel, leaving a drink with little of the apple’s original structural fiber.\n\nApplesauce can also lose fiber during processing unless it retains some pulp. Checking the nutrition label helps you compare a smooth product with one that lists fruit or pulp among its ingredients.\n\n> Cook apples with oats, nuts, or whole grains instead of straining them. This retains more of the fruit’s solids and creates a more substantial breakfast or snack.\n\nA simple routine starts with washing the apple and deciding how you want to use it. Eat it whole for a snack, chop it into oatmeal for breakfast, or bake it with the peel left on for dessert.\n\nThose everyday pairings can quickly add fiber, making the Daily Value a practical benchmark for judging the total.\n\n## The Daily Value Gives You a Reference\n\nOne medium apple provides 4.4 of the 28 grams in the adult Daily Value, or about 16%. Your percentage changes with size: a small apple supplies close to 13%, while a large one reaches about 19%.\n\n### Daily Needs Differ from the Label Target\n\nThe 28-gram Daily Value is a general adult reference rather than a personal target. Your needs can differ with age, health condition, medication use, and eating pattern, so a clinician may recommend another amount.\n\nYou can use the reference to compare portions without treating it as a required intake. Reaching 16% with one apple does not mean the remaining 84% must come from a single meal; other meals can supply it gradually.\n\nThese apple counts assume four 4.4-gram medium servings and don’t account for fiber from your other foods. Your actual pattern may reach the same target with fewer apples when you include oats, legumes, whole grains, nuts, seeds, or vegetables.\n\n### Labels Clarify Product-Specific Values\n\nA package label can show the fiber amount for a defined apple product or slice serving. FoodData Central values provide a useful starting point for plain apples, while your label gives you the number tied to that specific item.\n\nYour serving weight remains essential when comparing labels. A packaged cup of sliced apple and one medium whole fruit may have different masses, so their listed fiber totals are not automatically interchangeable.\n\nVariety and ripeness generally alter the estimate less than peeling does. Your apple may contain somewhat more or less than 4.4 grams, but keeping the skin and checking the listed serving weight give you the most practical estimate.\n\n## Bottom Line\n\nYour medium apple with skin supplies about 4.4 grams of dietary fiber, approximately 16% of the adult Daily Value, and about 95 calories. A large apple with skin reaches about 5.4 grams, while peeling causes the largest preparation-related loss.\n\nEating the fruit whole is the simplest way to retain both pectin and structural fiber. For a larger serving, pair your apple with oats, nuts, seeds, yogurt, or whole grains instead of relying on apple alone.\n\n## FAQ\n\n### How much fiber is in one medium apple with the skin?\n\nA medium apple with skin contains about 4.4 grams of dietary fiber, based on a standard 182-gram serving. That equals roughly 16% of the 28-gram adult Daily Value.\n\n### How much dietary fiber is in one medium apple?\n\nThat with skin contains about 4.4 grams of dietary fiber, based on a standard 182-gram serving. That equals roughly 16% of the 28-gram adult Daily Value and makes one apple a useful source of fruit fiber.\n\n### Does an apple have more fiber with or without the skin?\n\nAn apple has more fiber with the skin because the peel contains structural material and pectin. Peeling removes part of the fruit’s fiber, while eating the whole fruit retains more of the original total.\n\n### How many grams of fiber are in an apple?\n\nAn apple contains about 3.6 grams of dietary fiber in a small serving, 4.4 grams in a medium serving, and 5.4 grams in a large serving with skin. Size, variety, ripeness, and preparation affect the exact value.\n\n### How much fiber is in a large apple?\n\nA large apple with skin supplies about 5.4 grams of dietary fiber. Its greater serving weight accounts for most of the increase from the 4.4 grams in a medium apple, though variety and ripeness can change the value.\n\n### What percentage of the recommended daily fiber intake does one apple provide?\n\nOne medium apple provides about 4.4 grams, or 16% of the adult Daily Value for dietary fiber. A small apple supplies around 13%, while a large apple reaches close to 19% based on the same 28-gram reference target.\n\nOur team brings together health and food enthusiasts who are passionate about discovering reliable health information, nutritious choices, and enjoyable food experiences. From everyday nutrition and healthy eating ideas to recipes, ingredients, food trends, and standout dishes, we share carefully researched and thoughtfully curated content to help readers make informed choices about what they eat and enjoy.",
+      "paragraphs": [
+        "# How Much Fiber Is in an Apple? Fiber, Size, and Skin: Daily Needs",
+        "A medium apple with skin provides about 4.4 grams of dietary fiber, equal to roughly 16% of the adult Daily Value. That 4.4-gram estimate comes from the standard 182-gram reference portion recorded in U.S. Department of Agriculture data.",
+        "You’ll see how size, variety, ripeness, peeling, cooking, and juicing affect the total, with practical ways to fit apples into your meals.",
+        "## A Medium Apple Provides a Useful Fiber Serving",
+        "A 182-gram apple with skin contributes 4.4 grams of dietary fiber and about 95 calories. FoodData Central, the U.S. Department of Agriculture database that supplies reference composition data, lists both values for the same standard portion.",
+        "That serving covers approximately one-sixth of the 28-gram dietary fiber Daily Value established for adults by the U.S. Food and Drug Administration. The Daily Value gives you a label reference rather than a personalized prescription.",
+        "Fiber adds bulk without calories, while water in the apple flesh contributes to fullness. You receive fiber and water from the same fruit, with approximately 95 calories accompanying the standard serving.",
+        "> Fiber and calorie figures are estimates based on standard reference portions. Your apple may differ because variety, ripeness, growing conditions, and actual weight affect its composition.",
+        "Your medium apple remains a meaningful portion even when another food contributes more fiber. For example, the 4.4 grams equal about 16% of the adult Daily Value, while almonds, oats, or whole grains can raise the total in a paired snack or meal.",
+        "## Apple Weight Changes the Serving",
+        "Weight is the main reason a small apple provides less fiber than a large one. A small piece contains less edible flesh, while a large piece contains more fruit tissue that can carry fiber.",
+        "An apple weighing twice as much may contain close to twice the fiber, although the relationship is only an estimate. Seeds, variety, water content, and density keep each piece from matching a strict mathematical ratio.",
+        "Your serving choice can follow your hunger and schedule. A medium apple fits many snack plans, while a large piece may carry you through a longer gap between meals and contribute nearly one-fifth of the adult Daily Value.",
+        "Variety and ripeness create smaller changes than total weight. A Granny Smith and a Gala may differ in sweetness, water content, texture, and firmness, but those differences do not erase the usefulness of the 4.4-gram medium estimate.",
+        "## The Skin Preserves Structural Fiber",
+        "Peeling an apple removes much of the structural fiber left in the fruit when eaten whole. The peel also contains pectin, the soluble fiber associated with apples, pears, and citrus fruit.",
+        "Your best estimate improves when you account for edible weight and preparation. A 4.4-gram value applies to a standard medium apple with skin, not to a peeled apple or a drink made primarily from apple juice.",
+        "- Keep the whole fruit. Eating the peel and flesh preserves more of the fiber in your apple.",
+        "- Wash before cutting. Running water removes surface dirt without dissolving the peel.",
+        "- Slice for easier eating. Cutting the fruit into wedges changes its shape without removing edible fiber.",
+        "- Peel only when needed. Texture preferences, allergies, or medical advice may require you to remove it.",
+        "> For a baked apple, leave the peel on during cooking. The center becomes softer without discarding one of the fruit’s main fiber sources.",
+        "Slicing alone has little effect on the total. Your wedges retain close to the medium apple’s 4.4 grams when you eat the peel and flesh, although dividing the fruit can make portion tracking less exact.",
+        "Keeping the peel retains much of the fruit’s fiber, but understanding how that fiber is classified clarifies its nutritional role.",
+        "## Apples Contain Two Main Fiber Types",
+        "Apples contain soluble and insoluble fiber. Pectin is a soluble type derived from fruit cell walls, while cellulose and other structural compounds account for much of the insoluble fiber that supports texture.",
+        "### Pectin Absorbs Water and Forms a Gel",
+        "Water-swollen pectin creates a gel, which is why it helps jam and jelly set. In an apple, it comes from cell walls and becomes softer as the fruit ripens or cooks.",
+        "Your apple also provides insoluble fiber through tougher structural material. This material adds bulk and gives the flesh part of its crisp texture, especially near the skin and outer cells.",
+        "### Skin Adds Both Texture and Pectin",
+        "The apple skin helps explain why peeling causes a substantial fiber loss. Keeping it preserves structural material, while the flesh still contributes pectin and other fruit fibers.",
+        "You don’t need to measure each type separately to make a useful food choice. Eating the peel and flesh supplies both soluble and insoluble components, whereas juicing removes nearly all of the pulp and peel.",
+        "Variety can influence the proportion of soluble fiber, but the practical difference remains preparation-driven. Pectin is a natural apple component, yet package data may report only total dietary fiber rather than a full soluble and insoluble breakdown.",
+        "## Pairing Apples Raises Meal Fiber",
+        "A whole medium apple contributes 4.4 grams before you add another food. Pairing it with nuts, yogurt, seeds, oats, or whole grains can raise the fiber in the same snack or breakfast.",
+        "### Build a More Filling Snack",
+        "- Add almonds. A small handful contributes fiber, fat, and protein alongside your apple.",
+        "- Choose plain yogurt. Yogurt supplies protein and may add fiber through milk or plant-based ingredients.",
+        "- Use seeds. Chia, flax, or pumpkin seeds add fiber and texture to sliced apple.",
+        "- Top with oats. An apple-oat bowl combines fruit fiber with oats containing soluble and insoluble fiber.",
+        "Your portion can stay practical even when you add another source. For example, a medium apple beside a small handful of almonds contributes more than the apple’s 16% of the adult Daily Value on its own.",
+        "### Keep the Solids During Cooking",
+        "Baking or simmering softens apple flesh, but it doesn’t create extra fiber. Water can evaporate during cooking, so a smaller baked portion may still contain close to the same number of grams as the starting fruit.",
+        "Cooking can change texture without necessarily reducing total fiber when you retain the peel and pulp. Your portion matters because concentrating moisture away from the fruit can make a smaller serving appear similar in fiber to the original apple.",
+        "Juicing creates a sharper change. Pressing separates the juice from nearly all the pulp and peel, leaving a drink with little of the apple’s original structural fiber.",
+        "Applesauce can also lose fiber during processing unless it retains some pulp. Checking the nutrition label helps you compare a smooth product with one that lists fruit or pulp among its ingredients.",
+        "> Cook apples with oats, nuts, or whole grains instead of straining them. This retains more of the fruit’s solids and creates a more substantial breakfast or snack.",
+        "A simple routine starts with washing the apple and deciding how you want to use it. Eat it whole for a snack, chop it into oatmeal for breakfast, or bake it with the peel left on for dessert.",
+        "Those everyday pairings can quickly add fiber, making the Daily Value a practical benchmark for judging the total.",
+        "## The Daily Value Gives You a Reference",
+        "One medium apple provides 4.4 of the 28 grams in the adult Daily Value, or about 16%. Your percentage changes with size: a small apple supplies close to 13%, while a large one reaches about 19%.",
+        "### Daily Needs Differ from the Label Target",
+        "The 28-gram Daily Value is a general adult reference rather than a personal target. Your needs can differ with age, health condition, medication use, and eating pattern, so a clinician may recommend another amount.",
+        "You can use the reference to compare portions without treating it as a required intake. Reaching 16% with one apple does not mean the remaining 84% must come from a single meal; other meals can supply it gradually.",
+        "These apple counts assume four 4.4-gram medium servings and don’t account for fiber from your other foods. Your actual pattern may reach the same target with fewer apples when you include oats, legumes, whole grains, nuts, seeds, or vegetables.",
+        "### Labels Clarify Product-Specific Values",
+        "A package label can show the fiber amount for a defined apple product or slice serving. FoodData Central values provide a useful starting point for plain apples, while your label gives you the number tied to that specific item.",
+        "Your serving weight remains essential when comparing labels. A packaged cup of sliced apple and one medium whole fruit may have different masses, so their listed fiber totals are not automatically interchangeable.",
+        "Variety and ripeness generally alter the estimate less than peeling does. Your apple may contain somewhat more or less than 4.4 grams, but keeping the skin and checking the listed serving weight give you the most practical estimate.",
+        "## Bottom Line",
+        "Your medium apple with skin supplies about 4.4 grams of dietary fiber, approximately 16% of the adult Daily Value, and about 95 calories. A large apple with skin reaches about 5.4 grams, while peeling causes the largest preparation-related loss.",
+        "Eating the fruit whole is the simplest way to retain both pectin and structural fiber. For a larger serving, pair your apple with oats, nuts, seeds, yogurt, or whole grains instead of relying on apple alone.",
+        "## FAQ",
+        "### How much fiber is in one medium apple with the skin?",
+        "A medium apple with skin contains about 4.4 grams of dietary fiber, based on a standard 182-gram serving. That equals roughly 16% of the 28-gram adult Daily Value.",
+        "### How much dietary fiber is in one medium apple?",
+        "That with skin contains about 4.4 grams of dietary fiber, based on a standard 182-gram serving. That equals roughly 16% of the 28-gram adult Daily Value and makes one apple a useful source of fruit fiber.",
+        "### Does an apple have more fiber with or without the skin?",
+        "An apple has more fiber with the skin because the peel contains structural material and pectin. Peeling removes part of the fruit’s fiber, while eating the whole fruit retains more of the original total.",
+        "### How many grams of fiber are in an apple?",
+        "An apple contains about 3.6 grams of dietary fiber in a small serving, 4.4 grams in a medium serving, and 5.4 grams in a large serving with skin. Size, variety, ripeness, and preparation affect the exact value.",
+        "### How much fiber is in a large apple?",
+        "A large apple with skin supplies about 5.4 grams of dietary fiber. Its greater serving weight accounts for most of the increase from the 4.4 grams in a medium apple, though variety and ripeness can change the value.",
+        "### What percentage of the recommended daily fiber intake does one apple provide?",
+        "One medium apple provides about 4.4 grams, or 16% of the adult Daily Value for dietary fiber. A small apple supplies around 13%, while a large apple reaches close to 19% based on the same 28-gram reference target.",
+        "Our team brings together health and food enthusiasts who are passionate about discovering reliable health information, nutritious choices, and enjoyable food experiences. From everyday nutrition and healthy eating ideas to recipes, ingredients, food trends, and standout dishes, we share carefully researched and thoughtfully curated content to help readers make informed choices about what they eat and enjoy."
+      ],
+      "word_count": 1893,
+      "is_empty": false,
+      "author": "Staff",
+      "publisher": "Nutrition Health Information",
+      "published_date": "2026-10-02T19:16:48+06:00",
+      "fetched_at": "2026-12-30T07:14:24.650715+00:00",
+      "outbound_links": [],
+      "citation_count": 0,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://glycemic-index.net/an-apple/",
+      "title": "Apple: Glycemic index, Glycemic load and Nutrition facts ✅",
+      "source_domain": "glycemic-index.net",
+      "cleaned_text": "# Apple: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts\n\n## Overview\n\n## Glycemic Index of Apple\n\nThe glycemic index (GI) of an apple can vary depending on the variety, ripeness, size, and cooking method. Generally, apples have a low to medium glycemic index, which means that they have a slower effect on blood sugar levels compared to high-GI foods.\n\nThe glycemic index of a raw apple can range from 28 to 44, with an average value of around 36. However, when an apple is cooked, blended or pureed, the glycemic index can increase to between 41 and 86, depending on the cooking method.\n\nIt’s worth noting that while the GI can be a useful tool in managing blood sugar levels, it’s not the only factor to consider when making food choices. The glycemic load (GL), which takes into account the serving size and total carbohydrate content of a food, can give a more accurate picture of how a food will affect blood sugar levels.\n\n## Glycemic Load of Apple\n\nThe glycemic load (GL) of an apple can also vary depending on the variety, ripeness, size, and cooking method. Generally, apples have a low to moderate glycemic load, which takes into account both the glycemic index and the amount of carbohydrates in a standard serving size.\n\nThe glycemic load of a medium-sized raw apple is around 5, which is considered low. This means that consuming a medium-sized apple is unlikely to cause a significant spike in blood sugar levels for most people.\n\nHowever, the glycemic load can increase if the apple is cooked, blended, or processed in some way, or if it is consumed with other high-carbohydrate foods.\n\nIt’s worth noting that while the glycemic load can be a useful tool in managing blood sugar levels, it’s important to consider other factors such as the nutrient content and overall dietary pattern when making food choices. Apples are a nutritious and delicious fruit that can be enjoyed as part of a balanced diet.\n\n## Apple Nutrition Facts (100g)\n\n100 grams of an apple contain 52 kcal (218 kJ), 0.3 grams of proteins, 14.0 grams of carbohydrates, and 0.2 grams of fats.\n\nApples are one of the most popular and widely consumed fruits in the world. They are not only delicious but also packed with nutrients that provide numerous health benefits. In this article, we will explore the nutritional benefits of apples, their nutrition facts, and their health benefits.\n\n## Nutritional Benefits of Apples\n\nApples are a rich source of vitamins, minerals, and antioxidants. They are also low in calories, making them a perfect snack for those who are trying to lose weight. Here are some of the key nutrients found in apples:\n\n- Fiber: Apples are a great source of dietary fiber, with one medium-sized apple containing about 4 grams of fiber. Fiber helps promote healthy digestion, lower cholesterol levels, and keep you feeling full for longer.\n\n- Vitamin C: Apples are also an excellent source of vitamin C, which is a powerful antioxidant that helps protect cells from damage caused by free radicals.\n\n- Potassium: Apples are a good source of potassium, which is an essential mineral that helps regulate blood pressure and promotes heart health.\n\n- Polyphenols: Apples are also rich in polyphenols, which are plant-based compounds that have antioxidant and anti-inflammatory properties. These compounds have been linked to a reduced risk of chronic diseases such as cancer, heart disease, and diabetes.\n\n### Nutrition Facts\n\nHere are the nutrition facts for one medium-sized apple (approximately 182 grams):\n\n- Carbohydrates: 25 grams\n\n- Vitamin C: 14% of the Daily Value (DV)\n\n- Potassium: 6% of the DV\n\n### Health Benefits\n\nApples have numerous health benefits, and consuming them regularly can improve overall health and reduce the risk of many chronic diseases. Here are some of the key health benefits of apples:\n\nApples are rich in polyphenols, which have been shown to reduce the risk of heart disease. The soluble fiber in apples also helps lower cholesterol levels and improve heart health.\n\nApples are an excellent source of fiber, which promotes healthy digestion and helps prevent constipation. The fiber in apples also feeds the good bacteria in the gut, which helps maintain a healthy balance of gut flora.\n\nApples are low in calories and high in fiber, making them an ideal snack for weight management. The fiber in apples helps you feel full for longer, which reduces the likelihood of overeating.\n\nApples have a low glycemic index, which means they do not cause a rapid spike in blood sugar levels. The fiber in apples also helps regulate blood sugar levels, making them a good choice for people with diabetes.\n\nThe polyphenols in apples have been shown to have anti-cancer properties. Studies have linked the consumption of apples to a reduced risk of several types of cancer, including lung, breast, and colon cancer.\n\nApples are rich in antioxidants, which help protect brain cells from damage caused by free radicals. The polyphenols in apples have also been shown to improve cognitive function and reduce the risk of neurodegenerative diseases such as Alzheimer’s.\n\n## Conclusion\n\nApples are a delicious and nutritious fruit that provide numerous health benefits. They are a rich source of fiber, vitamins, minerals, and antioxidants, making them a great addition to a healthy diet.\n\nRegular consumption of apples has been linked to improved heart health, digestive health, weight management, blood sugar control, cancer prevention, and brain health. So next time you reach for a snack, consider grabbing an apple and reaping its many health benefits.\n\n### Glycemic index of related foods:\n\n- Pineapple: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts\n\n- Banana: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts\n\n- Chicken: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts\n\n- Basmati Rice: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts\n\n- Brown rice: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts\n\n- Egg: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts\n\n- Apple juice (sugar free)\n\n- Apple Juice (unsweetened)",
+      "paragraphs": [
+        "# Apple: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts",
+        "## Overview",
+        "## Glycemic Index of Apple",
+        "The glycemic index (GI) of an apple can vary depending on the variety, ripeness, size, and cooking method. Generally, apples have a low to medium glycemic index, which means that they have a slower effect on blood sugar levels compared to high-GI foods.",
+        "The glycemic index of a raw apple can range from 28 to 44, with an average value of around 36. However, when an apple is cooked, blended or pureed, the glycemic index can increase to between 41 and 86, depending on the cooking method.",
+        "It’s worth noting that while the GI can be a useful tool in managing blood sugar levels, it’s not the only factor to consider when making food choices. The glycemic load (GL), which takes into account the serving size and total carbohydrate content of a food, can give a more accurate picture of how a food will affect blood sugar levels.",
+        "## Glycemic Load of Apple",
+        "The glycemic load (GL) of an apple can also vary depending on the variety, ripeness, size, and cooking method. Generally, apples have a low to moderate glycemic load, which takes into account both the glycemic index and the amount of carbohydrates in a standard serving size.",
+        "The glycemic load of a medium-sized raw apple is around 5, which is considered low. This means that consuming a medium-sized apple is unlikely to cause a significant spike in blood sugar levels for most people.",
+        "However, the glycemic load can increase if the apple is cooked, blended, or processed in some way, or if it is consumed with other high-carbohydrate foods.",
+        "It’s worth noting that while the glycemic load can be a useful tool in managing blood sugar levels, it’s important to consider other factors such as the nutrient content and overall dietary pattern when making food choices. Apples are a nutritious and delicious fruit that can be enjoyed as part of a balanced diet.",
+        "## Apple Nutrition Facts (100g)",
+        "100 grams of an apple contain 52 kcal (218 kJ), 0.3 grams of proteins, 14.0 grams of carbohydrates, and 0.2 grams of fats.",
+        "Apples are one of the most popular and widely consumed fruits in the world. They are not only delicious but also packed with nutrients that provide numerous health benefits. In this article, we will explore the nutritional benefits of apples, their nutrition facts, and their health benefits.",
+        "## Nutritional Benefits of Apples",
+        "Apples are a rich source of vitamins, minerals, and antioxidants. They are also low in calories, making them a perfect snack for those who are trying to lose weight. Here are some of the key nutrients found in apples:",
+        "- Fiber: Apples are a great source of dietary fiber, with one medium-sized apple containing about 4 grams of fiber. Fiber helps promote healthy digestion, lower cholesterol levels, and keep you feeling full for longer.",
+        "- Vitamin C: Apples are also an excellent source of vitamin C, which is a powerful antioxidant that helps protect cells from damage caused by free radicals.",
+        "- Potassium: Apples are a good source of potassium, which is an essential mineral that helps regulate blood pressure and promotes heart health.",
+        "- Polyphenols: Apples are also rich in polyphenols, which are plant-based compounds that have antioxidant and anti-inflammatory properties. These compounds have been linked to a reduced risk of chronic diseases such as cancer, heart disease, and diabetes.",
+        "### Nutrition Facts",
+        "Here are the nutrition facts for one medium-sized apple (approximately 182 grams):",
+        "- Carbohydrates: 25 grams",
+        "- Vitamin C: 14% of the Daily Value (DV)",
+        "- Potassium: 6% of the DV",
+        "### Health Benefits",
+        "Apples have numerous health benefits, and consuming them regularly can improve overall health and reduce the risk of many chronic diseases. Here are some of the key health benefits of apples:",
+        "Apples are rich in polyphenols, which have been shown to reduce the risk of heart disease. The soluble fiber in apples also helps lower cholesterol levels and improve heart health.",
+        "Apples are an excellent source of fiber, which promotes healthy digestion and helps prevent constipation. The fiber in apples also feeds the good bacteria in the gut, which helps maintain a healthy balance of gut flora.",
+        "Apples are low in calories and high in fiber, making them an ideal snack for weight management. The fiber in apples helps you feel full for longer, which reduces the likelihood of overeating.",
+        "Apples have a low glycemic index, which means they do not cause a rapid spike in blood sugar levels. The fiber in apples also helps regulate blood sugar levels, making them a good choice for people with diabetes.",
+        "The polyphenols in apples have been shown to have anti-cancer properties. Studies have linked the consumption of apples to a reduced risk of several types of cancer, including lung, breast, and colon cancer.",
+        "Apples are rich in antioxidants, which help protect brain cells from damage caused by free radicals. The polyphenols in apples have also been shown to improve cognitive function and reduce the risk of neurodegenerative diseases such as Alzheimer’s.",
+        "## Conclusion",
+        "Apples are a delicious and nutritious fruit that provide numerous health benefits. They are a rich source of fiber, vitamins, minerals, and antioxidants, making them a great addition to a healthy diet.",
+        "Regular consumption of apples has been linked to improved heart health, digestive health, weight management, blood sugar control, cancer prevention, and brain health. So next time you reach for a snack, consider grabbing an apple and reaping its many health benefits.",
+        "### Glycemic index of related foods:",
+        "- Pineapple: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts",
+        "- Banana: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts",
+        "- Chicken: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts",
+        "- Basmati Rice: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts",
+        "- Brown rice: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts",
+        "- Egg: Glycemic Index (GI), Glycemic Load (GL) and Nutrition Facts",
+        "- Apple juice (sugar free)",
+        "- Apple Juice (unsweetened)"
+      ],
+      "word_count": 1008,
+      "is_empty": false,
+      "author": "admin",
+      "publisher": "Glycemic Index Guide",
+      "published_date": "2021-02-08T19:38:49+00:00",
+      "fetched_at": "2026-12-30T07:14:24.651250+00:00",
+      "outbound_links": [],
+      "citation_count": 0,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://www.yesiknowthat.com/how-much-fiber-is-in-an-apple-4-4-grams-in-a-medium-fruit-with-skin-and-where-th-1f3ef4373ac603bccad1",
+      "title": "How Much Fiber Is in an Apple?",
+      "source_domain": "yesiknowthat.com",
+      "cleaned_text": "A medium apple eaten with its skin contains about 4.4 grams of dietary fiber, roughly 16% of the 28 grams most adults should aim for each day. A large apple with skin delivers around 5.4 grams, while a small one provides about 3.6 grams. Peel the apple and you lose roughly a third of that fiber, dropping a medium fruit to about 3 grams.\n\n## Fiber by Apple Size\n\nFiber scales with weight, so the easiest way to estimate it is by the apple's size rather than by counting fruit. The figures below reflect whole, raw apples with skin, based on USDA FoodData Central data.\n\nA cup of sliced apple with skin comes in at about 2.8 grams of fiber, which is useful if you are measuring for a recipe or a fruit salad rather than eating the fruit whole. Dried apples concentrate the fiber by weight—a half cup of dried apple rings holds roughly 3.7 grams—but the serving is much smaller than a fresh apple, so it is easy to overeat.\n\n## With Skin vs. Without: Where the Fiber Lives\n\nRoughly two-thirds of an apple's fiber sits in the flesh and one-third in the skin. That skin fraction is mostly insoluble fiber, the type that adds bulk to stool and speeds transit through the digestive tract. The flesh contributes a mix of insoluble fiber and soluble fiber, including pectin, which forms a gel in the gut and helps slow sugar absorption and feed beneficial bacteria.\n\nPeeling an apple removes that insoluble skin layer along with some polyphenols concentrated just beneath it. If digestion is sensitive—as with low-FODMAP eating or a flare of diverticulitis—peeled apples are often better tolerated, and the trade-off is a modest fiber loss rather than a total one. For most people, eating the skin is the better default.\n\n## Do Apple Varieties Differ?\n\nVariety matters far less than size. All common apples land in a narrow band of roughly 2 to 3 grams of fiber per 100 grams of fruit, so a Granny Smith and a Honeycrisp of the same weight are close to interchangeable on fiber. Differences in sweetness, acidity, and texture are much larger than differences in fiber.\n\nWhat does shift the number is how the apple is processed. Apple juice is essentially fiber-free, because juicing strips out the skin and pulp. Applesauce retains some fiber—about 1.4 grams per half cup unsweetened—but less than a whole apple of comparable weight. Whole fruit remains the highest-fiber form.\n\n## Fitting Apples Into a Daily Fiber Goal\n\nMost adults need 25 to 30 grams of fiber a day, and the average American gets closer to 15. Two medium apples with skin supply about 8.8 grams, a meaningful dent. Pair them with other fiber sources to close the gap: a half cup of cooked black beans adds about 7.5 grams, a cup of raspberries adds 8 grams, and a slice of whole-grain bread adds 2 to 3 grams.\n\nIncrease fiber gradually and drink plenty of water, since a sudden jump can cause bloating or cramping. Apples are also high in fructose and sorbitol, so people with irritable bowel syndrome may need to limit portions or choose peeled fruit.\n\n## Quick Answers\n\n### Which apple varieties have the most fiber?\n\nDifferences between varieties are small—most fall between 2 and 3 grams per 100 grams. Size and whether you eat the skin affect the total far more than the variety does.\n\n### Does cooking an apple change its fiber content?\n\nCooking softens the fruit but does not destroy fiber, so baked or stewed apples retain most of it. Applesauce has less fiber per serving than a whole apple mainly because the skin and some pulp are removed during processing.\n\n### How many apples a day to get enough fiber?\n\nApples alone will not meet a 28-gram goal without eating a lot of fruit. Two medium apples provide about 8.8 grams, so treat them as one part of a varied diet that includes beans, whole grains, vegetables, and berries.",
+      "paragraphs": [
+        "A medium apple eaten with its skin contains about 4.4 grams of dietary fiber, roughly 16% of the 28 grams most adults should aim for each day. A large apple with skin delivers around 5.4 grams, while a small one provides about 3.6 grams. Peel the apple and you lose roughly a third of that fiber, dropping a medium fruit to about 3 grams.",
+        "## Fiber by Apple Size",
+        "Fiber scales with weight, so the easiest way to estimate it is by the apple's size rather than by counting fruit. The figures below reflect whole, raw apples with skin, based on USDA FoodData Central data.",
+        "A cup of sliced apple with skin comes in at about 2.8 grams of fiber, which is useful if you are measuring for a recipe or a fruit salad rather than eating the fruit whole. Dried apples concentrate the fiber by weight—a half cup of dried apple rings holds roughly 3.7 grams—but the serving is much smaller than a fresh apple, so it is easy to overeat.",
+        "## With Skin vs. Without: Where the Fiber Lives",
+        "Roughly two-thirds of an apple's fiber sits in the flesh and one-third in the skin. That skin fraction is mostly insoluble fiber, the type that adds bulk to stool and speeds transit through the digestive tract. The flesh contributes a mix of insoluble fiber and soluble fiber, including pectin, which forms a gel in the gut and helps slow sugar absorption and feed beneficial bacteria.",
+        "Peeling an apple removes that insoluble skin layer along with some polyphenols concentrated just beneath it. If digestion is sensitive—as with low-FODMAP eating or a flare of diverticulitis—peeled apples are often better tolerated, and the trade-off is a modest fiber loss rather than a total one. For most people, eating the skin is the better default.",
+        "## Do Apple Varieties Differ?",
+        "Variety matters far less than size. All common apples land in a narrow band of roughly 2 to 3 grams of fiber per 100 grams of fruit, so a Granny Smith and a Honeycrisp of the same weight are close to interchangeable on fiber. Differences in sweetness, acidity, and texture are much larger than differences in fiber.",
+        "What does shift the number is how the apple is processed. Apple juice is essentially fiber-free, because juicing strips out the skin and pulp. Applesauce retains some fiber—about 1.4 grams per half cup unsweetened—but less than a whole apple of comparable weight. Whole fruit remains the highest-fiber form.",
+        "## Fitting Apples Into a Daily Fiber Goal",
+        "Most adults need 25 to 30 grams of fiber a day, and the average American gets closer to 15. Two medium apples with skin supply about 8.8 grams, a meaningful dent. Pair them with other fiber sources to close the gap: a half cup of cooked black beans adds about 7.5 grams, a cup of raspberries adds 8 grams, and a slice of whole-grain bread adds 2 to 3 grams.",
+        "Increase fiber gradually and drink plenty of water, since a sudden jump can cause bloating or cramping. Apples are also high in fructose and sorbitol, so people with irritable bowel syndrome may need to limit portions or choose peeled fruit.",
+        "## Quick Answers",
+        "### Which apple varieties have the most fiber?",
+        "Differences between varieties are small—most fall between 2 and 3 grams per 100 grams. Size and whether you eat the skin affect the total far more than the variety does.",
+        "### Does cooking an apple change its fiber content?",
+        "Cooking softens the fruit but does not destroy fiber, so baked or stewed apples retain most of it. Applesauce has less fiber per serving than a whole apple mainly because the skin and some pulp are removed during processing.",
+        "### How many apples a day to get enough fiber?",
+        "Apples alone will not meet a 28-gram goal without eating a lot of fruit. Two medium apples provide about 8.8 grams, so treat them as one part of a varied diet that includes beans, whole grains, vegetables, and berries."
+      ],
+      "word_count": 668,
+      "is_empty": false,
+      "author": "Ruby Lewis",
+      "publisher": "Yes, I Know That",
+      "published_date": "2026-12-26T02:26:22Z",
+      "fetched_at": "2026-12-30T07:14:24.651820+00:00",
+      "outbound_links": [],
+      "citation_count": 0,
+      "has_editorial_signals": true,
+      "editorial_notes": [
+        "Mentions 'editorial policy'"
+      ],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://caloria.tech/blog/apple-glycemic-index/",
+      "title": "Apple Glycemic Index: GI, Glycemic Load and Best Apples",
+      "source_domain": "caloria.tech",
+      "cleaned_text": "By Dr. Rachel Kim · Published November 13, 2026 · 10 min read\n\nThe apple glycemic index is about 36, which makes raw apples a clearly low-GI food (55 or below). Because a medium apple holds only about 21 g of digestible carbohydrate, its glycemic load is around 7, also low, so a whole apple raises blood sugar slowly and modestly.\n\nBelow you'll find the tested GI of raw apples, juice, applesauce and dried apple, what is known about varieties, why apples score so low, and how they fit a diabetes eating plan. For where apples sit among 60+ other foods, see our glycemic index food chart . And to see how many carbs your own apple and the rest of your plate carry, Caloria , the AI calorie tracker, breaks a meal down by ingredient from a single photo.\n\nThis article is for informational purposes only and is not medical advice. If you have diabetes or take insulin or other glucose-lowering medication, talk to your doctor or a registered dietitian before changing how much fruit or carbohydrate you eat.\n\n### What Is the Glycemic Index of an Apple?\n\nRaw apple has an average glycemic index of 36, according to the International Tables of Glycemic Index and Glycemic Load Values published in Diabetes Care , which pooled several studies to give a mean of 36 ± 2. Pure glucose is the reference at 100.\n\nIndividual tests vary. The University of Sydney GI database , maintained by the team behind the 2021 edition of the international tables , lists apple results from 28 (Denmark) to 45 (Italy). Its most recent entry, a 2020 test of raw apples in 10 healthy adults by the University of Sydney's own lab, came out at 44. Many of the lower numbers come from older, smaller studies, several of them in people with type 2 diabetes. Every value, old or new, lands in the low band.\n\n### Apple Glycemic Load: What One Apple Does\n\nA medium apple has a glycemic load (GL) of about 7, which is low. GL scales the GI to a real portion: GI × grams of available carbohydrate ÷ 100, where available carbohydrate is total carbs minus fiber. A GL of 10 or less is low, 11–19 medium and 20 or more high.\n\nUSDA FoodData Central lists a medium raw apple with skin (182 g, about 3 inches across) at 25.1 g of carbohydrate and 4.4 g of fiber, leaving about 20.8 g of available carbohydrate. Size changes the load more than anything else:\n\nGL values are our estimates, calculated from the GI of 36 and USDA carbohydrate and fiber data.\n\nEven a large apple stays under 10, though an oversized supermarket apple can creep into the medium range. If you're watching calories as well, our breakdown of how many calories are in an apple covers every size.\n\n### Apple Juice, Applesauce and Dried Apple Compared\n\nEvery tested form of apple is low GI, but the glycemic load of a usual serving ranges from about 5 to 11. Juice carries the biggest load because a glass holds the sugar of more than one apple without the fiber.\n\nGI values from the international tables, the University of Sydney GI database and a 2025 applesauce study; GL values are our estimates from those GIs and USDA FoodData Central carbohydrate and fiber data.\n\nA few details behind the table:\n\n- Apple juice: the 2008 tables give apple juice a mean of 41 ± 2. Most single tests sit between 37 (cloudy juice) and 44 (clear juice), but one Italian 100% green-apple juice tested at 67, so treat juice as the least predictable form.\n\n- Applesauce: a 2025 study of two no-added-sugar apple purées in 10 healthy adults measured GIs of 42 and 46. The study was funded by the purée's manufacturer. Sweetened applesauce has not been tested, but USDA lists about 51 g of carbohydrate per cup versus 27.5 g for unsweetened.\n\n- Dried apple: two tests gave 29 (Australia) and 43 (China). Drying concentrates everything, so 30 g of dried apple carries about as much carbohydrate as a small fresh apple.\n\n#### Why Juice Isn't the Same as a Whole Apple\n\nA low GI doesn't make juice equivalent to fruit. In a classic 1977 Lancet study , 10 healthy adults ate whole apples, apple purée or apple juice with the same 60 g of carbohydrate. Juice could be drunk 11 times faster than the apples could be eaten. Blood glucose rose to similar levels, but insulin rose higher after juice and purée than after apples. The authors saw a \"striking rebound fall\" in glucose after juice, a smaller one after purée and none after apples, and juice was the least filling of the three.\n\nLong-term data agree. In three US cohorts of more than 187,000 health professionals , every 3 servings a week of apples and pears was linked to a 7% lower risk of type 2 diabetes, while the same increase in fruit juice was linked to an 8% higher risk. These are observational findings, not proof of cause.\n\n### Which Apples Are Best? GI by Variety\n\nNo apple variety has been shown to be meaningfully better for blood sugar than another. Only a handful have ever been GI-tested, each in a single small study, and the popular US varieties have not been tested at all.\n\nGI values from the University of Sydney GI database; nutrient values for raw apples with skin from USDA FoodData Central.\n\nSo is the green apple glycemic index lower? Not on current evidence: the one tested green apple scored 41, slightly above Golden Delicious. Granny Smith has a little more fiber and less sugar than red varieties, but across a medium apple that is only about 2 g of available carbohydrate, less than one point of glycemic load. Pick the apple you enjoy and watch the size.\n\n### Why Apples Have a Low Glycemic Index\n\nApples score low mainly because most of their sugar is fructose and they're rich in soluble fiber.\n\n- Fructose. A medium apple contains about 10.7 g of fructose, 4.4 g of glucose and 3.8 g of sucrose (itself half fructose), according to USDA data. Fructose has a GI of just 15 in the international tables, because the body has to convert it in the gut and liver before it can show up as blood glucose. Our guide to sugar in fruit explains why fruit fructose differs from fructose in soda.\n\n- Pectin. Apples' main fiber is pectin, a viscous soluble fiber that thickens the contents of the gut and slows how quickly sugar is absorbed. See our list of soluble fiber foods for other sources.\n\n- Sorbitol. Apples also contain sorbitol, a sugar alcohol with a GI of about 9, which further dilutes the glycemic effect.\n\n- The skin. Per 100 g, apple with skin has 2.4 g of fiber and peeled apple only 1.3 g, so the peel holds close to half the fiber.\n\n### Are Apples Good for Diabetics?\n\nYes. Apples are one of the fruits the American Diabetes Association lists for a diabetes eating plan, and the main rule is to count them as carbohydrate. The ADA's fruit guidance says a small piece of whole fruit has about 15 g of carbohydrate, 1⁄3 to 1⁄2 cup of fruit juice is a 15 g serving, and just 2 tablespoons of dried fruit reaches 15 g. It recommends fresh, frozen or canned fruit with no added sugar, and on the Diabetes Plate Method it suggests a small piece of whole fruit as dessert.\n\nIn carb-counting terms, a medium apple (25 g of total carbohydrate) is closer to one and a half fruit servings than one. A small apple, or half a large one, is nearer the ADA's 15 g serving.\n\n#### Pair Apples With Protein or Fat\n\nWhat you eat with an apple changes the response to the whole meal. Fat and protein slow how fast the stomach empties, and the apple itself can help when eaten first. In a 2023 trial in European Journal of Nutrition , healthy adults who ate an apple as a starter before a smaller portion of white rice (with the same 50 g of carbohydrate in total) had a glucose peak about 31–34% lower than with rice alone, at breakfast, lunch and supper.\n\nIf you use a glucose meter or continuous glucose monitor, checking about two hours after a measured apple shows how your own body responds. Our guide to blood sugar levels after eating explains the usual targets.\n\n### What the Apple GI Number Can't Tell You\n\nThe apple figure has real limits:\n\n- Small studies. Each value comes from 6 to 15 people, and results vary between labs and countries.\n\n- Untested varieties. The apples most Americans buy, such as Honeycrisp, Gala and Fuji, have no published GI, so variety claims online are guesses.\n\n- Ripeness and storage. None of the apple entries in the GI database record ripeness or storage time, so no test tells you how a mealy, long-stored apple compares with a crisp one.\n\n- Your own response. Insulin sensitivity, activity, sleep and the rest of the meal all shift the glucose curve.\n\nFor quick comparisons with other fruit and staples, our free glycemic index chart lets you look up foods side by side.\n\n### The Takeaway: Whole, Skin-On, Sized to Your Day\n\nApples are a reliably low-GI fruit: a GI of about 36 and a glycemic load of about 7 for a medium apple. The best apple for blood sugar is not a particular variety but a whole one, eaten with the skin, in a size that fits your carbohydrate budget and alongside some protein or fat. Juice, sweetened applesauce and dried apple are where the carbohydrate adds up fastest.\n\nLogging a normal week of meals, a photo each in Caloria, shows how many carbs your apples and the rest of your plate actually carry.",
+      "paragraphs": [
+        "By Dr. Rachel Kim · Published November 13, 2026 · 10 min read",
+        "The apple glycemic index is about 36, which makes raw apples a clearly low-GI food (55 or below). Because a medium apple holds only about 21 g of digestible carbohydrate, its glycemic load is around 7, also low, so a whole apple raises blood sugar slowly and modestly.",
+        "Below you'll find the tested GI of raw apples, juice, applesauce and dried apple, what is known about varieties, why apples score so low, and how they fit a diabetes eating plan. For where apples sit among 60+ other foods, see our glycemic index food chart . And to see how many carbs your own apple and the rest of your plate carry, Caloria , the AI calorie tracker, breaks a meal down by ingredient from a single photo.",
+        "This article is for informational purposes only and is not medical advice. If you have diabetes or take insulin or other glucose-lowering medication, talk to your doctor or a registered dietitian before changing how much fruit or carbohydrate you eat.",
+        "### What Is the Glycemic Index of an Apple?",
+        "Raw apple has an average glycemic index of 36, according to the International Tables of Glycemic Index and Glycemic Load Values published in Diabetes Care , which pooled several studies to give a mean of 36 ± 2. Pure glucose is the reference at 100.",
+        "Individual tests vary. The University of Sydney GI database , maintained by the team behind the 2021 edition of the international tables , lists apple results from 28 (Denmark) to 45 (Italy). Its most recent entry, a 2020 test of raw apples in 10 healthy adults by the University of Sydney's own lab, came out at 44. Many of the lower numbers come from older, smaller studies, several of them in people with type 2 diabetes. Every value, old or new, lands in the low band.",
+        "### Apple Glycemic Load: What One Apple Does",
+        "A medium apple has a glycemic load (GL) of about 7, which is low. GL scales the GI to a real portion: GI × grams of available carbohydrate ÷ 100, where available carbohydrate is total carbs minus fiber. A GL of 10 or less is low, 11–19 medium and 20 or more high.",
+        "USDA FoodData Central lists a medium raw apple with skin (182 g, about 3 inches across) at 25.1 g of carbohydrate and 4.4 g of fiber, leaving about 20.8 g of available carbohydrate. Size changes the load more than anything else:",
+        "GL values are our estimates, calculated from the GI of 36 and USDA carbohydrate and fiber data.",
+        "Even a large apple stays under 10, though an oversized supermarket apple can creep into the medium range. If you're watching calories as well, our breakdown of how many calories are in an apple covers every size.",
+        "### Apple Juice, Applesauce and Dried Apple Compared",
+        "Every tested form of apple is low GI, but the glycemic load of a usual serving ranges from about 5 to 11. Juice carries the biggest load because a glass holds the sugar of more than one apple without the fiber.",
+        "GI values from the international tables, the University of Sydney GI database and a 2025 applesauce study; GL values are our estimates from those GIs and USDA FoodData Central carbohydrate and fiber data.",
+        "A few details behind the table:",
+        "- Apple juice: the 2008 tables give apple juice a mean of 41 ± 2. Most single tests sit between 37 (cloudy juice) and 44 (clear juice), but one Italian 100% green-apple juice tested at 67, so treat juice as the least predictable form.",
+        "- Applesauce: a 2025 study of two no-added-sugar apple purées in 10 healthy adults measured GIs of 42 and 46. The study was funded by the purée's manufacturer. Sweetened applesauce has not been tested, but USDA lists about 51 g of carbohydrate per cup versus 27.5 g for unsweetened.",
+        "- Dried apple: two tests gave 29 (Australia) and 43 (China). Drying concentrates everything, so 30 g of dried apple carries about as much carbohydrate as a small fresh apple.",
+        "#### Why Juice Isn't the Same as a Whole Apple",
+        "A low GI doesn't make juice equivalent to fruit. In a classic 1977 Lancet study , 10 healthy adults ate whole apples, apple purée or apple juice with the same 60 g of carbohydrate. Juice could be drunk 11 times faster than the apples could be eaten. Blood glucose rose to similar levels, but insulin rose higher after juice and purée than after apples. The authors saw a \"striking rebound fall\" in glucose after juice, a smaller one after purée and none after apples, and juice was the least filling of the three.",
+        "Long-term data agree. In three US cohorts of more than 187,000 health professionals , every 3 servings a week of apples and pears was linked to a 7% lower risk of type 2 diabetes, while the same increase in fruit juice was linked to an 8% higher risk. These are observational findings, not proof of cause.",
+        "### Which Apples Are Best? GI by Variety",
+        "No apple variety has been shown to be meaningfully better for blood sugar than another. Only a handful have ever been GI-tested, each in a single small study, and the popular US varieties have not been tested at all.",
+        "GI values from the University of Sydney GI database; nutrient values for raw apples with skin from USDA FoodData Central.",
+        "So is the green apple glycemic index lower? Not on current evidence: the one tested green apple scored 41, slightly above Golden Delicious. Granny Smith has a little more fiber and less sugar than red varieties, but across a medium apple that is only about 2 g of available carbohydrate, less than one point of glycemic load. Pick the apple you enjoy and watch the size.",
+        "### Why Apples Have a Low Glycemic Index",
+        "Apples score low mainly because most of their sugar is fructose and they're rich in soluble fiber.",
+        "- Fructose. A medium apple contains about 10.7 g of fructose, 4.4 g of glucose and 3.8 g of sucrose (itself half fructose), according to USDA data. Fructose has a GI of just 15 in the international tables, because the body has to convert it in the gut and liver before it can show up as blood glucose. Our guide to sugar in fruit explains why fruit fructose differs from fructose in soda.",
+        "- Pectin. Apples' main fiber is pectin, a viscous soluble fiber that thickens the contents of the gut and slows how quickly sugar is absorbed. See our list of soluble fiber foods for other sources.",
+        "- Sorbitol. Apples also contain sorbitol, a sugar alcohol with a GI of about 9, which further dilutes the glycemic effect.",
+        "- The skin. Per 100 g, apple with skin has 2.4 g of fiber and peeled apple only 1.3 g, so the peel holds close to half the fiber.",
+        "### Are Apples Good for Diabetics?",
+        "Yes. Apples are one of the fruits the American Diabetes Association lists for a diabetes eating plan, and the main rule is to count them as carbohydrate. The ADA's fruit guidance says a small piece of whole fruit has about 15 g of carbohydrate, 1⁄3 to 1⁄2 cup of fruit juice is a 15 g serving, and just 2 tablespoons of dried fruit reaches 15 g. It recommends fresh, frozen or canned fruit with no added sugar, and on the Diabetes Plate Method it suggests a small piece of whole fruit as dessert.",
+        "In carb-counting terms, a medium apple (25 g of total carbohydrate) is closer to one and a half fruit servings than one. A small apple, or half a large one, is nearer the ADA's 15 g serving.",
+        "#### Pair Apples With Protein or Fat",
+        "What you eat with an apple changes the response to the whole meal. Fat and protein slow how fast the stomach empties, and the apple itself can help when eaten first. In a 2023 trial in European Journal of Nutrition , healthy adults who ate an apple as a starter before a smaller portion of white rice (with the same 50 g of carbohydrate in total) had a glucose peak about 31–34% lower than with rice alone, at breakfast, lunch and supper.",
+        "If you use a glucose meter or continuous glucose monitor, checking about two hours after a measured apple shows how your own body responds. Our guide to blood sugar levels after eating explains the usual targets.",
+        "### What the Apple GI Number Can't Tell You",
+        "The apple figure has real limits:",
+        "- Small studies. Each value comes from 6 to 15 people, and results vary between labs and countries.",
+        "- Untested varieties. The apples most Americans buy, such as Honeycrisp, Gala and Fuji, have no published GI, so variety claims online are guesses.",
+        "- Ripeness and storage. None of the apple entries in the GI database record ripeness or storage time, so no test tells you how a mealy, long-stored apple compares with a crisp one.",
+        "- Your own response. Insulin sensitivity, activity, sleep and the rest of the meal all shift the glucose curve.",
+        "For quick comparisons with other fruit and staples, our free glycemic index chart lets you look up foods side by side.",
+        "### The Takeaway: Whole, Skin-On, Sized to Your Day",
+        "Apples are a reliably low-GI fruit: a GI of about 36 and a glycemic load of about 7 for a medium apple. The best apple for blood sugar is not a particular variety but a whole one, eaten with the skin, in a size that fits your carbohydrate budget and alongside some protein or fat. Juice, sweetened applesauce and dried apple are where the carbohydrate adds up fastest.",
+        "Logging a normal week of meals, a photo each in Caloria, shows how many carbs your apples and the rest of your plate actually carry."
+      ],
+      "word_count": 1655,
+      "is_empty": false,
+      "author": "Dr. Rachel Kim",
+      "publisher": "Caloria",
+      "published_date": "2026-11-13T00:00:00.000Z",
+      "fetched_at": "2026-12-30T07:14:24.652350+00:00",
+      "outbound_links": [
+        "https://apps.apple.com/app/id6738032172",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2584181/",
+        "https://glycemicindex.com/gi-search/",
+        "https://pubmed.ncbi.nlm.nih.gov/34258626/",
+        "https://fdc.nal.usda.gov/food-details/171688/nutrients",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12413636/",
+        "https://pubmed.ncbi.nlm.nih.gov/71495/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3978819/",
+        "https://diabetes.org/food-nutrition/reading-food-labels/fruit",
+        "https://pubmed.ncbi.nlm.nih.gov/36631706/"
+      ],
+      "citation_count": 10,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    }
+  ],
+  "failed_urls": [],
+  "claims": [
+    {
+      "claim_id": "CLM-001",
+      "claim_text": "A medium-sized apple (182 g) contains 4.37 g of fiber, about 16 % of the Daily Value.",
+      "source_url": "https://www.healthline.com/nutrition/foods/apples",
+      "source_title": "Apples 101: Nutrition Facts and Health Benefits",
+      "supporting_text": "A single medium-sized apple (182 grams) contains 4.37 grams of this nutrient, which is approximately 16% of the 28 g Daily Value (DV).",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim_text": "Apples have a low to moderate glycemic index ranging from 42 to 44.",
+      "source_url": "https://www.healthline.com/nutrition/foods/apples",
+      "source_title": "Apples 101: Nutrition Facts and Health Benefits",
+      "supporting_text": "Their glycemic index (GI) is low to moderate, ranging from 42 to 44 .",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim_text": "Quercetin is a flavonoid in apples that has antioxidant and anti‑inflammatory effects.",
+      "source_url": "https://nutritionsource.hsph.harvard.edu/food-features/apples/",
+      "source_title": "Apples • The Nutrition Source",
+      "supporting_text": "Quercetin is a flavonoid, a type of naturally occurring plant chemical that has antioxidant and anti-inflammatory effects.",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim_text": "Pectin, a soluble fiber in apples, may help prevent constipation and modestly lower LDL (bad) cholesterol.",
+      "source_url": "https://nutritionsource.hsph.harvard.edu/food-features/apples/",
+      "source_title": "Apples • The Nutrition Source",
+      "supporting_text": "Pectin is a type of soluble fiber that may help prevent constipation and have a modest effect on lowering LDL, the “bad” cholesterol.",
+      "claim_type": "factual"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EVD-001",
+      "claim_id": "CLM-001",
+      "source_url": "https://nutritionsource.hsph.harvard.edu/food-features/apples/",
+      "source_title": "Apples • The Nutrition Source",
+      "source_domain": "nutritionsource.hsph.harvard.edu",
+      "passage": "One serving, or one medium apple, provides about 95 calories, 0 gram fat, 1 gram protein, 25 grams carbohydrate, 19 grams sugar (naturally occurring), and 3 grams fiber.",
+      "retrieved_at": "2026-12-30T07:14:04.214840+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-002",
+      "claim_id": "CLM-002",
+      "source_url": "https://nutritionsource.hsph.harvard.edu/food-features/apples/",
+      "source_title": "Apples • The Nutrition Source",
+      "source_domain": "nutritionsource.hsph.harvard.edu",
+      "passage": "The fibers in apples can slow digestion, helping one to feel greater satisfaction after eating. After following three large prospective cohorts of 133,468 men and women for 24 years, researchers found that higher intakes of fiber-rich fruits with a low glycemic load , particularly apples and pears, were associated with the least amount of weight gain over time. Eating low glycemic load foods tends to produce fewer and smaller spikes in blood sugar, which may lessen hunger later on and prevent overeating. [8]",
+      "retrieved_at": "2026-12-30T07:14:04.214840+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-003",
+      "claim_id": "CLM-003",
+      "source_url": "https://www.healthline.com/nutrition/foods/apples",
+      "source_title": "Apples 101: Nutrition Facts and Health Benefits",
+      "source_domain": "healthline.com",
+      "passage": "- Quercetin: A nutrient that also occurs in many plant foods, quercetin may have anti-inflammatory, antiviral, anticancer, and antidepressant effects.",
+      "retrieved_at": "2026-12-30T07:14:04.213680+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-004",
+      "claim_id": "CLM-003",
+      "source_url": "https://www.healthline.com/nutrition/what-is-the-healthiest-apple",
+      "source_title": "What’s the Healthiest Apple?",
+      "source_domain": "healthline.com",
+      "passage": "Granny Smith apples are easily recognized by their bright green color and slightly sharp flavor. This is due in part to their high flavonoid content, particularly quercetin and catechin.",
+      "retrieved_at": "2026-12-30T07:14:04.215765+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-005",
+      "claim_id": "CLM-004",
+      "source_url": "https://www.healthline.com/nutrition/foods/apples",
+      "source_title": "Apples 101: Nutrition Facts and Health Benefits",
+      "source_domain": "healthline.com",
+      "passage": "A portion of the fiber comes from soluble fibers called pectin. Soluble fiber is associated with numerous health benefits , such as helping manage blood sugar and cholesterol. Apple skin also contains insoluble fiber.",
+      "retrieved_at": "2026-12-30T07:14:04.213680+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-006",
+      "claim_id": "CLM-004",
+      "source_url": "https://www.healthline.com/nutrition/what-is-the-healthiest-apple",
+      "source_title": "What’s the Healthiest Apple?",
+      "source_domain": "healthline.com",
+      "passage": "One animal study determined that polyphenols from Fuji apples may help prevent heart and liver injury by lowering blood cholesterol levels and improving liver enzyme markers.",
+      "retrieved_at": "2026-12-30T07:14:04.215765+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-007",
+      "claim_id": "CLM-001",
+      "source_url": "https://nutritionhealthinfo.com/how-much-fiber-is-in-an-apple/",
+      "source_title": "How Much Fiber Is in an Apple? Fiber, Size, and Skin: Daily Needs",
+      "source_domain": "nutritionhealthinfo.com",
+      "passage": "A medium apple with skin contains about 4.4 grams of dietary fiber, based on a standard 182-gram serving. That equals roughly 16% of the 28-gram adult Daily Value.",
+      "retrieved_at": "2026-12-30T07:14:24.650715+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-008",
+      "claim_id": "CLM-002",
+      "source_url": "https://glycemic-index.net/an-apple/",
+      "source_title": "Apple: Glycemic index, Glycemic load and Nutrition facts ✅",
+      "source_domain": "glycemic-index.net",
+      "passage": "The glycemic load (GL) of an apple can also vary depending on the variety, ripeness, size, and cooking method. Generally, apples have a low to moderate glycemic load, which takes into account both the glycemic index and the amount of carbohydrates in a standard serving size.",
+      "retrieved_at": "2026-12-30T07:14:24.651250+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    }
+  ],
+  "verification_results": [
+    {
+      "claim_id": "CLM-001",
+      "claim_text": "A medium-sized apple (182 g) contains 4.37 g of fiber, about 16 % of the Daily Value.",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "explanation": "Verification stopped: Groq HTTP 429 on 'openai/gpt-oss-120b' (daily request limit (RPD)). Retry after ~14m 24s. Retrying immediately was skipped.",
+      "supporting_evidence_ids": [],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.0,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim_text": "Apples have a low to moderate glycemic index ranging from 42 to 44.",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "explanation": "Verification stopped: Groq HTTP 429 on 'openai/gpt-oss-120b' (daily request limit (RPD)). Retry after ~14m 24s. Retrying immediately was skipped.",
+      "supporting_evidence_ids": [],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.0,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim_text": "Quercetin is a flavonoid in apples that has antioxidant and anti‑inflammatory effects.",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "explanation": "Verification stopped: Groq HTTP 429 on 'openai/gpt-oss-120b' (daily request limit (RPD)). Retry after ~14m 24s. Retrying immediately was skipped.",
+      "supporting_evidence_ids": [],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.0,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim_text": "Pectin, a soluble fiber in apples, may help prevent constipation and modestly lower LDL (bad) cholesterol.",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "explanation": "Verification stopped: Groq HTTP 429 on 'openai/gpt-oss-120b' (daily request limit (RPD)). Retry after ~14m 24s. Retrying immediately was skipped.",
+      "supporting_evidence_ids": [],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.0,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    }
+  ],
+  "reliability_scores": [
+    {
+      "url": "https://www.healthline.com/nutrition/foods/apples",
+      "title": "Apples 101: Nutrition Facts and Health Benefits",
+      "source_domain": "healthline.com",
+      "total_score": 90.0,
+      "rating_band": "High Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Atli Arnarson BSc, PhD'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Healthline' (healthline.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "19 external reference links detected in the article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (1028 words), frequent data/study references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 3.0,
+          "max_score": 10.0,
+          "explanation": "Older publication (2019-05-08, ~7.6 years ago); check for newer updates."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 9.0,
+          "max_score": 10.0,
+          "explanation": "Observable review/editorial signals: Mentions 'editorial policy'; Mentions 'fact checked by'; Mentions 'medically reviewed'."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://caloria.tech/blog/apple-glycemic-index/",
+      "title": "Apple Glycemic Index: GI, Glycemic Load and Best Apples",
+      "source_domain": "caloria.tech",
+      "total_score": 87.0,
+      "rating_band": "High Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Dr. Rachel Kim'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Caloria' (caloria.tech)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 17.0,
+          "max_score": 20.0,
+          "explanation": "10 external reference links found, supporting traceability."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (1655 words), frequent data/study references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-11-13, ~0.1 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://www.healthline.com/nutrition/what-is-the-healthiest-apple",
+      "title": "What’s the Healthiest Apple?",
+      "source_domain": "healthline.com",
+      "total_score": 84.0,
+      "rating_band": "High Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Ariane Lang, BSc, MBA, Shanika Wigley, BSc (Hons), PgDip'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Healthline' (healthline.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 17.0,
+          "max_score": 20.0,
+          "explanation": "10 external reference links found, supporting traceability."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 17.0,
+          "max_score": 20.0,
+          "explanation": "Based on moderate length (648 words), frequent data/study references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 3.0,
+          "max_score": 10.0,
+          "explanation": "Older publication (2021-06-15, ~5.5 years ago); check for newer updates."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 9.0,
+          "max_score": 10.0,
+          "explanation": "Observable review/editorial signals: Mentions 'editorial policy'; Mentions 'fact checked by'; Mentions 'medically reviewed'."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://nutritionsource.hsph.harvard.edu/food-features/apples/",
+      "title": "Apples • The Nutrition Source",
+      "source_domain": "nutritionsource.hsph.harvard.edu",
+      "total_score": 83.0,
+      "rating_band": "High Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Jessie Powell'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'The Nutrition Source - Harvard Chan School' (nutritionsource.hsph.harvard.edu)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "14 external reference links detected in the article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (2615 words), frequent data/study references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 3.0,
+          "max_score": 10.0,
+          "explanation": "Older publication (2018-10-01, ~8.2 years ago); check for newer updates."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://www.yesiknowthat.com/how-much-fiber-is-in-an-apple-4-4-grams-in-a-medium-fruit-with-skin-and-where-th-1f3ef4373ac603bccad1",
+      "title": "How Much Fiber Is in an Apple?",
+      "source_domain": "yesiknowthat.com",
+      "total_score": 61.0,
+      "rating_band": "Moderate Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Ruby Lewis'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Yes, I Know That' (yesiknowthat.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No external reference links detected in the main article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 6.0,
+          "max_score": 20.0,
+          "explanation": "Based on moderate length (668 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-12-26, ~0.0 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 7.0,
+          "max_score": 10.0,
+          "explanation": "Observable review/editorial signals: Mentions 'editorial policy'."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://nutritionhealthinfo.com/how-much-fiber-is-in-an-apple/",
+      "title": "How Much Fiber Is in an Apple? Fiber, Size, and Skin: Daily Needs",
+      "source_domain": "nutritionhealthinfo.com",
+      "total_score": 47.0,
+      "rating_band": "Limited Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 8.0,
+          "max_score": 20.0,
+          "explanation": "Generic attribution ('Staff') rather than an identifiable individual."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Nutrition Health Information' (nutritionhealthinfo.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No external reference links detected in the main article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 9.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (1893 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-10-02, ~0.2 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://glycemic-index.net/an-apple/",
+      "title": "Apple: Glycemic index, Glycemic load and Nutrition facts ✅",
+      "source_domain": "glycemic-index.net",
+      "total_score": 40.0,
+      "rating_band": "Limited Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 8.0,
+          "max_score": 20.0,
+          "explanation": "Generic attribution ('admin') rather than an identifiable individual."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Glycemic Index Guide' (glycemic-index.net)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No external reference links detected in the main article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 9.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (1008 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 3.0,
+          "max_score": 10.0,
+          "explanation": "Older publication (2021-02-08, ~5.9 years ago); check for newer updates."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    }
+  ],
+  "final_report": "# Autonomous Web Research Report\n\n*Generated: 2026-12-30 07:14 UTC*\n\n## 1. Research Question\n\n> tell me the benefits of apples\n\n**Objective:** To comprehensively evaluate the health benefits of consuming apples, including nutritional value, disease prevention, and potential limitations.\n\n**Subtopics investigated:** Nutritional profile of apples, including fiber, vitamins, minerals, and antioxidant content., Impact of apple consumption on cardiovascular health, blood sugar regulation, and weight management., Role of apples in gut health and microbiome diversity due to prebiotic fibers like pectin., Potential risks, allergies, or contraindications associated with apple consumption., Comparison of health benefits between raw apples and processed apple products (e.g., juice, dried apples).\n\n## 2. Executive Summary\n\nAutomated research for 'tell me the benefits of apples' evaluated 4 extracted factual claim(s): 0 supported, 0 partially supported, 0 contradicted, and 4 with insufficient evidence.\n\n**Verification Snapshot:** `SUPPORTED`: 0 | `PARTIALLY_SUPPORTED`: 0 | `CONTRADICTED`: 0 | `INSUFFICIENT_EVIDENCE`: 4\n\n## 3. Research Methodology\n\nThis report was produced using a modular LangGraph pipeline: question analysis, diverse query generation, DuckDuckGo web search, headless Chromium page fetching (Playwright with URL/SSRF safety guards and `robots.txt` checks), BeautifulSoup HTML extraction, content cleaning, atomic factual claim extraction, independent evidence retrieval (0 retry round(s)), meaning-based claim verification, and transparent source reliability scoring.\n\n**Initial search queries:**\n- apple nutritional profile fiber antioxidants vitamins\n- apples cardiovascular health blood sugar weight management\n\n**Claim-level evidence queries:**\n- medium apple fiber grams daily value\n- apple glycemic index range 42 44\n\n## 4. Main Findings\n\n- [CLM-001] (INSUFFICIENT_EVIDENCE) A medium-sized apple (182 g) contains 4.37 g of fiber, about 16 % of the Daily Value.\n- [CLM-002] (INSUFFICIENT_EVIDENCE) Apples have a low to moderate glycemic index ranging from 42 to 44.\n- [CLM-003] (INSUFFICIENT_EVIDENCE) Quercetin is a flavonoid in apples that has antioxidant and anti‑inflammatory effects.\n- [CLM-004] (INSUFFICIENT_EVIDENCE) Pectin, a soluble fiber in apples, may help prevent constipation and modestly lower LDL (bad) cholesterol.\n\n## 5. Individual Factual Claims\n\n- **CLM-001:** A medium-sized apple (182 g) contains 4.37 g of fiber, about 16 % of the Daily Value. [[1]](https://www.healthline.com/nutrition/foods/apples)\n  - *Source excerpt:* \"A single medium-sized apple (182 grams) contains 4.37 grams of this nutrient, which is approximately 16% of the 28 g Daily Value (DV).\"\n- **CLM-002:** Apples have a low to moderate glycemic index ranging from 42 to 44. [[1]](https://www.healthline.com/nutrition/foods/apples)\n  - *Source excerpt:* \"Their glycemic index (GI) is low to moderate, ranging from 42 to 44 .\"\n- **CLM-003:** Quercetin is a flavonoid in apples that has antioxidant and anti‑inflammatory effects. [[2]](https://nutritionsource.hsph.harvard.edu/food-features/apples/)\n  - *Source excerpt:* \"Quercetin is a flavonoid, a type of naturally occurring plant chemical that has antioxidant and anti-inflammatory effects.\"\n- **CLM-004:** Pectin, a soluble fiber in apples, may help prevent constipation and modestly lower LDL (bad) cholesterol. [[2]](https://nutritionsource.hsph.harvard.edu/food-features/apples/)\n  - *Source excerpt:* \"Pectin is a type of soluble fiber that may help prevent constipation and have a modest effect on lowering LDL, the “bad” cholesterol.\"\n\n## 6. Claim Verification Status\n\n| Claim ID | Status | Est. Confidence* | Explanation |\n| :--- | :--- | :---: | :--- |\n| **CLM-001** | `INSUFFICIENT_EVIDENCE` | 0.00 | Verification stopped: Groq HTTP 429 on 'openai/gpt-oss-120b' (daily request limit (RPD)). Retry after ~14m 24s. Retrying immediately was skipped. |\n| **CLM-002** | `INSUFFICIENT_EVIDENCE` | 0.00 | Verification stopped: Groq HTTP 429 on 'openai/gpt-oss-120b' (daily request limit (RPD)). Retry after ~14m 24s. Retrying immediately was skipped. |\n| **CLM-003** | `INSUFFICIENT_EVIDENCE` | 0.00 | Verification stopped: Groq HTTP 429 on 'openai/gpt-oss-120b' (daily request limit (RPD)). Retry after ~14m 24s. Retrying immediately was skipped. |\n| **CLM-004** | `INSUFFICIENT_EVIDENCE` | 0.00 | Verification stopped: Groq HTTP 429 on 'openai/gpt-oss-120b' (daily request limit (RPD)). Retry after ~14m 24s. Retrying immediately was skipped. |\n\n*\\*Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.*\n\n## 7. Supporting Evidence\n\nNo supporting external evidence passages were linked.\n\n## 8. Contradicting Evidence\n\nNo contradicting evidence passages were identified in retrieved sources.\n\n## 9. Source Reliability Scores\n\n| Ref | Source | Domain | Score (0–100) | Transparency Band |\n| :---: | :--- | :--- | :---: | :--- |\n| [1] | [Apples 101: Nutrition Facts and Health Benefits](https://www.healthline.com/nutrition/foods/apples) | healthline.com | **90.0/100** | High Transparency |\n| [7] | [Apple Glycemic Index: GI, Glycemic Load and Best Apples](https://caloria.tech/blog/apple-glycemic-index/) | caloria.tech | **87.0/100** | High Transparency |\n| [3] | [What’s the Healthiest Apple?](https://www.healthline.com/nutrition/what-is-the-healthiest-apple) | healthline.com | **84.0/100** | High Transparency |\n| [2] | [Apples • The Nutrition Source](https://nutritionsource.hsph.harvard.edu/food-features/apples/) | nutritionsource.hsph.harvard.edu | **83.0/100** | High Transparency |\n| [6] | [How Much Fiber Is in an Apple?](https://www.yesiknowthat.com/how-much-fiber-is-in-an-apple-4-4-grams-in-a-medium-fruit-with-skin-and-where-th-1f3ef4373ac603bccad1) | yesiknowthat.com | **61.0/100** | Moderate Transparency |\n| [4] | [How Much Fiber Is in an Apple? Fiber, Size, and Skin: Daily Needs](https://nutritionhealthinfo.com/how-much-fiber-is-in-an-apple/) | nutritionhealthinfo.com | **47.0/100** | Limited Transparency |\n| [5] | [Apple: Glycemic index, Glycemic load and Nutrition facts ✅](https://glycemic-index.net/an-apple/) | glycemic-index.net | **40.0/100** | Limited Transparency |\n\n*Note: Source reliability reflects observable transparency signals (author, publisher, citations, evidence quality, freshness, editorial cues) and does NOT guarantee that an individual claim on that page is true.*\n\n### Criterion Breakdown\n\n**Apples 101: Nutrition Facts and Health Benefits** (`90.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Atli Arnarson BSc, PhD'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Healthline' (healthline.com).\n- References and citations: 20.0/20.0 — 19 external reference links detected in the article body.\n- Evidence quality: 20.0/20.0 — Based on substantial length (1028 words), frequent data/study references.\n- Publication date and freshness: 3.0/10.0 — Older publication (2019-05-08, ~7.6 years ago); check for newer updates.\n- Editorial transparency: 9.0/10.0 — Observable review/editorial signals: Mentions 'editorial policy'; Mentions 'fact checked by'; Mentions 'medically reviewed'.\n\n**Apple Glycemic Index: GI, Glycemic Load and Best Apples** (`87.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Dr. Rachel Kim'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Caloria' (caloria.tech).\n- References and citations: 17.0/20.0 — 10 external reference links found, supporting traceability.\n- Evidence quality: 20.0/20.0 — Based on substantial length (1655 words), frequent data/study references.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-11-13, ~0.1 years ago).\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**What’s the Healthiest Apple?** (`84.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Ariane Lang, BSc, MBA, Shanika Wigley, BSc (Hons), PgDip'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Healthline' (healthline.com).\n- References and citations: 17.0/20.0 — 10 external reference links found, supporting traceability.\n- Evidence quality: 17.0/20.0 — Based on moderate length (648 words), frequent data/study references.\n- Publication date and freshness: 3.0/10.0 — Older publication (2021-06-15, ~5.5 years ago); check for newer updates.\n- Editorial transparency: 9.0/10.0 — Observable review/editorial signals: Mentions 'editorial policy'; Mentions 'fact checked by'; Mentions 'medically reviewed'.\n\n**Apples • The Nutrition Source** (`83.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Jessie Powell'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'The Nutrition Source - Harvard Chan School' (nutritionsource.hsph.harvard.edu).\n- References and citations: 20.0/20.0 — 14 external reference links detected in the article body.\n- Evidence quality: 20.0/20.0 — Based on substantial length (2615 words), frequent data/study references.\n- Publication date and freshness: 3.0/10.0 — Older publication (2018-10-01, ~8.2 years ago); check for newer updates.\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**How Much Fiber Is in an Apple?** (`61.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Ruby Lewis'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Yes, I Know That' (yesiknowthat.com).\n- References and citations: 0.0/20.0 — No external reference links detected in the main article body.\n- Evidence quality: 6.0/20.0 — Based on moderate length (668 words), few explicit data or study cues.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-12-26, ~0.0 years ago).\n- Editorial transparency: 7.0/10.0 — Observable review/editorial signals: Mentions 'editorial policy'.\n\n**How Much Fiber Is in an Apple? Fiber, Size, and Skin: Daily Needs** (`47.0/100`)\n- Author transparency: 8.0/20.0 — Generic attribution ('Staff') rather than an identifiable individual.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Nutrition Health Information' (nutritionhealthinfo.com).\n- References and citations: 0.0/20.0 — No external reference links detected in the main article body.\n- Evidence quality: 9.0/20.0 — Based on substantial length (1893 words), few explicit data or study cues.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-10-02, ~0.2 years ago).\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**Apple: Glycemic index, Glycemic load and Nutrition facts ✅** (`40.0/100`)\n- Author transparency: 8.0/20.0 — Generic attribution ('admin') rather than an identifiable individual.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Glycemic Index Guide' (glycemic-index.net).\n- References and citations: 0.0/20.0 — No external reference links detected in the main article body.\n- Evidence quality: 9.0/20.0 — Based on substantial length (1008 words), few explicit data or study cues.\n- Publication date and freshness: 3.0/10.0 — Older publication (2021-02-08, ~5.9 years ago); check for newer updates.\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n## 10. Final Conclusion\n\nFindings above reflect only retrieved and inspected webpages. Claims marked INSUFFICIENT_EVIDENCE or PARTIALLY_SUPPORTED require additional primary-source investigation before being relied upon.\n\n## 11. Limitations\n\n- Search snippets are never used as evidence; only accessible, non-paywalled public webpages were inspected.\n- Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.\n- Unresolved or partially verified claims requiring follow-up: CLM-001, CLM-002, CLM-003, CLM-004.\n- Workflow notices:\n  - Claim verification stopped: Groq HTTP 429 on 'openai/gpt-oss-120b' (daily request limit (RPD)). Retry after ~14m 24s. Retrying immediately was skipped.\n\n## 12. References\n\n1. [Apples 101: Nutrition Facts and Health Benefits](https://www.healthline.com/nutrition/foods/apples) (Author: Atli Arnarson BSc, PhD; Publisher: Healthline; Date: 2019-05-08; Retrieved: 2026-12-30)\n2. [Apples • The Nutrition Source](https://nutritionsource.hsph.harvard.edu/food-features/apples/) (Author: Jessie Powell; Publisher: The Nutrition Source - Harvard Chan School; Date: 2018-10-01; Retrieved: 2026-12-30)\n3. [What’s the Healthiest Apple?](https://www.healthline.com/nutrition/what-is-the-healthiest-apple) (Author: Ariane Lang, BSc, MBA, Shanika Wigley, BSc (Hons), PgDip; Publisher: Healthline; Date: 2021-06-15; Retrieved: 2026-12-30)\n4. [How Much Fiber Is in an Apple? Fiber, Size, and Skin: Daily Needs](https://nutritionhealthinfo.com/how-much-fiber-is-in-an-apple/) (Author: Staff; Publisher: Nutrition Health Information; Date: 2026-10-02; Retrieved: 2026-12-30)\n5. [Apple: Glycemic index, Glycemic load and Nutrition facts ✅](https://glycemic-index.net/an-apple/) (Author: admin; Publisher: Glycemic Index Guide; Date: 2021-02-08; Retrieved: 2026-12-30)\n6. [How Much Fiber Is in an Apple?](https://www.yesiknowthat.com/how-much-fiber-is-in-an-apple-4-4-grams-in-a-medium-fruit-with-skin-and-where-th-1f3ef4373ac603bccad1) (Author: Ruby Lewis; Publisher: Yes, I Know That; Date: 2026-12-26; Retrieved: 2026-12-30)\n7. [Apple Glycemic Index: GI, Glycemic Load and Best Apples](https://caloria.tech/blog/apple-glycemic-index/) (Author: Dr. Rachel Kim; Publisher: Caloria; Date: 2026-11-13; Retrieved: 2026-12-30)\n",
+  "stage_history": [
+    "Question Analysis",
+    "Query Generation",
+    "Web Search",
+    "Website Extraction & Cleaning",
+    "Claim Extraction",
+    "Evidence Retrieval",
+    "Claim Verification",
+    "Source Reliability Scoring",
+    "Report Generation"
+  ],
+  "stage_timings": [
+    {
+      "stage": "Question Analysis",
+      "seconds": 0.65
+    },
+    {
+      "stage": "Query Generation",
+      "seconds": 0.5
+    },
+    {
+      "stage": "Web Search",
+      "seconds": 7.16
+    },
+    {
+      "stage": "Website Extraction & Cleaning",
+      "seconds": 3.0
+    },
+    {
+      "stage": "Claim Extraction",
+      "seconds": 15.59
+    },
+    {
+      "stage": "Evidence Retrieval",
+      "seconds": 5.02
+    },
+    {
+      "stage": "Claim Verification",
+      "seconds": 0.23
+    },
+    {
+      "stage": "Source Reliability Scoring",
+      "seconds": 0.01
+    },
+    {
+      "stage": "Report Generation",
+      "seconds": 0.0
+    }
+  ],
+  "current_stage": "Completed",
+  "errors": [
+    "Claim verification stopped: Groq HTTP 429 on 'openai/gpt-oss-120b' (daily request limit (RPD)). Retry after ~14m 24s. Retrying immediately was skipped."
+  ],
+  "quota_exhausted": true,
+  "status": "completed"
+}
