@@ -1,0 +1,1202 @@
+{
+  "research_question": "so tell me about the types of apples",
+  "max_search_queries": 3,
+  "max_search_results": 6,
+  "max_pages_to_fetch": 3,
+  "max_claims_per_doc": 3,
+  "max_total_claims": 4,
+  "max_retries": 1,
+  "retry_count": 1,
+  "research_objective": "To provide a comprehensive overview of the major categories and varieties of apples, including their characteristics, uses, and cultivation contexts.",
+  "subtopics": [
+    "Taxonomic classification and major cultivar groups (e.g., McIntosh, Cox, Fuji, Gala) and their distinct flavor profiles and textures.",
+    "Functional categorization of apples based on culinary use, such as baking varieties (high acid, firm flesh) versus eating varieties (sweet, crisp).",
+    "Geographic and climatic influences on apple variety development and regional specialties (e.g., European heritage varieties vs. modern American hybrids).",
+    "Nutritional differences and health benefits associated with specific apple types, including variations in fiber, antioxidant content, and sugar levels.",
+    "Challenges and limitations in variety identification, including the vast number of heirloom varieties, hybridization trends, and the impact of climate change on traditional growing regions."
+  ],
+  "search_queries": [
+    "major apple cultivar groups flavor profiles",
+    "baking versus eating apple varieties comparison",
+    "regional apple specialties climate influence cultivation"
+  ],
+  "evidence_queries": [
+    "number of known Malus domestica cultivars",
+    "cider apples sour bitter fresh eating",
+    "crab apples ornamental jelly compote uses",
+    "Malling series rootstocks East Malling Research Station",
+    "Malling M series rootstocks East Malling Research Station history"
+  ],
+  "search_results": [
+    {
+      "title": "List of apple cultivars - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_apple_cultivars",
+      "snippet": "Over 7,500 cultivars of the culinary or eating apple (Malus domestica) are known. [1] Some are extremely important economically as commercial products, though the vast majority are not suitable for mass production.",
+      "source": "en.wikipedia.org",
+      "query": "major apple cultivar groups flavor profiles",
+      "normalized_url": "https://en.wikipedia.org/wiki/List_of_apple_cultivars"
+    },
+    {
+      "title": "List of apple cultivars (A–K) - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_apple_cultivars_(A–K)",
+      "snippet": "Over 7,500 cultivars of the culinary or eating apple (Malus domestica) are known. [1] Some are extremely important economically as commercial products, though the vast majority are not suitable for mass production.",
+      "source": "en.wikipedia.org",
+      "query": "major apple cultivar groups flavor profiles",
+      "normalized_url": "https://en.wikipedia.org/wiki/List_of_apple_cultivars_(A–K)"
+    },
+    {
+      "title": "Apples Varieties Chart – Flavor, Baking & Garden Guide",
+      "url": "https://greenygardener.com/apples-varieties-chart/",
+      "snippet": "Nov 26, 2026 · To help you navigate both orchard planting and kitchen prep, here is a practical field comparison of fifteen top cultivars. When reviewing an apples varieties chart for kitchen projects, structural integrity under heat matters most. Baking causes cell walls to lose moisture.",
+      "source": "greenygardener.com",
+      "query": "major apple cultivar groups flavor profiles",
+      "normalized_url": "https://greenygardener.com/apples-varieties-chart"
+    },
+    {
+      "title": "Apple Cultivars: 12 Varieties for Flavor & Climate",
+      "url": "https://fruittreebasics.com/blog/apple-cultivars-12-varieties-for-flavor-climate/",
+      "snippet": "Dec 8, 2026 · Compare 12 distinct apple cultivars by taste, texture, and hardiness zones. Find the perfect tree for your orchard without guessing.",
+      "source": "fruittreebasics.com",
+      "query": "major apple cultivar groups flavor profiles",
+      "normalized_url": "https://fruittreebasics.com/blog/apple-cultivars-12-varieties-for-flavor-climate"
+    },
+    {
+      "title": "7 Apple Varieties Best Suited for Baking Versus Eating Fresh ...",
+      "url": "https://fooddrinklife.com/apple-varieties-best-for-baking-versus-eating-fresh/",
+      "snippet": "Oct 25, 2026 · See which apples bake into tidy slices, soften into sauce or taste best fresh, with practical variety tips from orchards and growers.",
+      "source": "fooddrinklife.com",
+      "query": "baking versus eating apple varieties comparison",
+      "normalized_url": "https://fooddrinklife.com/apple-varieties-best-for-baking-versus-eating-fresh"
+    },
+    {
+      "title": "7 Apple Varieties Best Suited for Baking Versus Eating Fresh ...",
+      "url": "https://www.helitra.com/7-apple-varieties-best-suited-for-baking-versus-eating-fresh-according-to-orchardists/",
+      "snippet": "Oct 26, 2026 · A good apple choice is less about winning a variety ranking than knowing what you enjoy. Soft filling is not a failure if that is the result you wanted, and a firm bite is not automatically better.",
+      "source": "helitra.com",
+      "query": "baking versus eating apple varieties comparison",
+      "normalized_url": "https://helitra.com/7-apple-varieties-best-suited-for-baking-versus-eating-fresh-according-to-orchardists"
+    }
+  ],
+  "extracted_documents": [
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_apple_cultivars",
+      "title": "List of apple cultivars - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "cleaned_text": "# List of apple cultivars\n\nOver 7,500 cultivars of the culinary or eating apple ( Malus domestica ) are known. [ 1 ] Some are extremely important economically as commercial products , though the vast majority are not suitable for mass production . In the following list, use for \"eating\" means that the fruit is consumed raw, rather than cooked. Cultivars used primarily for making cider are indicated. Those varieties marked agm have gained the Royal Horticultural Society 's Award of Garden Merit . [ 2 ] [ 3 ]\n\nThis list doesn't include the species and varieties of apples collectively known as crab apples , which are grown primarily for ornamental purposes, though they may be used to make jelly or compote . These are described under Malus .\n\n## Table of apples\n\n### Abbreviations\n\n### A–K\n\n### L–Z\n\n## Cider apples\n\nCider apples are a variety of apples that may be far too sour or bitter for fresh eating, but are used for making cider . Varieties in italics are used for both cider and eating purposes.\n\n## Rootstock cultivars\n\nSelection of rootstock cultivars can be difficult: vigorous roots tend to give trees that are healthy but grow too tall to be harvested easily without careful pruning, while dwarfing rootstocks result in small trees that are easy to harvest from, but are often shorter-lived and sometimes less healthy. Most modern commercial orchards use one of the \" Malling series \" ( a.k.a. 'M' series), introduced or developed by the East Malling Research Station from the early 20th century onward. However, a great deal of work has been done recently introducing new rootstocks in Poland, the U.S. (Geneva), and other nations. The Polish rootstocks are often used where cold hardiness is needed. The Geneva series of rootstocks has been developed to resist important diseases such as fireblight and collar rot , as well as for high fruit productivity.\n\n## See also\n\n- List of Japanese apple cultivars\n\n## References\n\n- ↑ Elzebroek, A.T.G.; Wind, K. (2008). Guide to Cultivated Plants . Wallingford: CAB International. p. 27. ISBN 978-1-84593-356-2 . Archived from the original on 2023-03-05 . Retrieved 2020-10-18 .\n\n- ↑ \"AGM Plants - Ornamental\" (PDF) . Royal Horticultural Society. July 2017. p. 63. Archived (PDF) from the original on 2 May 2020 . Retrieved 2 April 2018 .\n\n- ↑ Yan, Zhen; Zheng, Li-jing; Nie, Ji-yun; Li, Zhi-xia; Cheng, Yang (May 5, 2018). \"Evaluation indices of sour flavor for apple fruit and grading standards\" . Journal of Integrative Agriculture . 17 (5): 994– 1002. Bibcode : 2018JIAgr..17..994Y . doi : 10.1016/S2095-3119(17)61795-7 .\n\n- ↑ Herbert Petzold, Apfelsorten, 1990\n\n- ↑ Obstsorten Atlas, 1996\n\n- ↑ The New Book of Apples, 2002\n\n- ↑ John Bultitude, Apples, 1983\n\n- ↑ D.L. Downing, Processed Apple products, New York, 1989\n\n## Further reading\n\nTwo of the most comprehensive publications on apple cultivars are: Khanizadeh, S. and J. Cousineau. 1998. \"Our Apples/ Les Pommiers de Chez Nous\", A Description of Over 250 Apple Cultivars Grown in Eastern and Central Canada Including 400 Coloured Photographs of the Fruits, Flowers and Leaves. Publisher Shahrokh Khanizadeh, 260 p. Ed: S. Khanizadeh. ISBN 0-660-60543-0 .\n\n- The New Book of Apples ( ISBN 0-09-188398-9 ) by Dr Joan Morgan of The National Fruit Collection and Alison Richards.\n\n- Directory of Apple Cultivars ( ISBN 1-874275-40-8 ) by Martin Crawford of The Agroforestry Research Trust\n\n- For Cider apples - \"Cider Apples, The New Pomona\" ISBN 978-0-9568994-2-2 by Liz Copas\n\n- Apples ( ISBN 0-393-03690-1 ) by Roger Yepsen. Text of apple history and descriptions with full-color watercolor illustrations of 90 apple varieties by Yepsen. W.W. Norton and Company, New York and London.\n\n- \"Old Southern Apples\" ( ISBN 978-0-939923-37-3 ) by Creighton Lee Calhoun Jr.\n\n- Khanizadeh, S. and J. Cousineau. 1998. \"Our Apples/ Les Pommiers de Chez Nous\", A Description of Over 250 Apple Cultivars Grown in Eastern and Central Canada Including 400 Coloured Photographs of the Fruits, Flowers and Leaves. Publisher Shahrokh Khanizadeh, 260 p. Ed: S. Khanizadeh. ISBN 0-660-60543-0 .\n\n- Muranty, H., Denancé, C., Feugey, L., Crépin, J. L., Barbier, Y., Tartarini, S., ... Durel, C. E. (2020). Using whole-genome SNP data to reconstruct a large multi-generation pedigree in apple germplasm . BMC Plant Biology, 20(1), 1–18.\n\n- Cripps Pink (Pink Lady)\n\n- Geheimrat Dr. Oldenburg\n\n- Gymnosporangium juniperi-virginianae\n\n- PRI disease resistant apple breeding program\n\n- Lists Countries by apple production Apple diseases\n\n- Countries by apple production\n\n- Isaac Newton's apple tree\n\n- Marker-assisted selection\n\n- Smart breeding (Marker-assisted selection)\n\n- Rose breeders cultivars\n\n- Natural selection balancing directional disruptive negative selective sweep stabilizing\n\n- Selection methods in plant breeding\n\n- Breeder profession animal\n\n- Articles with short description\n\n- Short description is different from Wikidata\n\n- Inconsistent wikidata for Commons category",
+      "paragraphs": [
+        "# List of apple cultivars",
+        "Over 7,500 cultivars of the culinary or eating apple ( Malus domestica ) are known. [ 1 ] Some are extremely important economically as commercial products , though the vast majority are not suitable for mass production . In the following list, use for \"eating\" means that the fruit is consumed raw, rather than cooked. Cultivars used primarily for making cider are indicated. Those varieties marked agm have gained the Royal Horticultural Society 's Award of Garden Merit . [ 2 ] [ 3 ]",
+        "This list doesn't include the species and varieties of apples collectively known as crab apples , which are grown primarily for ornamental purposes, though they may be used to make jelly or compote . These are described under Malus .",
+        "## Table of apples",
+        "### Abbreviations",
+        "### A–K",
+        "### L–Z",
+        "## Cider apples",
+        "Cider apples are a variety of apples that may be far too sour or bitter for fresh eating, but are used for making cider . Varieties in italics are used for both cider and eating purposes.",
+        "## Rootstock cultivars",
+        "Selection of rootstock cultivars can be difficult: vigorous roots tend to give trees that are healthy but grow too tall to be harvested easily without careful pruning, while dwarfing rootstocks result in small trees that are easy to harvest from, but are often shorter-lived and sometimes less healthy. Most modern commercial orchards use one of the \" Malling series \" ( a.k.a. 'M' series), introduced or developed by the East Malling Research Station from the early 20th century onward. However, a great deal of work has been done recently introducing new rootstocks in Poland, the U.S. (Geneva), and other nations. The Polish rootstocks are often used where cold hardiness is needed. The Geneva series of rootstocks has been developed to resist important diseases such as fireblight and collar rot , as well as for high fruit productivity.",
+        "## See also",
+        "- List of Japanese apple cultivars",
+        "## References",
+        "- ↑ Elzebroek, A.T.G.; Wind, K. (2008). Guide to Cultivated Plants . Wallingford: CAB International. p. 27. ISBN 978-1-84593-356-2 . Archived from the original on 2023-03-05 . Retrieved 2020-10-18 .",
+        "- ↑ \"AGM Plants - Ornamental\" (PDF) . Royal Horticultural Society. July 2017. p. 63. Archived (PDF) from the original on 2 May 2020 . Retrieved 2 April 2018 .",
+        "- ↑ Yan, Zhen; Zheng, Li-jing; Nie, Ji-yun; Li, Zhi-xia; Cheng, Yang (May 5, 2018). \"Evaluation indices of sour flavor for apple fruit and grading standards\" . Journal of Integrative Agriculture . 17 (5): 994– 1002. Bibcode : 2018JIAgr..17..994Y . doi : 10.1016/S2095-3119(17)61795-7 .",
+        "- ↑ Herbert Petzold, Apfelsorten, 1990",
+        "- ↑ Obstsorten Atlas, 1996",
+        "- ↑ The New Book of Apples, 2002",
+        "- ↑ John Bultitude, Apples, 1983",
+        "- ↑ D.L. Downing, Processed Apple products, New York, 1989",
+        "## Further reading",
+        "Two of the most comprehensive publications on apple cultivars are: Khanizadeh, S. and J. Cousineau. 1998. \"Our Apples/ Les Pommiers de Chez Nous\", A Description of Over 250 Apple Cultivars Grown in Eastern and Central Canada Including 400 Coloured Photographs of the Fruits, Flowers and Leaves. Publisher Shahrokh Khanizadeh, 260 p. Ed: S. Khanizadeh. ISBN 0-660-60543-0 .",
+        "- The New Book of Apples ( ISBN 0-09-188398-9 ) by Dr Joan Morgan of The National Fruit Collection and Alison Richards.",
+        "- Directory of Apple Cultivars ( ISBN 1-874275-40-8 ) by Martin Crawford of The Agroforestry Research Trust",
+        "- For Cider apples - \"Cider Apples, The New Pomona\" ISBN 978-0-9568994-2-2 by Liz Copas",
+        "- Apples ( ISBN 0-393-03690-1 ) by Roger Yepsen. Text of apple history and descriptions with full-color watercolor illustrations of 90 apple varieties by Yepsen. W.W. Norton and Company, New York and London.",
+        "- \"Old Southern Apples\" ( ISBN 978-0-939923-37-3 ) by Creighton Lee Calhoun Jr.",
+        "- Khanizadeh, S. and J. Cousineau. 1998. \"Our Apples/ Les Pommiers de Chez Nous\", A Description of Over 250 Apple Cultivars Grown in Eastern and Central Canada Including 400 Coloured Photographs of the Fruits, Flowers and Leaves. Publisher Shahrokh Khanizadeh, 260 p. Ed: S. Khanizadeh. ISBN 0-660-60543-0 .",
+        "- Muranty, H., Denancé, C., Feugey, L., Crépin, J. L., Barbier, Y., Tartarini, S., ... Durel, C. E. (2020). Using whole-genome SNP data to reconstruct a large multi-generation pedigree in apple germplasm . BMC Plant Biology, 20(1), 1–18.",
+        "- Cripps Pink (Pink Lady)",
+        "- Geheimrat Dr. Oldenburg",
+        "- Gymnosporangium juniperi-virginianae",
+        "- PRI disease resistant apple breeding program",
+        "- Lists Countries by apple production Apple diseases",
+        "- Countries by apple production",
+        "- Isaac Newton's apple tree",
+        "- Marker-assisted selection",
+        "- Smart breeding (Marker-assisted selection)",
+        "- Rose breeders cultivars",
+        "- Natural selection balancing directional disruptive negative selective sweep stabilizing",
+        "- Selection methods in plant breeding",
+        "- Breeder profession animal",
+        "- Articles with short description",
+        "- Short description is different from Wikidata",
+        "- Inconsistent wikidata for Commons category"
+      ],
+      "word_count": 802,
+      "is_empty": false,
+      "author": "Contributors to Wikimedia projects",
+      "publisher": "Wikimedia Foundation, Inc.",
+      "published_date": "2026-12-19T17:27:45Z",
+      "fetched_at": "2026-12-30T06:49:49.314090+00:00",
+      "outbound_links": [
+        "https://ar.wikipedia.org/wiki/%D9%82%D8%A7%D8%A6%D9%85%D8%A9_%D8%A3%D9%86%D9%88%D8%A7%D8%B9_%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%AD",
+        "https://cs.wikipedia.org/wiki/Seznam_odr%C5%AFd_jablek",
+        "https://de.wikipedia.org/wiki/Liste_von_Apfelsorten",
+        "https://eo.wikipedia.org/wiki/Listo_de_pomkultivaroj",
+        "https://es.wikipedia.org/wiki/Anexo:Cultivares_de_Manzano",
+        "https://et.wikipedia.org/wiki/%C3%95unasortide_loend",
+        "https://fi.wikipedia.org/wiki/Luettelo_omenalajikkeista",
+        "https://fr.wikipedia.org/wiki/Liste_de_cultivars_de_pommiers_domestiques",
+        "https://hr.wikipedia.org/wiki/Dodatak:Popis_sorti_jabuka",
+        "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%B3%E3%82%B4%E3%81%AE%E5%93%81%E7%A8%AE%E4%B8%80%E8%A6%A7",
+        "https://nds.wikipedia.org/wiki/List_vun_de_Appelsorten",
+        "https://nl.wikipedia.org/wiki/Lijst_van_appelrassen",
+        "https://pl.wikipedia.org/wiki/Lista_odmian_jab%C5%82oni",
+        "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D1%80%D1%82%D0%B0_%D1%8F%D0%B1%D0%BB%D0%BE%D0%BD%D0%B8_%D0%B4%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B5%D0%B9",
+        "https://sv.wikipedia.org/wiki/Lista_%C3%B6ver_%C3%A4ppelsorter",
+        "https://uk.wikipedia.org/wiki/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D1%81%D0%BE%D1%80%D1%82%D1%96%D0%B2_%D1%8F%D0%B1%D0%BB%D1%83%D0%BA",
+        "https://www.wikidata.org/wiki/Special:EntityPage/Q493703#sitelinks-wikipedia",
+        "https://commons.wikimedia.org/wiki/Category:Apple%20cultivars",
+        "https://books.google.com/books?id=YvU1XnUVxFQC&q=apple%20cultivars%207%2C500&pg=PT39",
+        "https://web.archive.org/web/20230305222124/https://books.google.com/books?id=YvU1XnUVxFQC&q=apple%20cultivars%207%2C500&pg=PT39",
+        "https://www.rhs.org.uk/plants/pdfs/agm-lists/agm-ornamentals.pdf",
+        "https://web.archive.org/web/20200502143155/https://www.rhs.org.uk/plants/pdfs/agm-lists/agm-ornamentals.pdf",
+        "https://doi.org/10.1016%2FS2095-3119%2817%2961795-7",
+        "https://scixplorer.org/abs/2018JIAgr..17..994Y",
+        "https://web.archive.org/web/20081201035839/http://www.brogdale.org/",
+        "http://www.agroforestry.co.uk/",
+        "https://doi.org/10.1186/s12870-019-2171-6"
+      ],
+      "citation_count": 27,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_apple_cultivars_(A–K)",
+      "title": "List of apple cultivars (A–K) - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "cleaned_text": "# List of apple cultivars (A–K)\n\nOver 7,500 cultivars of the culinary or eating apple ( Malus domestica ) are known. [ 1 ] Some are extremely important economically as commercial products , though the vast majority are not suitable for mass production . In the following list, use for \"eating\" means that the fruit is consumed raw, rather than cooked. Cultivars used primarily for making cider are indicated. Those varieties marked agm have gained the Royal Horticultural Society 's Award of Garden Merit . [ 2 ] [ 3 ]\n\nThis list does not include the species and varieties of apples collectively known as crab apples , which are grown primarily for ornamental purposes, though they may be used to make jelly or compote . These are described under Malus .\n\n## Table of apples\n\n### Abbreviations\n\n(cs. Aderslebenský kalvil) [ 17 ] [ 4 ] [ 18 ] [ 8 ]\n\nchips, and processing (juice, cider).\n\nRed stripes on yellow-green background.|A good pollinator. Width 65–75 mm. Parentage James Grieve x Golden Delicious.\n\n### L–Z\n\n## See also\n\n- List of Japanese apple cultivars\n\n## References\n\n- ↑ Elzebroek, A.T.G.; Wind, K. (2008). Guide to Cultivated Plants . Wallingford: CAB International. p. 27. ISBN 978-1-84593-356-2 . Archived from the original on 2023-03-05 . Retrieved 2020-10-18 .\n\n- ↑ \"AGM Plants - Ornamental\" (PDF) . Royal Horticultural Society. July 2017. p. 63. Archived (PDF) from the original on 2 May 2020 . Retrieved 2 April 2018 .\n\n- ↑ Yan, Zhen; Zheng, Li-jing; Nie, Ji-yun; Li, Zhi-xia; Cheng, Yang (May 5, 2018). \"Evaluation indices of sour flavor for apple fruit and grading standards\" . Journal of Integrative Agriculture . 17 (5): 994– 1002. Bibcode : 2018JIAgr..17..994Y . doi : 10.1016/S2095-3119(17)61795-7 .\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 Herbert Petzold, Apfelsorten, 1990\n\n- 1 2 3 4 5 6 7 8 9 10 Obstsorten Atlas, 1996\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 The New Book of Apples, 2002\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 John Bultitude, Apples, 1983\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 Osterloh, Lagerung von Obst und Südfrüchten, 1996\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 Downing, Fruits and Fruit-Trees of America, 1885\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 Warder, American Pomology\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 Brooks, Register of New Fruit, 1952\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 Robert Hogg, The Fruit Manual, 1875.\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 Hogg, The Fruit Manual, 1884\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 Bunyard, Hardy Fruits, 1920\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 Deutschlands Obstsorten\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 Leroy, Pomologie, 1873\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 Nederlandse Fruitsoorten, 1942\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 Bordeianu, T., ed. (1964). Pomologia Republicii Populare Romine . Editura Academiei Republicii Populare Romìne.\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 Erez, Temperate Fruit Crops\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 Balkan Pomology Apples, 2012\n\n- 1 2 3 4 5 6 7 Farbatlas Obstsorten, 1995\n\n- 1 2 3 4 5 6 7 8 Lind, Organic Fruit Growing, 2003\n\n- ↑ Gasic, Preece. HortScience 49(4):396-398 2014\n\n- 1 2 Brooks, Olmo. HortScience 13(5):522-524 1978\n\n- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 C.G. Dahl, Pomologi, 1929",
+      "paragraphs": [
+        "# List of apple cultivars (A–K)",
+        "Over 7,500 cultivars of the culinary or eating apple ( Malus domestica ) are known. [ 1 ] Some are extremely important economically as commercial products , though the vast majority are not suitable for mass production . In the following list, use for \"eating\" means that the fruit is consumed raw, rather than cooked. Cultivars used primarily for making cider are indicated. Those varieties marked agm have gained the Royal Horticultural Society 's Award of Garden Merit . [ 2 ] [ 3 ]",
+        "This list does not include the species and varieties of apples collectively known as crab apples , which are grown primarily for ornamental purposes, though they may be used to make jelly or compote . These are described under Malus .",
+        "## Table of apples",
+        "### Abbreviations",
+        "(cs. Aderslebenský kalvil) [ 17 ] [ 4 ] [ 18 ] [ 8 ]",
+        "chips, and processing (juice, cider).",
+        "Red stripes on yellow-green background.|A good pollinator. Width 65–75 mm. Parentage James Grieve x Golden Delicious.",
+        "### L–Z",
+        "## See also",
+        "- List of Japanese apple cultivars",
+        "## References",
+        "- ↑ Elzebroek, A.T.G.; Wind, K. (2008). Guide to Cultivated Plants . Wallingford: CAB International. p. 27. ISBN 978-1-84593-356-2 . Archived from the original on 2023-03-05 . Retrieved 2020-10-18 .",
+        "- ↑ \"AGM Plants - Ornamental\" (PDF) . Royal Horticultural Society. July 2017. p. 63. Archived (PDF) from the original on 2 May 2020 . Retrieved 2 April 2018 .",
+        "- ↑ Yan, Zhen; Zheng, Li-jing; Nie, Ji-yun; Li, Zhi-xia; Cheng, Yang (May 5, 2018). \"Evaluation indices of sour flavor for apple fruit and grading standards\" . Journal of Integrative Agriculture . 17 (5): 994– 1002. Bibcode : 2018JIAgr..17..994Y . doi : 10.1016/S2095-3119(17)61795-7 .",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 Herbert Petzold, Apfelsorten, 1990",
+        "- 1 2 3 4 5 6 7 8 9 10 Obstsorten Atlas, 1996",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 The New Book of Apples, 2002",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 John Bultitude, Apples, 1983",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 Osterloh, Lagerung von Obst und Südfrüchten, 1996",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 Downing, Fruits and Fruit-Trees of America, 1885",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 Warder, American Pomology",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 Brooks, Register of New Fruit, 1952",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 Robert Hogg, The Fruit Manual, 1875.",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 Hogg, The Fruit Manual, 1884",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 Bunyard, Hardy Fruits, 1920",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 Deutschlands Obstsorten",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 Leroy, Pomologie, 1873",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 Nederlandse Fruitsoorten, 1942",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 Bordeianu, T., ed. (1964). Pomologia Republicii Populare Romine . Editura Academiei Republicii Populare Romìne.",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 Erez, Temperate Fruit Crops",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 Balkan Pomology Apples, 2012",
+        "- 1 2 3 4 5 6 7 Farbatlas Obstsorten, 1995",
+        "- 1 2 3 4 5 6 7 8 Lind, Organic Fruit Growing, 2003",
+        "- ↑ Gasic, Preece. HortScience 49(4):396-398 2014",
+        "- 1 2 Brooks, Olmo. HortScience 13(5):522-524 1978",
+        "- 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 C.G. Dahl, Pomologi, 1929"
+      ],
+      "word_count": 1234,
+      "is_empty": false,
+      "author": "",
+      "publisher": "en.wikipedia.org",
+      "published_date": "",
+      "fetched_at": "2026-12-30T06:49:49.315070+00:00",
+      "outbound_links": [
+        "https://www.wikidata.org/wiki/Special:EntityPage/Q140570932#sitelinks-wikipedia",
+        "https://fr.wikipedia.org/wiki/Drap%20d'or",
+        "https://commons.wikimedia.org/wiki/Category:Apple%20cultivars",
+        "https://books.google.com/books?id=YvU1XnUVxFQC&q=apple%20cultivars%207%2C500&pg=PT39",
+        "https://web.archive.org/web/20230305222124/https://books.google.com/books?id=YvU1XnUVxFQC&q=apple%20cultivars%207%2C500&pg=PT39",
+        "https://www.rhs.org.uk/plants/pdfs/agm-lists/agm-ornamentals.pdf",
+        "https://web.archive.org/web/20200502143155/https://www.rhs.org.uk/plants/pdfs/agm-lists/agm-ornamentals.pdf",
+        "https://doi.org/10.1016%2FS2095-3119%2817%2961795-7",
+        "https://scixplorer.org/abs/2018JIAgr..17..994Y"
+      ],
+      "citation_count": 9,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://winegrapesdirect.com/blog/cider-apples-vs-eating-apples",
+      "title": "Cider Apples vs. Eating Apples: Choosing Juice for Hard Cider — Wine Grapes Direct",
+      "source_domain": "winegrapesdirect.com",
+      "cleaned_text": "# Cider Apples vs. Eating Apples: What Changes in the Glass?\n\nUpdated November 2026 with current fruit selections and product information.\n\nYou can make good hard cider from eating apples. Dedicated cider varieties give you additional choices in acidity, tannin, aroma, and texture. The useful question is not whether an apple is “good enough” to ferment, but what its juice contributes to the cider you want to drink.\n\nA crisp, refreshing cider and a firm, tannic cider can both be excellent. Choosing the fruit is how you begin steering toward one or the other.\n\n## What changes when apple juice becomes cider?\n\nFresh juice tastes sweet because it contains fermentable sugar. During fermentation, yeast converts that sugar into alcohol and carbon dioxide. As sweetness drops, acidity and drying texture become more noticeable. Juice that tastes delicious straight from the press may feel quite different when fermented dry.\n\nThat is why tasting a whole apple is only part of the selection process. Sugar, acid, tannin, and aroma each matter. A very sweet apple does not automatically make a sweet finished cider; final sweetness depends on the fermentation and finishing approach.\n\n## Four cider-apple categories, explained\n\nThe traditional English classification groups apples by the acidity and tannin in their juice. Washington State University's cider cultivar database uses four categories:\n\n- Sweet: lower acidity and lower tannin.\n\n- Sharp: higher acidity and lower tannin.\n\n- Bittersweet: higher tannin and lower acidity.\n\n- Bittersharp: higher tannin and higher acidity.\n\nThese names describe the fruit's juice, not the sweetness of the finished bottle. “Bittersweet” does not mean your cider will finish sweet, and “bittersharp” does not mean it must taste harsh.\n\nWSU also notes that some varieties grown at its Washington research site classified differently than they did in England. Growing conditions matter. Use the variety as a clue, then look at the actual juice and any available analysis.\n\n## What eating apples can bring\n\nDessert apples are selected for enjoyable fresh eating. Their juice can be useful on its own or in a blend, especially when a fresh, approachable cider is the goal. Do not dismiss a local orchard's fruit simply because people also enjoy eating it.\n\nLikewise, “cider apple” does not mean every variety is high in sugar, acid, and tannin at the same time. The four categories show why that blanket claim misses the point. If your base is already tart, adding a high-acid variety addresses a different need than adding tannic fruit with lower acidity.\n\n## Porter's Perfection: acidity and tannic structure\n\nOur Willamette Valley Porter's Perfection juice offers a traditional English bittersharp variety. Its combination of acidity and tannin makes it worth considering for a cider with more grip, or as a component when you want to explore a more structured blend.\n\nIt can also be considered for a single-variety project. That does not mean every batch will need the same treatment or aging time. Follow the current product notes, measure the juice, and taste as the cider develops.\n\n## Airlie Red Flesh: a different direction\n\nAirlie Red Flesh juice points toward a fresh, tart style with the possibility of a naturally pink cider. The apple is not especially tannic, so it offers a different starting point from Porter's Perfection.\n\nRed flesh is not a promise of a particular shade in the bottle. Pressing and fermentation affect the color. Choose this fruit because that tart, less-tannic direction interests you, with color as another part of the project.\n\n## Choose a single variety or a blend?\n\nA single-variety batch helps you learn what one fruit contributes. A blend lets you combine different strengths. Neither is automatically better, and a blend does not need a long ingredient list to be interesting.\n\nIf you have suitable equipment, keeping components separate until you can taste the fermented ciders gives you more information before choosing a final blend. Try measured small samples, write down the proportions, and compare them before committing the whole batch. Do not use blending as a substitute for resolving a fermentation or spoilage problem.\n\n## What to check before ordering cider juice\n\nRead the listing for the variety or blend, origin, fill volume, available Brix and pH, and shipping status. If analysis is marked TBD, it is not a measured value you can plan additions around. Pre-orders also have different timing from juice ready to ship.\n\nOur frozen cider juice lets you start with pressed fruit rather than sourcing apples and arranging a mill and press. You still need fermentation space and a sound plan for finishing the cider. Ingredient kits are separate purchases; check their current contents and the guidance for your batch.\n\nExplore the current cider juice selection , then read our guide to making cider from frozen juice . For help choosing between a fresh rosé-style direction and a more tannic cider, tell us what you want in the glass .\n\n## It's Time to Start Making Rosé!\n\n## Choosing Wine Grapes by Style: Fresh and Fruity, Rich and Bold, or Built to Age",
+      "paragraphs": [
+        "# Cider Apples vs. Eating Apples: What Changes in the Glass?",
+        "Updated November 2026 with current fruit selections and product information.",
+        "You can make good hard cider from eating apples. Dedicated cider varieties give you additional choices in acidity, tannin, aroma, and texture. The useful question is not whether an apple is “good enough” to ferment, but what its juice contributes to the cider you want to drink.",
+        "A crisp, refreshing cider and a firm, tannic cider can both be excellent. Choosing the fruit is how you begin steering toward one or the other.",
+        "## What changes when apple juice becomes cider?",
+        "Fresh juice tastes sweet because it contains fermentable sugar. During fermentation, yeast converts that sugar into alcohol and carbon dioxide. As sweetness drops, acidity and drying texture become more noticeable. Juice that tastes delicious straight from the press may feel quite different when fermented dry.",
+        "That is why tasting a whole apple is only part of the selection process. Sugar, acid, tannin, and aroma each matter. A very sweet apple does not automatically make a sweet finished cider; final sweetness depends on the fermentation and finishing approach.",
+        "## Four cider-apple categories, explained",
+        "The traditional English classification groups apples by the acidity and tannin in their juice. Washington State University's cider cultivar database uses four categories:",
+        "- Sweet: lower acidity and lower tannin.",
+        "- Sharp: higher acidity and lower tannin.",
+        "- Bittersweet: higher tannin and lower acidity.",
+        "- Bittersharp: higher tannin and higher acidity.",
+        "These names describe the fruit's juice, not the sweetness of the finished bottle. “Bittersweet” does not mean your cider will finish sweet, and “bittersharp” does not mean it must taste harsh.",
+        "WSU also notes that some varieties grown at its Washington research site classified differently than they did in England. Growing conditions matter. Use the variety as a clue, then look at the actual juice and any available analysis.",
+        "## What eating apples can bring",
+        "Dessert apples are selected for enjoyable fresh eating. Their juice can be useful on its own or in a blend, especially when a fresh, approachable cider is the goal. Do not dismiss a local orchard's fruit simply because people also enjoy eating it.",
+        "Likewise, “cider apple” does not mean every variety is high in sugar, acid, and tannin at the same time. The four categories show why that blanket claim misses the point. If your base is already tart, adding a high-acid variety addresses a different need than adding tannic fruit with lower acidity.",
+        "## Porter's Perfection: acidity and tannic structure",
+        "Our Willamette Valley Porter's Perfection juice offers a traditional English bittersharp variety. Its combination of acidity and tannin makes it worth considering for a cider with more grip, or as a component when you want to explore a more structured blend.",
+        "It can also be considered for a single-variety project. That does not mean every batch will need the same treatment or aging time. Follow the current product notes, measure the juice, and taste as the cider develops.",
+        "## Airlie Red Flesh: a different direction",
+        "Airlie Red Flesh juice points toward a fresh, tart style with the possibility of a naturally pink cider. The apple is not especially tannic, so it offers a different starting point from Porter's Perfection.",
+        "Red flesh is not a promise of a particular shade in the bottle. Pressing and fermentation affect the color. Choose this fruit because that tart, less-tannic direction interests you, with color as another part of the project.",
+        "## Choose a single variety or a blend?",
+        "A single-variety batch helps you learn what one fruit contributes. A blend lets you combine different strengths. Neither is automatically better, and a blend does not need a long ingredient list to be interesting.",
+        "If you have suitable equipment, keeping components separate until you can taste the fermented ciders gives you more information before choosing a final blend. Try measured small samples, write down the proportions, and compare them before committing the whole batch. Do not use blending as a substitute for resolving a fermentation or spoilage problem.",
+        "## What to check before ordering cider juice",
+        "Read the listing for the variety or blend, origin, fill volume, available Brix and pH, and shipping status. If analysis is marked TBD, it is not a measured value you can plan additions around. Pre-orders also have different timing from juice ready to ship.",
+        "Our frozen cider juice lets you start with pressed fruit rather than sourcing apples and arranging a mill and press. You still need fermentation space and a sound plan for finishing the cider. Ingredient kits are separate purchases; check their current contents and the guidance for your batch.",
+        "Explore the current cider juice selection , then read our guide to making cider from frozen juice . For help choosing between a fresh rosé-style direction and a more tannic cider, tell us what you want in the glass .",
+        "## It's Time to Start Making Rosé!",
+        "## Choosing Wine Grapes by Style: Fresh and Fruity, Rich and Bold, or Built to Age"
+      ],
+      "word_count": 836,
+      "is_empty": false,
+      "author": "Andrew Crews",
+      "publisher": "Wine Grapes Direct",
+      "published_date": "2026-11-01T10:28:32-0800",
+      "fetched_at": "2026-12-30T06:50:01.562302+00:00",
+      "outbound_links": [
+        "https://cider.wsu.edu/ciderweb/"
+      ],
+      "citation_count": 1,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://grokipedia.com/page/malling_series",
+      "title": "Malling series — Grokipedia",
+      "source_domain": "grokipedia.com",
+      "cleaned_text": "# Malling series\n\n## History and Development\n\n### Origins and Early Cataloging\n\n### Ronald Hatton's Role\n\n### Expansion and Collaborations\n\n## Characteristics and Classification\n\n### Tree Size and Vigor Ratings\n\n### Origins and Synonyms\n\n### Hardiness and Adaptability\n\n## Core Rootstocks (M1 to M16)\n\n### Dwarfing and Semi-Dwarfing Types (M7 to M9)\n\n### Vigorous Types (M1 to M6, M10 to M16)\n\n## Later Rootstocks (M17 to M27)\n\n### Dutch and German Additions (M17 to M24)\n\n### Post-War Developments (M25 to M27)\n\n## Usage and Impact\n\n### Historical Adoption by Region\n\n### Modern Commercial Applications\n\n### Comparisons with Other Series\n\n## References\n\n- 1 ↑ extension.umd.edu/sites/extension.umd.edu/files/publications/AllAboutAppleRootStocks_FS_2022-0638.pdf\n\n- 2 ↑ extension.wvu.edu/agriculture/horticulture/apple-rootstocks\n\n- 3 ↑ treefruit.wsu.edu/web-article/apple-rootstocks/\n\n- 4 ↑ archive.lib.msu.edu/DMC/extension_publications/CB226/CB226.pdf\n\n- 5 ↑ applesandpeople.org.uk/wp-content/uploads/2021/08/eastmalling.pdf\n\n- 6 ↑ niab.com/east-mallings-history\n\n- 7 ↑ royalsocietypublishing.org/doi/pdf/10.1098/rsbm.1966.0011\n\n- 8 ↑ pubs.nmsu.edu/_h/H307.pdf\n\n- 9 ↑ applesandpeople.org.uk/stories/paradise/\n\n- 10 ↑ extension.psu.edu/apple-rootstocks-capabilities-and-limitations\n\n- 11 ↑ orangepippintrees.com/articles/gardening/apple-rootstocks-for-historical-gardens\n\n- 12 ↑ appleviewglobal.com/documentos-geneva/3%20Apple%20Rootstocks%20Marini%20and%20Fazio%20Hort%20Reviews.pdf\n\n- 13 ↑ s3.amazonaws.com/assets.cce.cornell.edu/attachments/22826/Apple-Tree-Rootstock.pdf?1493933887\n\n- 14 ↑ cdnsciencepub.com/doi/pdf/10.4141/cjps73-059\n\n- 15 ↑ apples.extension.org/apple-rootstock-info-m-7-emla/\n\n- 16 ↑ apples.extension.org/apple-rootstock-info-m-9/\n\n- 17 ↑ grandpasorchard.com/Tree/Malus-EMLA-7-clonal-rootstock\n\n- 18 ↑ onlinelibrary.wiley.com/doi/10.1002/9781119431077.ch6\n\n- 19 ↑ apsjournals.apsnet.org/doi/pdf/10.1094/PDIS-92-3-0385\n\n- 20 ↑ journals.ashs.org/downloadpdf/view/journals/jashs/107/1/article-p14.pdf?pdfJsInlineViewToken=581935917&inlineView=true\n\n- 21 ↑ ars.usda.gov/northeast-area/geneva-ny/plant-genetic-resources-unit-pgru/docs/characteristics-of-apple-rootstock/\n\n- 22 ↑ pubs.nmsu.edu/_h/H307/index.html\n\n- 23 ↑ upov.int/edocs/mdocs/upov/en/twf/42/tg_163_4_proj_1.pdf\n\n- 24 ↑ ishs.org/ishs-article/160_4\n\n- 25 ↑ mehrabyannursery.com/growing-guide/apple-trees/apple-tree-rootstock/\n\n- 26 ↑ apples.extension.org/apple-rootstock-info-m-26/\n\n- 27 ↑ barron.extension.wisc.edu/files/2023/02/Rootstocks-fro-Fruit-Trees-in-Wisconsin.pdf\n\n- 28 ↑ apples.extension.org/apple-rootstock-info-m-27-emla/\n\n- 29 ↑ pir.sa.gov.au/aghistory/industries/horticulture/apples/plant_improvement\n\n- 30 ↑ extension.psu.edu/apple-rootstocks-capabilities-and-limitations/\n\n- 31 ↑ extension.umd.edu/resource/all-about-apple-rootstocks-fs-2022-0638\n\n- 32 ↑ tandfonline.com/doi/full/10.1080/15538362.2020.1799475",
+      "paragraphs": [
+        "# Malling series",
+        "## History and Development",
+        "### Origins and Early Cataloging",
+        "### Ronald Hatton's Role",
+        "### Expansion and Collaborations",
+        "## Characteristics and Classification",
+        "### Tree Size and Vigor Ratings",
+        "### Origins and Synonyms",
+        "### Hardiness and Adaptability",
+        "## Core Rootstocks (M1 to M16)",
+        "### Dwarfing and Semi-Dwarfing Types (M7 to M9)",
+        "### Vigorous Types (M1 to M6, M10 to M16)",
+        "## Later Rootstocks (M17 to M27)",
+        "### Dutch and German Additions (M17 to M24)",
+        "### Post-War Developments (M25 to M27)",
+        "## Usage and Impact",
+        "### Historical Adoption by Region",
+        "### Modern Commercial Applications",
+        "### Comparisons with Other Series",
+        "## References",
+        "- 1 ↑ extension.umd.edu/sites/extension.umd.edu/files/publications/AllAboutAppleRootStocks_FS_2022-0638.pdf",
+        "- 2 ↑ extension.wvu.edu/agriculture/horticulture/apple-rootstocks",
+        "- 3 ↑ treefruit.wsu.edu/web-article/apple-rootstocks/",
+        "- 4 ↑ archive.lib.msu.edu/DMC/extension_publications/CB226/CB226.pdf",
+        "- 5 ↑ applesandpeople.org.uk/wp-content/uploads/2021/08/eastmalling.pdf",
+        "- 6 ↑ niab.com/east-mallings-history",
+        "- 7 ↑ royalsocietypublishing.org/doi/pdf/10.1098/rsbm.1966.0011",
+        "- 8 ↑ pubs.nmsu.edu/_h/H307.pdf",
+        "- 9 ↑ applesandpeople.org.uk/stories/paradise/",
+        "- 10 ↑ extension.psu.edu/apple-rootstocks-capabilities-and-limitations",
+        "- 11 ↑ orangepippintrees.com/articles/gardening/apple-rootstocks-for-historical-gardens",
+        "- 12 ↑ appleviewglobal.com/documentos-geneva/3%20Apple%20Rootstocks%20Marini%20and%20Fazio%20Hort%20Reviews.pdf",
+        "- 13 ↑ s3.amazonaws.com/assets.cce.cornell.edu/attachments/22826/Apple-Tree-Rootstock.pdf?1493933887",
+        "- 14 ↑ cdnsciencepub.com/doi/pdf/10.4141/cjps73-059",
+        "- 15 ↑ apples.extension.org/apple-rootstock-info-m-7-emla/",
+        "- 16 ↑ apples.extension.org/apple-rootstock-info-m-9/",
+        "- 17 ↑ grandpasorchard.com/Tree/Malus-EMLA-7-clonal-rootstock",
+        "- 18 ↑ onlinelibrary.wiley.com/doi/10.1002/9781119431077.ch6",
+        "- 19 ↑ apsjournals.apsnet.org/doi/pdf/10.1094/PDIS-92-3-0385",
+        "- 20 ↑ journals.ashs.org/downloadpdf/view/journals/jashs/107/1/article-p14.pdf?pdfJsInlineViewToken=581935917&inlineView=true",
+        "- 21 ↑ ars.usda.gov/northeast-area/geneva-ny/plant-genetic-resources-unit-pgru/docs/characteristics-of-apple-rootstock/",
+        "- 22 ↑ pubs.nmsu.edu/_h/H307/index.html",
+        "- 23 ↑ upov.int/edocs/mdocs/upov/en/twf/42/tg_163_4_proj_1.pdf",
+        "- 24 ↑ ishs.org/ishs-article/160_4",
+        "- 25 ↑ mehrabyannursery.com/growing-guide/apple-trees/apple-tree-rootstock/",
+        "- 26 ↑ apples.extension.org/apple-rootstock-info-m-26/",
+        "- 27 ↑ barron.extension.wisc.edu/files/2023/02/Rootstocks-fro-Fruit-Trees-in-Wisconsin.pdf",
+        "- 28 ↑ apples.extension.org/apple-rootstock-info-m-27-emla/",
+        "- 29 ↑ pir.sa.gov.au/aghistory/industries/horticulture/apples/plant_improvement",
+        "- 30 ↑ extension.psu.edu/apple-rootstocks-capabilities-and-limitations/",
+        "- 31 ↑ extension.umd.edu/resource/all-about-apple-rootstocks-fs-2022-0638",
+        "- 32 ↑ tandfonline.com/doi/full/10.1080/15538362.2020.1799475"
+      ],
+      "word_count": 229,
+      "is_empty": false,
+      "author": "Grokipedia",
+      "publisher": "Grokipedia",
+      "published_date": "2026-01-07T14:48:35.000Z",
+      "fetched_at": "2026-12-30T06:50:01.563491+00:00",
+      "outbound_links": [
+        "https://extension.umd.edu/sites/extension.umd.edu/files/publications/AllAboutAppleRootStocks_FS_2022-0638.pdf",
+        "https://extension.wvu.edu/agriculture/horticulture/apple-rootstocks",
+        "https://treefruit.wsu.edu/web-article/apple-rootstocks/",
+        "https://archive.lib.msu.edu/DMC/extension_publications/CB226/CB226.pdf",
+        "https://applesandpeople.org.uk/wp-content/uploads/2021/08/eastmalling.pdf",
+        "https://www.niab.com/east-mallings-history",
+        "https://royalsocietypublishing.org/doi/pdf/10.1098/rsbm.1966.0011",
+        "https://pubs.nmsu.edu/_h/H307.pdf",
+        "https://applesandpeople.org.uk/stories/paradise/",
+        "https://extension.psu.edu/apple-rootstocks-capabilities-and-limitations",
+        "https://www.orangepippintrees.com/articles/gardening/apple-rootstocks-for-historical-gardens",
+        "https://appleviewglobal.com/documentos-geneva/3%20Apple%20Rootstocks%20Marini%20and%20Fazio%20Hort%20Reviews.pdf",
+        "https://s3.amazonaws.com/assets.cce.cornell.edu/attachments/22826/Apple-Tree-Rootstock.pdf?1493933887",
+        "https://cdnsciencepub.com/doi/pdf/10.4141/cjps73-059",
+        "https://apples.extension.org/apple-rootstock-info-m-7-emla/",
+        "https://apples.extension.org/apple-rootstock-info-m-9/",
+        "https://www.grandpasorchard.com/Tree/Malus-EMLA-7-clonal-rootstock",
+        "https://onlinelibrary.wiley.com/doi/10.1002/9781119431077.ch6",
+        "https://apsjournals.apsnet.org/doi/pdf/10.1094/PDIS-92-3-0385",
+        "https://journals.ashs.org/downloadpdf/view/journals/jashs/107/1/article-p14.pdf?pdfJsInlineViewToken=581935917&inlineView=true",
+        "https://www.ars.usda.gov/northeast-area/geneva-ny/plant-genetic-resources-unit-pgru/docs/characteristics-of-apple-rootstock/",
+        "https://pubs.nmsu.edu/_h/H307/index.html",
+        "https://www.upov.int/edocs/mdocs/upov/en/twf/42/tg_163_4_proj_1.pdf",
+        "https://www.ishs.org/ishs-article/160_4",
+        "https://www.mehrabyannursery.com/growing-guide/apple-trees/apple-tree-rootstock/",
+        "https://apples.extension.org/apple-rootstock-info-m-26/",
+        "https://barron.extension.wisc.edu/files/2023/02/Rootstocks-fro-Fruit-Trees-in-Wisconsin.pdf",
+        "https://apples.extension.org/apple-rootstock-info-m-27-emla/",
+        "https://pir.sa.gov.au/aghistory/industries/horticulture/apples/plant_improvement",
+        "https://extension.psu.edu/apple-rootstocks-capabilities-and-limitations/",
+        "https://extension.umd.edu/resource/all-about-apple-rootstocks-fs-2022-0638",
+        "https://www.tandfonline.com/doi/full/10.1080/15538362.2020.1799475"
+      ],
+      "citation_count": 32,
+      "has_editorial_signals": true,
+      "editorial_notes": [
+        "Mentions 'fact-checked by'"
+      ],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://www.michelegargiulo.com/blog/why-hard-cider-tastes-different-from-apples",
+      "title": "Why Hard Cider Tastes Different From Fresh Apples — Michele Gargiulo",
+      "source_domain": "michelegargiulo.com",
+      "cleaned_text": "# Why Does Hard Cider Taste So Different From the Apples I Eat?\n\nI absolutely adore visiting cideries!! It’s basically like visiting a vineyard, but with apples instead of grapes, and an entirely different collection of questions to bother the person pouring with. This time of the year, it just makes me want to put on a sweater and get my butt over to the nearest cider farm!\n\nGive me a drink made from a familiar fruit and I immediately want to know how that fruit became something that smells like flowers, feels a little like black tea, and somehow belongs beside a piece of cheese.\n\nI mean, an apple seems like it should be fairly straightforward, right? You bite into it, it’s crisp and juicy, and depending on what you bought, it might be sweet enough to qualify as dessert or sharp enough to make your entire face participate. Then somebody turns apples into hard cider, and suddenly there are bottles that taste dry, earthy, floral, gently bitter, or almost like sparkling wine. Where did the snack go?\n\nOf course, it all starts in the orchard, then gets considerably more interesting once yeast arrives. The apple you’d happily eat over the kitchen sink and the apple a cidermaker gets excited about can have very different qualifications. Fermentation then changes the balance of what was already there while making an entire collection of new compounds!\n\n## The Best Apple for Your Lunch Has a Different Job\n\nWhen I’m choosing an apple to eat, texture matters immediately. I want that satisfying crunch, plenty of juice, and a balance of sweetness and tartness that makes another bite appealing. A mealy apple can disappoint me before I’ve even gotten around to having an opinion about its aroma. For cider, the fruit is going through a mill and a press anyway, so its performance as a crunchy afternoon snack becomes considerably less relevant.\n\nInstead, makers consider how sugar, acid, tannin, and aroma will behave in juice and the finished drink.\n\nPenn State’s work on Mid-Atlantic apples shows why looking at the variety matters so much. Different apples bring different chemical starting points, including substantial differences in polyphenols. Those compounds include the tannins (these contribute bitterness and that drying, gripping sensation you might recognize from tea or red wine).\n\nSo an apple can make an enthusiastic contribution to a cider blend while being a fairly challenging thing to put in a lunchbox. We spend so much time judging fruit by how pleasant it is to eat immediately that it’s easy to forget an orchard can be growing ingredients for something else entirely.\n\n## There Are Apples With Names Like Bittersweet for a Reason\n\nThe traditional English classification sorts cider apples by acid and tannin.\n\nSweet apples are relatively low in both, sharps have more acid with relatively little tannin as their name implies, bittersweets bring more tannin with lower acid, and bittersharps bring more of both. The Washington State University cider database uses that system to help describe what varieties can contribute.\n\nThose names describe the fruit’s juice.\n\nA bittersweet apple can contribute to a finished cider that tastes dry, because fermentation changes the whole sugar situation. Likewise, a maker might combine varieties to get the structure they want, much the way a winemaker blends grapes with different strengths. One apple can provide brightness, another grip, and another enough fermentable sugar to support the style.\n\nCulinary apples can make lovely cider too! The interesting question is which varieties went into this particular bottle and what the maker wanted from them. That’s a much more useful conversation than deciding every good cider must have one specific kind of apple.\n\n## Yeast Has Plans for All That Sugar\n\nThe big transformation is going to be with yeast. During alcoholic fermentation, yeast uses fermentable sugars and produces ethanol and carbon dioxide, along with a bushel of other products not worth listing here. That means the sweetness that helped define your fresh apple can become fuel for a process that leaves the finished drink tasting much drier. The apple’s acid and tannin can feel considerably more prominent in the overall balance in the end.\n\nA sweet apple and a sweet cider therefore tell you different things.\n\nThe first describes fruit you’re eating, while the second describes a finished drink whose remaining sugar and production choices matter. Fermentation can be managed to retain sweetness, and makers can also sweeten a cider afterward using appropriate methods to keep the product stable. The result depends on the cider and how it was made.\n\nWe hear apple, remember apple juice of our childhood, and prepare ourselves for something sweet. Then a dry cider arrives and our brains briefly behave as though somebody has switched the labels. The fruit is still involved; its sugar has simply had a very busy few weeks.\n\n## Fermentation Builds New Smells Too\n\nTaking away sweetness is only part of the story. Yeast also changes the aromatic mixture. Esters and other volatile compounds formed during fermentation can contribute fruity and floral impressions, which helps explain why a cider might suggest pear, citrus, or flowers even when apples supplied the fruit.\n\nA study comparing different yeast fermentations found changes in cider chemistry and sensory properties, with acetate and ethyl esters among the important aroma compounds. Another study of British and Scandinavian ciders connected differences in production methods with differences in their chemical and sensory profiles. AKA, there’s quite a lot happening between pressing the fruit and pouring the glass.\n\nThis feels very familiar to wine for all those wine lovers out there.\n\nA glass can remind me of cherries, violets, or bread because of its aromatic compounds and how I perceive them. Those descriptions give us a way to talk about the experience; a cherry note in wine or a pear note in cider can arise through chemistry without somebody adding the fruit named in the tasting note. Of course, flavored ciders exist too, so the actual bottle deserves a look.\n\n## That Dry Feeling Might Be Tannin\n\nThere are two different experiences people often describe with the word dry. One is low sweetness, and the other is the drying, slightly rough feeling that tannins can create in your mouth.\n\nA cider can have very little sugar and feel fairly soft, or have a little sweetness alongside a noticeable tannic grip. Paying attention to both makes a flight much more interesting.\n\nFor the tannin part, I think of strong black tea. For acidity, I think about that mouthwatering reaction to something tart. They’re different sensations, and both can help give cider its shape. Once you start noticing them separately, the difference between bottles begins to make a lot more sense than simply deciding one tastes more like an apple.\n\nCornell’s cider research describes how apples grown for cider can bring substantially more tannin than familiar culinary varieties. The fruit that seemed a little severe on its own can therefore contribute exactly the structure a maker wants in the glass. Sometimes, being difficult at first introductions can occasionally be an excellent professional qualification.\n\n## The Cidermaker Still Has Plenty to Say\n\nAfter choosing the apples, a maker still makes decisions about fermentation, maturation, sweetness, and carbonation.\n\nOak contact can contribute another set of aromas. Microbial activity can alter the balance of acids and other compounds. A still cider and a sparkling one will also feel different in your mouth, even before you start comparing their fruit.\n\nThat’s why two ciders made with overlapping apple varieties can travel in very different directions! One might just emphasize freshness and bright fruit, while another has the grip and savory character that makes me want to bring dinner into the discussion. I find it much easier to understand that range when I think about cider as a fermented agricultural drink with its own traditions, much the way I think about wine.\n\n## What I’d Ask for in a Cider Flight\n\nI’d start with a dry cider, something with a little sweetness, and a pour the cidery describes as tannic or made with traditional cider varieties. Then I’d ask which apples went into each and what the maker was trying to bring out. If there’s a single-variety cider available, that’s a lovely opportunity to focus on one apple before returning to a blend.\n\nSmell first, then take a sip and give the finish a moment. Notice sweetness, mouthwatering acidity, and any drying sensation separately. At home, I’d use a set of four Glencairn tasting glasses for this comparison. They’re whisky glasses, but I’d put their rounded bowls and tapered openings to work with cider too. Each holds 200 milliliters, or about 63⁄4 ounces, leaving plenty of room above a small tasting pour. I’d line up the different ciders in matching glasses so I can go back and forth while the differences are fresh in my head. They’re dishwasher-safe, which gives this little experiment a considerably better chance of happening again.\n\nI’d put an apple beside the glasses too, because tasting the familiar thing again can make the transformation feel even stranger.\n\nFor food, I’d bring out sharp cheddar and bread with a bright, dry cider. Roast pork with apples would make me consider a cider with a little more body and tannin, while a creamy mushroom tart would welcome freshness and gentle bubbles. With apple tart, I’d choose a cider with enough sweetness to meet the dessert!\n\n## I Think the Apples Deserve More Credit\n\nWhat I love about this is how much possibility hides inside something we treat as an everyday snack.\n\nWe recognize a few supermarket names, decide whether we like red or green, and carry on with our lives. Meanwhile, there are growers choosing fruit for bitterness, researchers studying fermentation, and cidermakers figuring out which combination of apples will make a particular glass feel complete.\n\nThe next time I’m looking at a cider menu, I want to know a little more about the orchard behind it. Which apple brought the brightness? Which one brought that tea-like grip? And which perfectly ordinary-looking fruit turned into something that made somebody stop and ask questions?\n\nThat last one is probably the one I’d like to try first. Happy November to everyone out there!\n\nI spend a lot of time thinking about the personalities of drinks, which probably explains how I ended up writing Pairing Paws. The series matches dog and cat breeds with their spirit wines, and I had far too much fun deciding who belonged with which bottle! You can find the dog book on Amazon or Barnes & Noble , and the cat book on Amazon or Barnes & Noble .\n\n#### Related Reads You Might Enjoy:\n\n- The Ultimate Guide to Apples\n\n- How Mixing Affects Flavor in Fermented Foods\n\n- Picking Your Own Fruits and Vegetables\n\n- The Only Citrus Grower in the Northeast\n\n- Growing Chicago Hardy Figs\n\n- How to Taste Wine Like a Sommelier\n\n- Why Modern Food Fears Flavor\n\n- Unexpected Garden Pairings\n\n- A Sommelier’s Perfect Finger Lakes Trip\n\n- Why Does Fall Smell So Good?\n\n#### Works Cited\n\n- Penn State Extension, Using Mid-Atlantic Processing Fruit in Hard Cider Production\n\n- Cornell Cooperative Extension, Hard Cider Apple Varieties\n\n- Washington State University WSU Cider Cultivar Performance Database\n\n- Cornell CALS Shaking the Tree Taking Hard Cider to the Next Level\n\n- Assessment of Chemical Composition and Sensorial Properties of Ciders Fermented With Different Non Saccharomyces Yeasts\n\n- Flavor Profiling of Apple Ciders From the UK and Scandinavian Region\n\nCertified Sommelier, Certified Specialist of Wine, WSET Diploma student, writer & storyteller. I blend wine, science & curiosity to help you see the world as strange and beautiful as it truly is.\n\n## What to Pour With Thanksgiving Sides When You’re Skipping Alcohol\n\n## Why We Think Gemstones Have Powers, From Amethyst to Topaz",
+      "paragraphs": [
+        "# Why Does Hard Cider Taste So Different From the Apples I Eat?",
+        "I absolutely adore visiting cideries!! It’s basically like visiting a vineyard, but with apples instead of grapes, and an entirely different collection of questions to bother the person pouring with. This time of the year, it just makes me want to put on a sweater and get my butt over to the nearest cider farm!",
+        "Give me a drink made from a familiar fruit and I immediately want to know how that fruit became something that smells like flowers, feels a little like black tea, and somehow belongs beside a piece of cheese.",
+        "I mean, an apple seems like it should be fairly straightforward, right? You bite into it, it’s crisp and juicy, and depending on what you bought, it might be sweet enough to qualify as dessert or sharp enough to make your entire face participate. Then somebody turns apples into hard cider, and suddenly there are bottles that taste dry, earthy, floral, gently bitter, or almost like sparkling wine. Where did the snack go?",
+        "Of course, it all starts in the orchard, then gets considerably more interesting once yeast arrives. The apple you’d happily eat over the kitchen sink and the apple a cidermaker gets excited about can have very different qualifications. Fermentation then changes the balance of what was already there while making an entire collection of new compounds!",
+        "## The Best Apple for Your Lunch Has a Different Job",
+        "When I’m choosing an apple to eat, texture matters immediately. I want that satisfying crunch, plenty of juice, and a balance of sweetness and tartness that makes another bite appealing. A mealy apple can disappoint me before I’ve even gotten around to having an opinion about its aroma. For cider, the fruit is going through a mill and a press anyway, so its performance as a crunchy afternoon snack becomes considerably less relevant.",
+        "Instead, makers consider how sugar, acid, tannin, and aroma will behave in juice and the finished drink.",
+        "Penn State’s work on Mid-Atlantic apples shows why looking at the variety matters so much. Different apples bring different chemical starting points, including substantial differences in polyphenols. Those compounds include the tannins (these contribute bitterness and that drying, gripping sensation you might recognize from tea or red wine).",
+        "So an apple can make an enthusiastic contribution to a cider blend while being a fairly challenging thing to put in a lunchbox. We spend so much time judging fruit by how pleasant it is to eat immediately that it’s easy to forget an orchard can be growing ingredients for something else entirely.",
+        "## There Are Apples With Names Like Bittersweet for a Reason",
+        "The traditional English classification sorts cider apples by acid and tannin.",
+        "Sweet apples are relatively low in both, sharps have more acid with relatively little tannin as their name implies, bittersweets bring more tannin with lower acid, and bittersharps bring more of both. The Washington State University cider database uses that system to help describe what varieties can contribute.",
+        "Those names describe the fruit’s juice.",
+        "A bittersweet apple can contribute to a finished cider that tastes dry, because fermentation changes the whole sugar situation. Likewise, a maker might combine varieties to get the structure they want, much the way a winemaker blends grapes with different strengths. One apple can provide brightness, another grip, and another enough fermentable sugar to support the style.",
+        "Culinary apples can make lovely cider too! The interesting question is which varieties went into this particular bottle and what the maker wanted from them. That’s a much more useful conversation than deciding every good cider must have one specific kind of apple.",
+        "## Yeast Has Plans for All That Sugar",
+        "The big transformation is going to be with yeast. During alcoholic fermentation, yeast uses fermentable sugars and produces ethanol and carbon dioxide, along with a bushel of other products not worth listing here. That means the sweetness that helped define your fresh apple can become fuel for a process that leaves the finished drink tasting much drier. The apple’s acid and tannin can feel considerably more prominent in the overall balance in the end.",
+        "A sweet apple and a sweet cider therefore tell you different things.",
+        "The first describes fruit you’re eating, while the second describes a finished drink whose remaining sugar and production choices matter. Fermentation can be managed to retain sweetness, and makers can also sweeten a cider afterward using appropriate methods to keep the product stable. The result depends on the cider and how it was made.",
+        "We hear apple, remember apple juice of our childhood, and prepare ourselves for something sweet. Then a dry cider arrives and our brains briefly behave as though somebody has switched the labels. The fruit is still involved; its sugar has simply had a very busy few weeks.",
+        "## Fermentation Builds New Smells Too",
+        "Taking away sweetness is only part of the story. Yeast also changes the aromatic mixture. Esters and other volatile compounds formed during fermentation can contribute fruity and floral impressions, which helps explain why a cider might suggest pear, citrus, or flowers even when apples supplied the fruit.",
+        "A study comparing different yeast fermentations found changes in cider chemistry and sensory properties, with acetate and ethyl esters among the important aroma compounds. Another study of British and Scandinavian ciders connected differences in production methods with differences in their chemical and sensory profiles. AKA, there’s quite a lot happening between pressing the fruit and pouring the glass.",
+        "This feels very familiar to wine for all those wine lovers out there.",
+        "A glass can remind me of cherries, violets, or bread because of its aromatic compounds and how I perceive them. Those descriptions give us a way to talk about the experience; a cherry note in wine or a pear note in cider can arise through chemistry without somebody adding the fruit named in the tasting note. Of course, flavored ciders exist too, so the actual bottle deserves a look.",
+        "## That Dry Feeling Might Be Tannin",
+        "There are two different experiences people often describe with the word dry. One is low sweetness, and the other is the drying, slightly rough feeling that tannins can create in your mouth.",
+        "A cider can have very little sugar and feel fairly soft, or have a little sweetness alongside a noticeable tannic grip. Paying attention to both makes a flight much more interesting.",
+        "For the tannin part, I think of strong black tea. For acidity, I think about that mouthwatering reaction to something tart. They’re different sensations, and both can help give cider its shape. Once you start noticing them separately, the difference between bottles begins to make a lot more sense than simply deciding one tastes more like an apple.",
+        "Cornell’s cider research describes how apples grown for cider can bring substantially more tannin than familiar culinary varieties. The fruit that seemed a little severe on its own can therefore contribute exactly the structure a maker wants in the glass. Sometimes, being difficult at first introductions can occasionally be an excellent professional qualification.",
+        "## The Cidermaker Still Has Plenty to Say",
+        "After choosing the apples, a maker still makes decisions about fermentation, maturation, sweetness, and carbonation.",
+        "Oak contact can contribute another set of aromas. Microbial activity can alter the balance of acids and other compounds. A still cider and a sparkling one will also feel different in your mouth, even before you start comparing their fruit.",
+        "That’s why two ciders made with overlapping apple varieties can travel in very different directions! One might just emphasize freshness and bright fruit, while another has the grip and savory character that makes me want to bring dinner into the discussion. I find it much easier to understand that range when I think about cider as a fermented agricultural drink with its own traditions, much the way I think about wine.",
+        "## What I’d Ask for in a Cider Flight",
+        "I’d start with a dry cider, something with a little sweetness, and a pour the cidery describes as tannic or made with traditional cider varieties. Then I’d ask which apples went into each and what the maker was trying to bring out. If there’s a single-variety cider available, that’s a lovely opportunity to focus on one apple before returning to a blend.",
+        "Smell first, then take a sip and give the finish a moment. Notice sweetness, mouthwatering acidity, and any drying sensation separately. At home, I’d use a set of four Glencairn tasting glasses for this comparison. They’re whisky glasses, but I’d put their rounded bowls and tapered openings to work with cider too. Each holds 200 milliliters, or about 63⁄4 ounces, leaving plenty of room above a small tasting pour. I’d line up the different ciders in matching glasses so I can go back and forth while the differences are fresh in my head. They’re dishwasher-safe, which gives this little experiment a considerably better chance of happening again.",
+        "I’d put an apple beside the glasses too, because tasting the familiar thing again can make the transformation feel even stranger.",
+        "For food, I’d bring out sharp cheddar and bread with a bright, dry cider. Roast pork with apples would make me consider a cider with a little more body and tannin, while a creamy mushroom tart would welcome freshness and gentle bubbles. With apple tart, I’d choose a cider with enough sweetness to meet the dessert!",
+        "## I Think the Apples Deserve More Credit",
+        "What I love about this is how much possibility hides inside something we treat as an everyday snack.",
+        "We recognize a few supermarket names, decide whether we like red or green, and carry on with our lives. Meanwhile, there are growers choosing fruit for bitterness, researchers studying fermentation, and cidermakers figuring out which combination of apples will make a particular glass feel complete.",
+        "The next time I’m looking at a cider menu, I want to know a little more about the orchard behind it. Which apple brought the brightness? Which one brought that tea-like grip? And which perfectly ordinary-looking fruit turned into something that made somebody stop and ask questions?",
+        "That last one is probably the one I’d like to try first. Happy November to everyone out there!",
+        "I spend a lot of time thinking about the personalities of drinks, which probably explains how I ended up writing Pairing Paws. The series matches dog and cat breeds with their spirit wines, and I had far too much fun deciding who belonged with which bottle! You can find the dog book on Amazon or Barnes & Noble , and the cat book on Amazon or Barnes & Noble .",
+        "#### Related Reads You Might Enjoy:",
+        "- The Ultimate Guide to Apples",
+        "- How Mixing Affects Flavor in Fermented Foods",
+        "- Picking Your Own Fruits and Vegetables",
+        "- The Only Citrus Grower in the Northeast",
+        "- Growing Chicago Hardy Figs",
+        "- How to Taste Wine Like a Sommelier",
+        "- Why Modern Food Fears Flavor",
+        "- Unexpected Garden Pairings",
+        "- A Sommelier’s Perfect Finger Lakes Trip",
+        "- Why Does Fall Smell So Good?",
+        "#### Works Cited",
+        "- Penn State Extension, Using Mid-Atlantic Processing Fruit in Hard Cider Production",
+        "- Cornell Cooperative Extension, Hard Cider Apple Varieties",
+        "- Washington State University WSU Cider Cultivar Performance Database",
+        "- Cornell CALS Shaking the Tree Taking Hard Cider to the Next Level",
+        "- Assessment of Chemical Composition and Sensorial Properties of Ciders Fermented With Different Non Saccharomyces Yeasts",
+        "- Flavor Profiling of Apple Ciders From the UK and Scandinavian Region",
+        "Certified Sommelier, Certified Specialist of Wine, WSET Diploma student, writer & storyteller. I blend wine, science & curiosity to help you see the world as strange and beautiful as it truly is.",
+        "## What to Pour With Thanksgiving Sides When You’re Skipping Alcohol",
+        "## Why We Think Gemstones Have Powers, From Amethyst to Topaz"
+      ],
+      "word_count": 1976,
+      "is_empty": false,
+      "author": "Michele Edington (formerly Michele Gargiulo)",
+      "publisher": "Michele Gargiulo",
+      "published_date": "2026-11-28T13:44:53-0500",
+      "fetched_at": "2026-12-30T06:50:02.291234+00:00",
+      "outbound_links": [
+        "https://cider.wsu.edu/ciderweb/",
+        "https://pubmed.ncbi.nlm.nih.gov/31841786/",
+        "https://www.amazon.com/dp/B00L9LX3K8?tag=energydrinkra-20",
+        "https://www.amazon.com/dp/B0B3F44936",
+        "https://www.barnesandnoble.com/w/pairing-paws-michele-gargiulo/1141657443",
+        "https://www.amazon.com/dp/B0FQWDW9C3",
+        "https://www.barnesandnoble.com/w/pairing-paws-vol-ii-michele-gargiulo/1148319836",
+        "https://extension.psu.edu/using-mid-atlantic-processing-fruit-in-hard-cider-production",
+        "https://harvestny.cce.cornell.edu/uploads/doc_48.pdf",
+        "https://cals.cornell.edu/news/2018/05/shaking-tree-taking-hard-cider-next-level",
+        "https://pubmed.ncbi.nlm.nih.gov/29433266/"
+      ],
+      "citation_count": 11,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://www.eastmallingtrustestate.co.uk/history/",
+      "title": "History - East Malling Trust Estate",
+      "source_domain": "eastmallingtrustestate.co.uk",
+      "cleaned_text": "# History\n\n### East Malling Research 1913 – 1916\n\nOriginally founded by fruit growers in 1913, the research centre at East Malling was established from very modest beginnings – a few acres of land, a small laboratory building and a scientist. The aim was to address common problems being experienced across the fruit growing sector, to share the knowledge gained and profit all fruit-growing businesses in the process.\n\nOver the past 100 years the estates contribution to agricultural and fruit science has been extensive;\n\n- The ‘M’ series of East Malling rootstocks, which control tree growth and fruiting habits, has underpinned a revolution in the way fruit trees are managed in orchards and gardens. Malling rootstocks were taken up by growers all round the world and today, a significant proportion of the global apple production that reaches the consumer, can still trace its roots back to East Malling\n\n- East Malling is also the rightful home of so-called controlled atmosphere storage – keeping produce fresher for longer and enabling us all as consumers to enjoy a global supply chain delivering affordable fruit, 365 days of the year\n\n- Pest and disease control techniques, such as novel insect traps, developed at East Malling are providing industry with effective orchard management practices aiming at reducing crop losses\n\n- Propagation systems have been developed to underpin the fruit and ornamentals sectors\n\n- New varieties of soft and top fruit have helped growers and gardeners boost yields of quality fruit – ‘Malling Centenary’, the latest strawberry is receiving much acclaim by food and gardening journalists\n\n- Systems to improve the long-term sustainability of food produce are reducing the amount of water and nutrients required to produce crops\n\n- New scientific tests have been developed – some of which are now used in laboratories across the globe.\n\nIn February 2016, the research business was acquired by NIAB. Click here to visit the press release.\n\nToday, the team at NIAB EMR is investing in the employment of a new cadre of scientists to further broaden its research capability. Our countryside is constantly changing under man’s influence: the ‘Garden of England’ will continue to change as food production systems evolve – with the team at NIAB EMR leading those advances.\n\nClick here to visit the NIAB EMR website.\n\nIMPORTANT NOTICE Whilst every care has been taken in the preparation of these particulars, all interested parties should note: (i) the descriptions and photographs are for guidance only and are not a complete representation of the property; (ii) plans are not to scale, are for guidance only and do not form part of the contract; (iii) services and any appliances referred to have not been tested, and cannot be verified as being in working order; (iv) no survey of any part of the property has been carried out by the Vendor/Lessor or Savills.; (v) measurements are approximate and must not be relied upon. Maximum appropriate room sizes are generally given, to the nearest 0.1 metres. Outbuildings are measured externally (unless otherwise stated) to the nearest 0.5 metres. For convenience an approximate Imperial equivalent is also given; (vi) only those items referred to in the text of these particulars are included; (vii) nothing in these particulars or any related discussions forms part of any contract unless expressly incorporated within a subsequent written agreement; (viii) please note that if you make an acceptable offer for this property we will have to confirm your identity, as required by the Money Laundering Regulations 2007. Date of publication Jan 2016.",
+      "paragraphs": [
+        "# History",
+        "### East Malling Research 1913 – 1916",
+        "Originally founded by fruit growers in 1913, the research centre at East Malling was established from very modest beginnings – a few acres of land, a small laboratory building and a scientist. The aim was to address common problems being experienced across the fruit growing sector, to share the knowledge gained and profit all fruit-growing businesses in the process.",
+        "Over the past 100 years the estates contribution to agricultural and fruit science has been extensive;",
+        "- The ‘M’ series of East Malling rootstocks, which control tree growth and fruiting habits, has underpinned a revolution in the way fruit trees are managed in orchards and gardens. Malling rootstocks were taken up by growers all round the world and today, a significant proportion of the global apple production that reaches the consumer, can still trace its roots back to East Malling",
+        "- East Malling is also the rightful home of so-called controlled atmosphere storage – keeping produce fresher for longer and enabling us all as consumers to enjoy a global supply chain delivering affordable fruit, 365 days of the year",
+        "- Pest and disease control techniques, such as novel insect traps, developed at East Malling are providing industry with effective orchard management practices aiming at reducing crop losses",
+        "- Propagation systems have been developed to underpin the fruit and ornamentals sectors",
+        "- New varieties of soft and top fruit have helped growers and gardeners boost yields of quality fruit – ‘Malling Centenary’, the latest strawberry is receiving much acclaim by food and gardening journalists",
+        "- Systems to improve the long-term sustainability of food produce are reducing the amount of water and nutrients required to produce crops",
+        "- New scientific tests have been developed – some of which are now used in laboratories across the globe.",
+        "In February 2016, the research business was acquired by NIAB. Click here to visit the press release.",
+        "Today, the team at NIAB EMR is investing in the employment of a new cadre of scientists to further broaden its research capability. Our countryside is constantly changing under man’s influence: the ‘Garden of England’ will continue to change as food production systems evolve – with the team at NIAB EMR leading those advances.",
+        "Click here to visit the NIAB EMR website.",
+        "IMPORTANT NOTICE Whilst every care has been taken in the preparation of these particulars, all interested parties should note: (i) the descriptions and photographs are for guidance only and are not a complete representation of the property; (ii) plans are not to scale, are for guidance only and do not form part of the contract; (iii) services and any appliances referred to have not been tested, and cannot be verified as being in working order; (iv) no survey of any part of the property has been carried out by the Vendor/Lessor or Savills.; (v) measurements are approximate and must not be relied upon. Maximum appropriate room sizes are generally given, to the nearest 0.1 metres. Outbuildings are measured externally (unless otherwise stated) to the nearest 0.5 metres. For convenience an approximate Imperial equivalent is also given; (vi) only those items referred to in the text of these particulars are included; (vii) nothing in these particulars or any related discussions forms part of any contract unless expressly incorporated within a subsequent written agreement; (viii) please note that if you make an acceptable offer for this property we will have to confirm your identity, as required by the Money Laundering Regulations 2007. Date of publication Jan 2016."
+      ],
+      "word_count": 586,
+      "is_empty": false,
+      "author": "",
+      "publisher": "eastmallingtrustestate.co.uk",
+      "published_date": "",
+      "fetched_at": "2026-12-30T06:50:51.620639+00:00",
+      "outbound_links": [
+        "http://www.emr.ac.uk/press-releases/boost-for-uk-crop-science-as-niab-and-emr-join-forces/",
+        "http://www.emr.ac.uk/",
+        "http://www.savills.co.uk"
+      ],
+      "citation_count": 3,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://en-academic.com/dic.nsf/enwiki/3903656",
+      "title": "Malling series",
+      "source_domain": "en-academic.com",
+      "cleaned_text": "- Embed dictionaries into your website\n\n## Academic Dictionaries and Encyclopedias\n\n# Malling series\n\n\" Malling series \" is the name of famous apple rootstocks .\n\n## Contents\n\n- 2 Malling-Merton series\n\n- 3 References 3.1 Notes 3.2 Bibliography 3.3 External links\n\n## History\n\nRootstocks used to control tree size have been used in apple for over 2,000 years. Dwarfing rootstocks were probably discovered by chance in Asia . Alexander the Great sent samples of dwarf apple trees back to his teacher, Aristotle in Greece . They were maintained at the Lyceum , a center of learning in Greece.\n\nDwarf apples are mentioned during the Song Dynasty in China (11th to 13th centuries) Initial propagation was likely by severing a root and causing it to sucker. The dwarfing clones were propagated in gardens for their novelty and not their efficiency. They were often trained to elaborate shapes such as pyramids, trellises and espaliers. In the mid 1800’s, horticulturists began referring to the rootstocks by name. They were called Paradise (or French Paradise) or Doucin (or English Paradise), with the former being more dwarfing than the latter.\n\nHowever, there was much variation in the plant material in size control. Many new stocks had been introduced inaccurately under these names and undoubtedly viruses and genetic mutations had occurred in the plant material. In the late 19th century, one author described 14 different kinds of Paradise rootstocks. This led to research workers at the East Malling Research Station in England to gather the selections up to determine their trueness to name. They concluded that indeed, there were numerous misnamed and mixed collections of plant material.\n\nIn 1912, Ronald Hatton initiated the work of classification, testing and standardization of apple tree rootstocks . With the help of Dr Wellington, Hatton sorted out the incorrect naming and mixtures then widespread in apple rootstocks distributed throughout Europe . These verified and distinct apple rootstocks were then distributed throughout the world as Types, initially Type I through Type IX.\n\nSeveral of the Malling series rootstocks are several hundred years old and were known by other names before the Malling research center created a rootstock collection and renamed the rootstocks as follow :\n\n- M.I (M.1), vigorous, had no name,\n\n- M.II (M.2), vigorous, was \"English Paradise\",\n\n- M.III (M.3), semi-dwarf, had no name,\n\n- M.IV (M.4), intermediate, was \"Doucin jaune de Holstein\",\n\n- M.V (M.5), vigorous, was \"Doucin amélioré\" (Improved doucin),\n\n- M.VI (M.6), very vigorous, was \"River's nonsuch paradise\",\n\n- M.VII (M.7), semi-dwarf, was \"Doucin Reinette\" aka \"Doucin vert\", bred around 1688 in France,\n\n- M.VIII (M.8), dwarf, was \"french paradise\" ( Malus pumila ) aka \"Clarke dwarf\",\n\n- M.IX (M.9) was previously known as \"Jaune de Metz\" or \"Paradis\". Selected as chance seedling in France in 1828.\n\n- M.XVI (M.16), Very vigorous, was \"Ketziner Ideal\"\n\nOnly two of these original Malling selections, M.9 (Jaune de Metz) and M.7, are now used extensively by commercial orchardists. Later, further types were added to the original nine, though most of these were invigorating rootstocks which have since disappeared largely from commerce.\n\nIn 1917 a second research station, the John Innes Centre of Merton near London , England, joined with the East Malling station to begin a breeding program. Their efforts, oriented mainly toward developing rootstocks resistant to woolly apple aphids, produced two series of clones. The first was the Merton Immune series (MI number) M.I. 778-793 (1930’s), which is the only one still being used commercially. It is commonly referred to as Merton 793 . The second series were designated the Malling-Merton (M.M.) series in 1952. These were numbered M.M. 101 — 115. Resistance to WAA was acquired by making crosses with 'Northern Spy'. Even later three additional Malling stocks were introduced: M.25 in 1952, M.26 in 1965 and M.27 in 1976.\n\nDuring the 50's - 70's, two virus indexed (heat-treated) series were released. First was the EM series and then later the EMLA (East Malling-Long Ashton) series . The series with viruses removed are slightly more vigorous than their \"dirty\" predecessors of which MM.106 and MM.111 are still used widely today.\n\n## Malling-Merton series\n\n- 'M26': Moderately dwarfing, M.16 x M.9, introduced in 1959.\n\n- 'MM106': Moderately vigorous, M.1 x Northern Spy': Drought-resistant.\n\n- 'MM111': Vigorous. Merton 793 x Northern Spy\n\n## References\n\n### Notes\n\n### Bibliography\n\n### External links\n\n- New rootstocks for apple\n\n- List and description of rootstocks\n\n- Apple rootstock identification\n\n- Apple Rootstock Fact Sheets, listed by size class\n\nWikimedia Foundation . 2010 .\n\n- St Margaret's Church, Prestwich\n\n- Contact us: Technical Support , Advertising\n\n- Search through all dictionaries\n\n### Share the article and excerpts",
+      "paragraphs": [
+        "- Embed dictionaries into your website",
+        "## Academic Dictionaries and Encyclopedias",
+        "# Malling series",
+        "\" Malling series \" is the name of famous apple rootstocks .",
+        "## Contents",
+        "- 2 Malling-Merton series",
+        "- 3 References 3.1 Notes 3.2 Bibliography 3.3 External links",
+        "## History",
+        "Rootstocks used to control tree size have been used in apple for over 2,000 years. Dwarfing rootstocks were probably discovered by chance in Asia . Alexander the Great sent samples of dwarf apple trees back to his teacher, Aristotle in Greece . They were maintained at the Lyceum , a center of learning in Greece.",
+        "Dwarf apples are mentioned during the Song Dynasty in China (11th to 13th centuries) Initial propagation was likely by severing a root and causing it to sucker. The dwarfing clones were propagated in gardens for their novelty and not their efficiency. They were often trained to elaborate shapes such as pyramids, trellises and espaliers. In the mid 1800’s, horticulturists began referring to the rootstocks by name. They were called Paradise (or French Paradise) or Doucin (or English Paradise), with the former being more dwarfing than the latter.",
+        "However, there was much variation in the plant material in size control. Many new stocks had been introduced inaccurately under these names and undoubtedly viruses and genetic mutations had occurred in the plant material. In the late 19th century, one author described 14 different kinds of Paradise rootstocks. This led to research workers at the East Malling Research Station in England to gather the selections up to determine their trueness to name. They concluded that indeed, there were numerous misnamed and mixed collections of plant material.",
+        "In 1912, Ronald Hatton initiated the work of classification, testing and standardization of apple tree rootstocks . With the help of Dr Wellington, Hatton sorted out the incorrect naming and mixtures then widespread in apple rootstocks distributed throughout Europe . These verified and distinct apple rootstocks were then distributed throughout the world as Types, initially Type I through Type IX.",
+        "Several of the Malling series rootstocks are several hundred years old and were known by other names before the Malling research center created a rootstock collection and renamed the rootstocks as follow :",
+        "- M.I (M.1), vigorous, had no name,",
+        "- M.II (M.2), vigorous, was \"English Paradise\",",
+        "- M.III (M.3), semi-dwarf, had no name,",
+        "- M.IV (M.4), intermediate, was \"Doucin jaune de Holstein\",",
+        "- M.V (M.5), vigorous, was \"Doucin amélioré\" (Improved doucin),",
+        "- M.VI (M.6), very vigorous, was \"River's nonsuch paradise\",",
+        "- M.VII (M.7), semi-dwarf, was \"Doucin Reinette\" aka \"Doucin vert\", bred around 1688 in France,",
+        "- M.VIII (M.8), dwarf, was \"french paradise\" ( Malus pumila ) aka \"Clarke dwarf\",",
+        "- M.IX (M.9) was previously known as \"Jaune de Metz\" or \"Paradis\". Selected as chance seedling in France in 1828.",
+        "- M.XVI (M.16), Very vigorous, was \"Ketziner Ideal\"",
+        "Only two of these original Malling selections, M.9 (Jaune de Metz) and M.7, are now used extensively by commercial orchardists. Later, further types were added to the original nine, though most of these were invigorating rootstocks which have since disappeared largely from commerce.",
+        "In 1917 a second research station, the John Innes Centre of Merton near London , England, joined with the East Malling station to begin a breeding program. Their efforts, oriented mainly toward developing rootstocks resistant to woolly apple aphids, produced two series of clones. The first was the Merton Immune series (MI number) M.I. 778-793 (1930’s), which is the only one still being used commercially. It is commonly referred to as Merton 793 . The second series were designated the Malling-Merton (M.M.) series in 1952. These were numbered M.M. 101 — 115. Resistance to WAA was acquired by making crosses with 'Northern Spy'. Even later three additional Malling stocks were introduced: M.25 in 1952, M.26 in 1965 and M.27 in 1976.",
+        "During the 50's - 70's, two virus indexed (heat-treated) series were released. First was the EM series and then later the EMLA (East Malling-Long Ashton) series . The series with viruses removed are slightly more vigorous than their \"dirty\" predecessors of which MM.106 and MM.111 are still used widely today.",
+        "## Malling-Merton series",
+        "- 'M26': Moderately dwarfing, M.16 x M.9, introduced in 1959.",
+        "- 'MM106': Moderately vigorous, M.1 x Northern Spy': Drought-resistant.",
+        "- 'MM111': Vigorous. Merton 793 x Northern Spy",
+        "## References",
+        "### Notes",
+        "### Bibliography",
+        "### External links",
+        "- New rootstocks for apple",
+        "- List and description of rootstocks",
+        "- Apple rootstock identification",
+        "- Apple Rootstock Fact Sheets, listed by size class",
+        "Wikimedia Foundation . 2010 .",
+        "- St Margaret's Church, Prestwich",
+        "- Contact us: Technical Support , Advertising",
+        "- Search through all dictionaries",
+        "### Share the article and excerpts"
+      ],
+      "word_count": 775,
+      "is_empty": false,
+      "author": "",
+      "publisher": "Academic Dictionaries and Encyclopedias",
+      "published_date": "",
+      "fetched_at": "2026-12-30T06:50:51.621318+00:00",
+      "outbound_links": [
+        "https://dic.academic.ru",
+        "https://de-academic.com",
+        "https://es-academic.com",
+        "https://fr-academic.com",
+        "https://partners.academic.ru/partner_proposal.php",
+        "http://virtualorchard.net/idfta/cft/2000/october/cftoct2000p100.pdf",
+        "http://orchard.uvm.edu/uvmapple/ForBeginners_ApplesJanuary2007.pdf",
+        "http://classes.hortla.wsu.edu/hort310/hort%20310%20-%20documents/Rootstocks.pdf",
+        "http://res2.agr.gc.ca/kentville/pubs/fact01-01/index_f.htm",
+        "http://www.agric.nsw.gov.au/reader/pome-fruits/h4110.htm",
+        "http://www.nysaes.cornell.edu/hort/breeders/appleroots/Factsheets/FSAccess.htm",
+        "https://games.academic.ru",
+        "https://homework.academic.ru/?type_id=11",
+        "https://www.liveinternet.ru/click;academic"
+      ],
+      "citation_count": 14,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    }
+  ],
+  "failed_urls": [
+    {
+      "url": "https://greenygardener.com/apples-varieties-chart/",
+      "error": "Access restricted or rate-limited (HTTP 403)."
+    },
+    {
+      "url": "https://www.researchgate.net/publication/363156332_Morphological_characterization_of_23_Malus_domestica_Borkh_cultivars_from_central_Spain",
+      "error": "Access restricted or rate-limited (HTTP 403)."
+    },
+    {
+      "url": "https://guidedreview.com/what-can-i-use-crab-apples-for/",
+      "error": "Skipped because robots.txt disallows automated access."
+    },
+    {
+      "url": "https://www.researchgate.net/publication/225467588_Taxonomy_of_the_genus_Malus_Mill_Rosaceae_with_emphasis_on_the_cultivated_apple_Malus_domestica_Borkh",
+      "error": "Access restricted or rate-limited (HTTP 403)."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-001",
+      "claim_text": "Over 7,500 cultivars of the culinary or eating apple (Malus domestica) are known.",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_apple_cultivars",
+      "source_title": "List of apple cultivars - Wikipedia",
+      "supporting_text": "Over 7,500 cultivars of the culinary or eating apple ( Malus domestica ) are known.",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim_text": "Cider apples are a variety of apples that may be far too sour or bitter for fresh eating, but are used for making cider.",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_apple_cultivars",
+      "source_title": "List of apple cultivars - Wikipedia",
+      "supporting_text": "Cider apples are a variety of apples that may be far too sour or bitter for fresh eating, but are used for making cider.",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim_text": "Crab apples are species and varieties of apples grown primarily for ornamental purposes, though they may be used to make jelly or compote.",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_apple_cultivars",
+      "source_title": "List of apple cultivars - Wikipedia",
+      "supporting_text": "This list doesn't include the species and varieties of apples collectively known as crab apples , which are grown primarily for ornamental purposes, though they may be used to make jelly or compote.",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim_text": "Most modern commercial orchards use one of the \"Malling series\" (a.k.a. 'M' series) rootstocks, which were introduced or developed by the East Malling Research Station from the early 20th century onward.",
+      "source_url": "https://en.wikipedia.org/wiki/List_of_apple_cultivars",
+      "source_title": "List of apple cultivars - Wikipedia",
+      "supporting_text": "Most modern commercial orchards use one of the \" Malling series \" ( a.k.a. 'M' series), introduced or developed by the East Malling Research Station from the early 20th century onward.",
+      "claim_type": "factual"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EVD-001",
+      "claim_id": "CLM-001",
+      "source_url": "https://winegrapesdirect.com/blog/cider-apples-vs-eating-apples",
+      "source_title": "Cider Apples vs. Eating Apples: Choosing Juice for Hard Cider — Wine Grapes Direct",
+      "source_domain": "winegrapesdirect.com",
+      "passage": "You can make good hard cider from eating apples. Dedicated cider varieties give you additional choices in acidity, tannin, aroma, and texture. The useful question is not whether an apple is “good enough” to ferment, but what its juice contributes to the cider you want to drink.",
+      "retrieved_at": "2026-12-30T06:50:01.562302+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-002",
+      "claim_id": "CLM-001",
+      "source_url": "https://www.michelegargiulo.com/blog/why-hard-cider-tastes-different-from-apples",
+      "source_title": "Why Hard Cider Tastes Different From Fresh Apples — Michele Gargiulo",
+      "source_domain": "michelegargiulo.com",
+      "passage": "Culinary apples can make lovely cider too! The interesting question is which varieties went into this particular bottle and what the maker wanted from them. That’s a much more useful conversation than deciding every good cider must have one specific kind of apple.",
+      "retrieved_at": "2026-12-30T06:50:02.291234+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-003",
+      "claim_id": "CLM-002",
+      "source_url": "https://winegrapesdirect.com/blog/cider-apples-vs-eating-apples",
+      "source_title": "Cider Apples vs. Eating Apples: Choosing Juice for Hard Cider — Wine Grapes Direct",
+      "source_domain": "winegrapesdirect.com",
+      "passage": "You can make good hard cider from eating apples. Dedicated cider varieties give you additional choices in acidity, tannin, aroma, and texture. The useful question is not whether an apple is “good enough” to ferment, but what its juice contributes to the cider you want to drink.",
+      "retrieved_at": "2026-12-30T06:50:01.562302+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-004",
+      "claim_id": "CLM-002",
+      "source_url": "https://www.michelegargiulo.com/blog/why-hard-cider-tastes-different-from-apples",
+      "source_title": "Why Hard Cider Tastes Different From Fresh Apples — Michele Gargiulo",
+      "source_domain": "michelegargiulo.com",
+      "passage": "Smell first, then take a sip and give the finish a moment. Notice sweetness, mouthwatering acidity, and any drying sensation separately. At home, I’d use a set of four Glencairn tasting glasses for this comparison. They’re whisky glasses, but I’d put their rounded bowls and tapered openings to work with cider too. Each holds 200 milliliters, or about 63⁄4 ounces, leaving plenty of room above a small tasting pour. I’d line up the different ciders in matching glasses so I can go back and forth while the differences are fresh in my head. They’re dishwasher-safe, which gives this little experiment",
+      "retrieved_at": "2026-12-30T06:50:02.291234+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-005",
+      "claim_id": "CLM-003",
+      "source_url": "https://winegrapesdirect.com/blog/cider-apples-vs-eating-apples",
+      "source_title": "Cider Apples vs. Eating Apples: Choosing Juice for Hard Cider — Wine Grapes Direct",
+      "source_domain": "winegrapesdirect.com",
+      "passage": "You can make good hard cider from eating apples. Dedicated cider varieties give you additional choices in acidity, tannin, aroma, and texture. The useful question is not whether an apple is “good enough” to ferment, but what its juice contributes to the cider you want to drink.",
+      "retrieved_at": "2026-12-30T06:50:01.562302+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-006",
+      "claim_id": "CLM-003",
+      "source_url": "https://www.michelegargiulo.com/blog/why-hard-cider-tastes-different-from-apples",
+      "source_title": "Why Hard Cider Tastes Different From Fresh Apples — Michele Gargiulo",
+      "source_domain": "michelegargiulo.com",
+      "passage": "Culinary apples can make lovely cider too! The interesting question is which varieties went into this particular bottle and what the maker wanted from them. That’s a much more useful conversation than deciding every good cider must have one specific kind of apple.",
+      "retrieved_at": "2026-12-30T06:50:02.291234+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-007",
+      "claim_id": "CLM-004",
+      "source_url": "https://www.eastmallingtrustestate.co.uk/history/",
+      "source_title": "History - East Malling Trust Estate",
+      "source_domain": "eastmallingtrustestate.co.uk",
+      "passage": "- The ‘M’ series of East Malling rootstocks, which control tree growth and fruiting habits, has underpinned a revolution in the way fruit trees are managed in orchards and gardens. Malling rootstocks were taken up by growers all round the world and today, a significant proportion of the global apple production that reaches the consumer, can still trace its roots back to East Malling",
+      "retrieved_at": "2026-12-30T06:50:51.620639+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-008",
+      "claim_id": "CLM-004",
+      "source_url": "https://en-academic.com/dic.nsf/enwiki/3903656",
+      "source_title": "Malling series",
+      "source_domain": "en-academic.com",
+      "passage": "However, there was much variation in the plant material in size control. Many new stocks had been introduced inaccurately under these names and undoubtedly viruses and genetic mutations had occurred in the plant material. In the late 19th century, one author described 14 different kinds of Paradise rootstocks. This led to research workers at the East Malling Research Station in England to gather the selections up to determine their trueness to name. They concluded that indeed, there were numerous misnamed and mixed collections of plant material.",
+      "retrieved_at": "2026-12-30T06:50:51.621318+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    }
+  ],
+  "verification_results": [
+    {
+      "claim_id": "CLM-001",
+      "claim_text": "Over 7,500 cultivars of the culinary or eating apple (Malus domestica) are known.",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "explanation": "The provided evidence discusses the use of eating apples for cider and the characteristics of cider varieties, but it does not mention the number of known cultivars of Malus domestica. Therefore, the claim cannot be verified or refuted based on the given text.",
+      "supporting_evidence_ids": [],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.95,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim_text": "Cider apples are a variety of apples that may be far too sour or bitter for fresh eating, but are used for making cider.",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "explanation": "The evidence mentions that dedicated cider varieties offer choices in acidity and tannin, and that eating apples can also be used for cider. However, it does not explicitly state that cider apples are 'far too sour or bitter for fresh eating.' The evidence suggests a distinction in usage and flavor profile but does not support the specific qualitative claim about unsuitability for fresh eating.",
+      "supporting_evidence_ids": [],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.9,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim_text": "Crab apples are species and varieties of apples grown primarily for ornamental purposes, though they may be used to make jelly or compote.",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "explanation": "The provided evidence passages discuss eating apples and cider apples. They do not contain any information regarding crab apples, their ornamental purposes, or their use in jelly or compote. Therefore, the claim is not addressed by the evidence.",
+      "supporting_evidence_ids": [],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.95,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim_text": "Most modern commercial orchards use one of the \"Malling series\" (a.k.a. 'M' series) rootstocks, which were introduced or developed by the East Malling Research Station from the early 20th century onward.",
+      "status": "PARTIALLY_SUPPORTED",
+      "explanation": "Evidence EVD-007 supports the claim that the 'M' series rootstocks from East Malling have underpinned a revolution in orchard management and that a significant proportion of global apple production traces back to them. However, the evidence does not explicitly state that 'most modern commercial orchards' use them, nor does it specify the timeline of 'early 20th century onward' (though EVD-008 mentions late 19th century research). The claim's specific quantifier 'most' and the precise historical start date are not fully verified by the provided text, which speaks to their widespread adoption and significance rather than a definitive majority statistic for all modern orchards.",
+      "supporting_evidence_ids": [
+        "EVD-007",
+        "EVD-008"
+      ],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.8,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    }
+  ],
+  "reliability_scores": [
+    {
+      "url": "https://grokipedia.com/page/malling_series",
+      "title": "Malling series — Grokipedia",
+      "source_domain": "grokipedia.com",
+      "total_score": 89.0,
+      "rating_band": "High Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Grokipedia'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Grokipedia' (grokipedia.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "32 external reference links detected in the article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 14.0,
+          "max_score": 20.0,
+          "explanation": "Based on brief content (229 words), frequent data/study references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-01-07, ~1.0 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 7.0,
+          "max_score": 10.0,
+          "explanation": "Observable review/editorial signals: Mentions 'fact-checked by'."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_apple_cultivars",
+      "title": "List of apple cultivars - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "total_score": 83.0,
+      "rating_band": "High Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 13.0,
+          "max_score": 20.0,
+          "explanation": "Collective attribution present ('Contributors to Wikimedia projects')."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Wikimedia Foundation, Inc.' (en.wikipedia.org)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "27 external reference links detected in the article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (802 words), frequent data/study references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-12-19, ~0.0 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://www.michelegargiulo.com/blog/why-hard-cider-tastes-different-from-apples",
+      "title": "Why Hard Cider Tastes Different From Fresh Apples — Michele Gargiulo",
+      "source_domain": "michelegargiulo.com",
+      "total_score": 83.0,
+      "rating_band": "High Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Michele Edington (formerly Michele Gargiulo)'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Michele Gargiulo' (michelegargiulo.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "11 external reference links detected in the article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 13.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (1976 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-11-28, ~0.1 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://winegrapesdirect.com/blog/cider-apples-vs-eating-apples",
+      "title": "Cider Apples vs. Eating Apples: Choosing Juice for Hard Cider — Wine Grapes Direct",
+      "source_domain": "winegrapesdirect.com",
+      "total_score": 69.0,
+      "rating_band": "Moderate Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Andrew Crews'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Wine Grapes Direct' (winegrapesdirect.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 8.0,
+          "max_score": 20.0,
+          "explanation": "1 external reference link(s) found inside the article."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 11.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (836 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-11-01, ~0.2 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://en-academic.com/dic.nsf/enwiki/3903656",
+      "title": "Malling series",
+      "source_domain": "en-academic.com",
+      "total_score": 62.0,
+      "rating_band": "Moderate Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No named author or contributor metadata found."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Academic Dictionaries and Encyclopedias' (en-academic.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "14 external reference links detected in the article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (775 words), frequent data/study references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No publication or update date found in page metadata."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_apple_cultivars_(A–K)",
+      "title": "List of apple cultivars (A–K) - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "total_score": 52.0,
+      "rating_band": "Limited Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No named author or contributor metadata found."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 11.0,
+          "max_score": 20.0,
+          "explanation": "Publisher fell back to domain name ('en.wikipedia.org') with no separate structured publisher metadata."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 17.0,
+          "max_score": 20.0,
+          "explanation": "9 external reference links found, supporting traceability."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (1234 words), frequent data/study references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No publication or update date found in page metadata."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://www.eastmallingtrustestate.co.uk/history/",
+      "title": "History - East Malling Trust Estate",
+      "source_domain": "eastmallingtrustestate.co.uk",
+      "total_score": 42.4,
+      "rating_band": "Limited Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No named author or contributor metadata found."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 11.0,
+          "max_score": 20.0,
+          "explanation": "Publisher fell back to domain name ('eastmallingtrustestate.co.uk') with no separate structured publisher metadata."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 13.0,
+          "max_score": 20.0,
+          "explanation": "3 external reference links found inside the article."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 14.4,
+          "max_score": 20.0,
+          "explanation": "Based on moderate length (586 words), some data/date references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No publication or update date found in page metadata."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    }
+  ],
+  "final_report": "# Autonomous Web Research Report\n\n*Generated: 2026-12-30 06:51 UTC*\n\n## 1. Research Question\n\n> so tell me about the types of apples\n\n**Objective:** To provide a comprehensive overview of the major categories and varieties of apples, including their characteristics, uses, and cultivation contexts.\n\n**Subtopics investigated:** Taxonomic classification and major cultivar groups (e.g., McIntosh, Cox, Fuji, Gala) and their distinct flavor profiles and textures., Functional categorization of apples based on culinary use, such as baking varieties (high acid, firm flesh) versus eating varieties (sweet, crisp)., Geographic and climatic influences on apple variety development and regional specialties (e.g., European heritage varieties vs. modern American hybrids)., Nutritional differences and health benefits associated with specific apple types, including variations in fiber, antioxidant content, and sugar levels., Challenges and limitations in variety identification, including the vast number of heirloom varieties, hybridization trends, and the impact of climate change on traditional growing regions.\n\n## 2. Executive Summary\n\nThis report examines the categorization and cultivation of apple varieties, focusing on culinary, cider, and ornamental types as well as modern rootstock practices. The available evidence provides limited verification for specific claims regarding the total number of known cultivars and the distinct characteristics of cider and crab apples. While the data confirms the significant role of the 'Malling series' rootstocks in global apple production, it does not sufficiently support assertions about the specific sensory limitations of cider apples or the primary ornamental use of crab apples.\n\n**Verification Snapshot:** `SUPPORTED`: 0 | `PARTIALLY_SUPPORTED`: 1 | `CONTRADICTED`: 0 | `INSUFFICIENT_EVIDENCE`: 3\n\n## 3. Research Methodology\n\nThis report was produced using a modular LangGraph pipeline: question analysis, diverse query generation, DuckDuckGo web search, headless Chromium page fetching (Playwright with URL/SSRF safety guards and `robots.txt` checks), BeautifulSoup HTML extraction, content cleaning, atomic factual claim extraction, independent evidence retrieval (1 retry round(s)), meaning-based claim verification, and transparent source reliability scoring.\n\n**Initial search queries:**\n- major apple cultivar groups flavor profiles\n- baking versus eating apple varieties comparison\n- regional apple specialties climate influence cultivation\n\n**Claim-level evidence queries:**\n- number of known Malus domestica cultivars\n- cider apples sour bitter fresh eating\n- crab apples ornamental jelly compote uses\n- Malling series rootstocks East Malling Research Station\n- Malling M series rootstocks East Malling Research Station history\n\n## 4. Main Findings\n\n- The claim that over 7,500 cultivars of Malus domestica are known is classified as INSUFFICIENT_EVIDENCE, as the provided sources do not specify this number [CLM-001].\n- The assertion that cider apples are 'far too sour or bitter' for fresh eating is INSUFFICIENT_EVIDENCE; while sources note acidity and tannin choices in cider varieties, they do not explicitly validate the 'too sour/bitter' characterization [CLM-002].\n- Information regarding crab apples being grown primarily for ornamental purposes or used for jelly is INSUFFICIENT_EVIDENCE, as the provided evidence focuses exclusively on eating and cider apples [CLM-003].\n- The use of 'Malling series' (M series) rootstocks from East Malling Research Station in modern commercial orchards is PARTIALLY_SUPPORTED, with evidence confirming their role in revolutionizing orchard management and their prevalence in global production [CLM-004].\n\n## 5. Individual Factual Claims\n\n- **CLM-001:** Over 7,500 cultivars of the culinary or eating apple (Malus domestica) are known. [[1]](https://en.wikipedia.org/wiki/List_of_apple_cultivars)\n  - *Source excerpt:* \"Over 7,500 cultivars of the culinary or eating apple ( Malus domestica ) are known.\"\n- **CLM-002:** Cider apples are a variety of apples that may be far too sour or bitter for fresh eating, but are used for making cider. [[1]](https://en.wikipedia.org/wiki/List_of_apple_cultivars)\n  - *Source excerpt:* \"Cider apples are a variety of apples that may be far too sour or bitter for fresh eating, but are used for making cider.\"\n- **CLM-003:** Crab apples are species and varieties of apples grown primarily for ornamental purposes, though they may be used to make jelly or compote. [[1]](https://en.wikipedia.org/wiki/List_of_apple_cultivars)\n  - *Source excerpt:* \"This list doesn't include the species and varieties of apples collectively known as crab apples , which are grown primarily for ornamental purposes, though they may be used to make jelly or compote.\"\n- **CLM-004:** Most modern commercial orchards use one of the \"Malling series\" (a.k.a. 'M' series) rootstocks, which were introduced or developed by the East Malling Research Station from the early 20th century onward. [[1]](https://en.wikipedia.org/wiki/List_of_apple_cultivars)\n  - *Source excerpt:* \"Most modern commercial orchards use one of the \" Malling series \" ( a.k.a. 'M' series), introduced or developed by the East Malling Research Station from the early 20th century onward.\"\n\n## 6. Claim Verification Status\n\n| Claim ID | Status | Est. Confidence* | Explanation |\n| :--- | :--- | :---: | :--- |\n| **CLM-001** | `INSUFFICIENT_EVIDENCE` | 0.95 | The provided evidence discusses the use of eating apples for cider and the characteristics of cider varieties, but it does not mention the number of known cultivars of Malus domestica. Therefore, the claim cannot be verified or refuted based on the given text. |\n| **CLM-002** | `INSUFFICIENT_EVIDENCE` | 0.90 | The evidence mentions that dedicated cider varieties offer choices in acidity and tannin, and that eating apples can also be used for cider. However, it does not explicitly state that cider apples are 'far too sour or bitter for fresh eating.' The evidence suggests a distinction in usage and flavor profile but does not support the specific qualitative claim about unsuitability for fresh eating. |\n| **CLM-003** | `INSUFFICIENT_EVIDENCE` | 0.95 | The provided evidence passages discuss eating apples and cider apples. They do not contain any information regarding crab apples, their ornamental purposes, or their use in jelly or compote. Therefore, the claim is not addressed by the evidence. |\n| **CLM-004** | `PARTIALLY_SUPPORTED` | 0.80 | Evidence EVD-007 supports the claim that the 'M' series rootstocks from East Malling have underpinned a revolution in orchard management and that a significant proportion of global apple production traces back to them. However, the evidence does not explicitly state that 'most modern commercial orchards' use them, nor does it specify the timeline of 'early 20th century onward' (though EVD-008 mentions late 19th century research). The claim's specific quantifier 'most' and the precise historical start date are not fully verified by the provided text, which speaks to their widespread adoption and significance rather than a definitive majority statistic for all modern orchards. |\n\n*\\*Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.*\n\n## 7. Supporting Evidence\n\n- **CLM-004 ← EVD-007** ([6] [History - East Malling Trust Estate](https://www.eastmallingtrustestate.co.uk/history/), retrieved 2026-12-30, independence: `independent`)\n  - > - The ‘M’ series of East Malling rootstocks, which control tree growth and fruiting habits, has underpinned a revolution in the way fruit trees are managed in orchards and gardens. Malling rootstocks were taken up by growers all round the world and today, a significant proportion of the global apple production that reaches the consumer, can still trace its roots back to East Malling\n  - *Independence note:* Different domain with no detected copied text or shared outbound links.\n- **CLM-004 ← EVD-008** ([7] [Malling series](https://en-academic.com/dic.nsf/enwiki/3903656), retrieved 2026-12-30, independence: `independent`)\n  - > However, there was much variation in the plant material in size control. Many new stocks had been introduced inaccurately under these names and undoubtedly viruses and genetic mutations had occurred in the plant material. In the late 19th century, one author described 14 different kinds of Paradise rootstocks. This led to research workers at the East Malling Research Station in England to gather the selections up to determine their trueness to na\n  - *Independence note:* Different domain with no detected copied text or shared outbound links.\n\n## 8. Contradicting Evidence\n\nNo contradicting evidence passages were identified in retrieved sources.\n\n## 9. Source Reliability Scores\n\n| Ref | Source | Domain | Score (0–100) | Transparency Band |\n| :---: | :--- | :--- | :---: | :--- |\n| [4] | [Malling series — Grokipedia](https://grokipedia.com/page/malling_series) | grokipedia.com | **89.0/100** | High Transparency |\n| [1] | [List of apple cultivars - Wikipedia](https://en.wikipedia.org/wiki/List_of_apple_cultivars) | en.wikipedia.org | **83.0/100** | High Transparency |\n| [5] | [Why Hard Cider Tastes Different From Fresh Apples — Michele Gargiulo](https://www.michelegargiulo.com/blog/why-hard-cider-tastes-different-from-apples) | michelegargiulo.com | **83.0/100** | High Transparency |\n| [3] | [Cider Apples vs. Eating Apples: Choosing Juice for Hard Cider — Wine Grapes Direct](https://winegrapesdirect.com/blog/cider-apples-vs-eating-apples) | winegrapesdirect.com | **69.0/100** | Moderate Transparency |\n| [7] | [Malling series](https://en-academic.com/dic.nsf/enwiki/3903656) | en-academic.com | **62.0/100** | Moderate Transparency |\n| [2] | [List of apple cultivars (A–K) - Wikipedia](https://en.wikipedia.org/wiki/List_of_apple_cultivars_(A–K)) | en.wikipedia.org | **52.0/100** | Limited Transparency |\n| [6] | [History - East Malling Trust Estate](https://www.eastmallingtrustestate.co.uk/history/) | eastmallingtrustestate.co.uk | **42.4/100** | Limited Transparency |\n\n*Note: Source reliability reflects observable transparency signals (author, publisher, citations, evidence quality, freshness, editorial cues) and does NOT guarantee that an individual claim on that page is true.*\n\n### Criterion Breakdown\n\n**Malling series — Grokipedia** (`89.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Grokipedia'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Grokipedia' (grokipedia.com).\n- References and citations: 20.0/20.0 — 32 external reference links detected in the article body.\n- Evidence quality: 14.0/20.0 — Based on brief content (229 words), frequent data/study references.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-01-07, ~1.0 years ago).\n- Editorial transparency: 7.0/10.0 — Observable review/editorial signals: Mentions 'fact-checked by'.\n\n**List of apple cultivars - Wikipedia** (`83.0/100`)\n- Author transparency: 13.0/20.0 — Collective attribution present ('Contributors to Wikimedia projects').\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Wikimedia Foundation, Inc.' (en.wikipedia.org).\n- References and citations: 20.0/20.0 — 27 external reference links detected in the article body.\n- Evidence quality: 20.0/20.0 — Based on substantial length (802 words), frequent data/study references.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-12-19, ~0.0 years ago).\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**Why Hard Cider Tastes Different From Fresh Apples — Michele Gargiulo** (`83.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Michele Edington (formerly Michele Gargiulo)'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Michele Gargiulo' (michelegargiulo.com).\n- References and citations: 20.0/20.0 — 11 external reference links detected in the article body.\n- Evidence quality: 13.0/20.0 — Based on substantial length (1976 words), few explicit data or study cues.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-11-28, ~0.1 years ago).\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**Cider Apples vs. Eating Apples: Choosing Juice for Hard Cider — Wine Grapes Direct** (`69.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Andrew Crews'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Wine Grapes Direct' (winegrapesdirect.com).\n- References and citations: 8.0/20.0 — 1 external reference link(s) found inside the article.\n- Evidence quality: 11.0/20.0 — Based on substantial length (836 words), few explicit data or study cues.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-11-01, ~0.2 years ago).\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**Malling series** (`62.0/100`)\n- Author transparency: 0.0/20.0 — No named author or contributor metadata found.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Academic Dictionaries and Encyclopedias' (en-academic.com).\n- References and citations: 20.0/20.0 — 14 external reference links detected in the article body.\n- Evidence quality: 20.0/20.0 — Based on substantial length (775 words), frequent data/study references.\n- Publication date and freshness: 2.0/10.0 — No publication or update date found in page metadata.\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**List of apple cultivars (A–K) - Wikipedia** (`52.0/100`)\n- Author transparency: 0.0/20.0 — No named author or contributor metadata found.\n- Publisher transparency: 11.0/20.0 — Publisher fell back to domain name ('en.wikipedia.org') with no separate structured publisher metadata.\n- References and citations: 17.0/20.0 — 9 external reference links found, supporting traceability.\n- Evidence quality: 20.0/20.0 — Based on substantial length (1234 words), frequent data/study references.\n- Publication date and freshness: 2.0/10.0 — No publication or update date found in page metadata.\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**History - East Malling Trust Estate** (`42.4/100`)\n- Author transparency: 0.0/20.0 — No named author or contributor metadata found.\n- Publisher transparency: 11.0/20.0 — Publisher fell back to domain name ('eastmallingtrustestate.co.uk') with no separate structured publisher metadata.\n- References and citations: 13.0/20.0 — 3 external reference links found inside the article.\n- Evidence quality: 14.4/20.0 — Based on moderate length (586 words), some data/date references.\n- Publication date and freshness: 2.0/10.0 — No publication or update date found in page metadata.\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n## 10. Final Conclusion\n\nThe current evidence base offers a partial view of apple types and cultivation. While the importance of Malling series rootstocks in modern orchards is supported by the provided data, specific claims regarding the total number of cultivars, the sensory properties of cider apples, and the uses of crab apples remain unverified due to insufficient evidence. Further research or additional sources are required to confirm these specific details.\n\n## 11. Limitations\n\n- Search snippets are never used as evidence; only accessible, non-paywalled public webpages were inspected.\n- Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.\n- Unresolved or partially verified claims requiring follow-up: CLM-001, CLM-002, CLM-003, CLM-004.\n- 4 candidate page(s) could not be fetched or were skipped:\n  - `https://greenygardener.com/apples-varieties-chart/` — Access restricted or rate-limited (HTTP 403).\n  - `https://www.researchgate.net/publication/363156332_Morphological_characterization_of_23_Malus_domestica_Borkh_cultivars_from_central_Spain` — Access restricted or rate-limited (HTTP 403).\n  - `https://guidedreview.com/what-can-i-use-crab-apples-for/` — Skipped because robots.txt disallows automated access.\n  - `https://www.researchgate.net/publication/225467588_Taxonomy_of_the_genus_Malus_Mill_Rosaceae_with_emphasis_on_the_cultivated_apple_Malus_domestica_Borkh` — Access restricted or rate-limited (HTTP 403).\n\n## 12. References\n\n1. [List of apple cultivars - Wikipedia](https://en.wikipedia.org/wiki/List_of_apple_cultivars) (Author: Contributors to Wikimedia projects; Publisher: Wikimedia Foundation, Inc.; Date: 2026-12-19; Retrieved: 2026-12-30)\n2. [List of apple cultivars (A–K) - Wikipedia](https://en.wikipedia.org/wiki/List_of_apple_cultivars_(A–K)) (Publisher: en.wikipedia.org; Retrieved: 2026-12-30)\n3. [Cider Apples vs. Eating Apples: Choosing Juice for Hard Cider — Wine Grapes Direct](https://winegrapesdirect.com/blog/cider-apples-vs-eating-apples) (Author: Andrew Crews; Publisher: Wine Grapes Direct; Date: 2026-11-01; Retrieved: 2026-12-30)\n4. [Malling series — Grokipedia](https://grokipedia.com/page/malling_series) (Author: Grokipedia; Publisher: Grokipedia; Date: 2026-01-07; Retrieved: 2026-12-30)\n5. [Why Hard Cider Tastes Different From Fresh Apples — Michele Gargiulo](https://www.michelegargiulo.com/blog/why-hard-cider-tastes-different-from-apples) (Author: Michele Edington (formerly Michele Gargiulo); Publisher: Michele Gargiulo; Date: 2026-11-28; Retrieved: 2026-12-30)\n6. [History - East Malling Trust Estate](https://www.eastmallingtrustestate.co.uk/history/) (Publisher: eastmallingtrustestate.co.uk; Retrieved: 2026-12-30)\n7. [Malling series](https://en-academic.com/dic.nsf/enwiki/3903656) (Publisher: Academic Dictionaries and Encyclopedias; Retrieved: 2026-12-30)\n",
+  "stage_history": [
+    "Question Analysis",
+    "Query Generation",
+    "Web Search",
+    "Website Extraction & Cleaning",
+    "Claim Extraction",
+    "Evidence Retrieval",
+    "Claim Verification",
+    "Evidence Retrieval (Retry 1)",
+    "Claim Verification",
+    "Source Reliability Scoring",
+    "Report Generation"
+  ],
+  "stage_timings": [
+    {
+      "stage": "Question Analysis",
+      "seconds": 1.68
+    },
+    {
+      "stage": "Query Generation",
+      "seconds": 0.42
+    },
+    {
+      "stage": "Web Search",
+      "seconds": 4.51
+    },
+    {
+      "stage": "Website Extraction & Cleaning",
+      "seconds": 3.34
+    },
+    {
+      "stage": "Claim Extraction",
+      "seconds": 1.52
+    },
+    {
+      "stage": "Evidence Retrieval",
+      "seconds": 9.82
+    },
+    {
+      "stage": "Claim Verification",
+      "seconds": 1.41
+    },
+    {
+      "stage": "Evidence Retrieval (Retry 1)",
+      "seconds": 48.1
+    },
+    {
+      "stage": "Claim Verification",
+      "seconds": 1.82
+    },
+    {
+      "stage": "Source Reliability Scoring",
+      "seconds": 0.0
+    },
+    {
+      "stage": "Report Generation",
+      "seconds": 23.77
+    }
+  ],
+  "current_stage": "Completed",
+  "errors": [],
+  "quota_exhausted": false,
+  "status": "completed"
+}
