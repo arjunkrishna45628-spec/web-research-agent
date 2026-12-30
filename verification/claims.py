@@ -1,0 +1,204 @@
+"""Factual claim extraction module.
+
+Why this module exists:
+A long webpage mixes facts, opinions, predictions, and background prose.
+Before verifying anything, we break cleaned webpage text into small, specific,
+testable factual claims. Every claim stays permanently tied to its original
+source URL, page title, and a verbatim excerpt from that page.
+"""
+
+from __future__ import annotations
+
+import logging
+import re
+from typing import Callable, Literal
+
+from pydantic import BaseModel, Field
+
+from agent.llm import LLMError, generate_structured
+from research.cleaner import CleanedDocument
+
+logger = logging.getLogger(__name__)
+
+
+class Claim(BaseModel):
+    """A single atomic factual claim linked to its original source."""
+
+    claim_id: str
+    claim_text: str
+    source_url: str
+    source_title: str
+    supporting_text: str
+    claim_type: Literal["factual"] = "factual"
+
+
+class _RawClaim(BaseModel):
+    claim_text: str = Field(
+        description="One concise, standalone, verifiable factual statement."
+    )
+    supporting_text: str = Field(
+        description="Short exact excerpt copied directly from the provided source text."
+    )
+    statement_category: Literal["factual", "opinion", "prediction"] = Field(
+        description="Only 'factual' statements should be kept for verification."
+    )
+
+
+class _ClaimExtractionPayload(BaseModel):
+    claims: list[_RawClaim] = Field(default_factory=list)
+
+
+EXTRACTION_SYSTEM_PROMPT = """You are a precise research analyst extracting verifiable factual claims.
+
+Rules:
+1. Extract ONLY concrete, standalone factual statements explicitly stated in the provided text.
+2. NEVER invent facts, extrapolate, or combine unrelated sentences into unsupported claims.
+3. Classify opinions, value judgments, marketing hype, and future predictions as 'opinion' or 'prediction' — do NOT label them 'factual'.
+4. Each claim must be understandable on its own (resolve pronouns like "it" or "they" using context from the text).
+5. Copy 'supporting_text' verbatim from the provided source text.
+6. Prefer specific, important claims relevant to the user's research question.
+7. Extract at most the requested maximum number of claims.
+"""
+
+
+def _normalize_for_match(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+
+
+def _excerpt_grounded_in_source(excerpt: str, source_text: str) -> bool:
+    """Confirm the model's supporting_text actually came from the source page.
+
+    Allows minor whitespace/punctuation differences while rejecting fabricated
+    quotes.
+    """
+    norm_excerpt = _normalize_for_match(excerpt)
+    norm_source = _normalize_for_match(source_text)
+    if not norm_excerpt or len(norm_excerpt) < 12:
+        return False
+    if norm_excerpt in norm_source:
+        return True
+
+    # Fallback token overlap for ellipses or minor formatting shifts.
+    excerpt_tokens = set(norm_excerpt.split())
+    source_tokens = set(norm_source.split())
+    if not excerpt_tokens:
+        return False
+    overlap = len(excerpt_tokens & source_tokens) / len(excerpt_tokens)
+    return overlap >= 0.80
+
+
+def _deduplicate_claims(claims: list[Claim]) -> list[Claim]:
+    """Remove duplicate or near-identical claims using token Jaccard similarity."""
+    unique: list[Claim] = []
+    seen_sets: list[set[str]] = []
+    for claim in claims:
+        tokens = set(_normalize_for_match(claim.claim_text).split())
+        if len(tokens) < 3:
+            continue
+        is_duplicate = False
+        for existing in seen_sets:
+            union = tokens | existing
+            if union and (len(tokens & existing) / len(union)) >= 0.82:
+                is_duplicate = True
+                break
+        if not is_duplicate:
+            seen_sets.append(tokens)
+            unique.append(claim)
+    return unique
+
+
+def extract_claims_from_document(
+    document: CleanedDocument,
+    research_question: str,
+    *,
+    max_claims: int = 4,
+    start_index: int = 1,
+    llm_callable: Callable[..., _ClaimExtractionPayload] | None = None,
+) -> list[Claim]:
+    """Extract verifiable factual claims from one cleaned webpage."""
+    if document.is_empty or not document.cleaned_text.strip():
+        return []
+
+    # Cap input length so reasoning prompts stay fast and focused.
+    snippet_text = document.cleaned_text[:8000]
+    user_prompt = (
+        f"Research question: {research_question}\n"
+        f"Source title: {document.title}\n"
+        f"Source URL: {document.url}\n"
+        f"Extract up to {max_claims} distinct, verifiable factual claims relevant to the research question.\n\n"
+        f"SOURCE TEXT:\n{snippet_text}"
+    )
+
+    try:
+        if llm_callable is not None:
+            payload = llm_callable(EXTRACTION_SYSTEM_PROMPT, user_prompt, _ClaimExtractionPayload)
+        else:
+            payload = generate_structured(
+                EXTRACTION_SYSTEM_PROMPT,
+                user_prompt,
+                _ClaimExtractionPayload,
+                temperature=0.0,
+                max_tokens=3000,
+            )
+    except LLMError as exc:
+        logger.warning("Claim extraction failed for %s: %s", document.url, exc)
+        return []
+
+    extracted: list[Claim] = []
+    counter = start_index
+    for raw in payload.claims:
+        if raw.statement_category != "factual":
+            continue
+        claim_text = raw.claim_text.strip()
+        supporting = raw.supporting_text.strip()
+        if not claim_text or len(claim_text) < 12:
+            continue
+        if not _excerpt_grounded_in_source(supporting, snippet_text):
+            logger.info("Skipping claim with ungrounded excerpt from %s", document.url)
+            continue
+
+        extracted.append(
+            Claim(
+                claim_id=f"CLM-{counter:03d}",
+                claim_text=claim_text,
+                source_url=document.url,
+                source_title=document.title,
+                supporting_text=supporting,
+            )
+        )
+        counter += 1
+        if len(extracted) >= max_claims:
+            break
+
+    return extracted
+
+
+def extract_claims_from_documents(
+    documents: list[CleanedDocument],
+    research_question: str,
+    *,
+    max_claims_per_doc: int = 3,
+    max_total_claims: int = 12,
+    llm_callable: Callable[..., _ClaimExtractionPayload] | None = None,
+) -> list[Claim]:
+    """Extract and deduplicate factual claims across all cleaned webpages."""
+    all_claims: list[Claim] = []
+    for doc in documents:
+        if len(all_claims) >= max_total_claims:
+            break
+        remaining = max_total_claims - len(all_claims)
+        batch = extract_claims_from_document(
+            doc,
+            research_question,
+            max_claims=min(max_claims_per_doc, remaining),
+            start_index=len(all_claims) + 1,
+            llm_callable=llm_callable,
+        )
+        all_claims.extend(batch)
+
+    deduped = _deduplicate_claims(all_claims)[:max_total_claims]
+    # Reassign clean sequential IDs after deduplication.
+    return [
+        claim.model_copy(update={"claim_id": f"CLM-{idx:03d}"})
+        for idx, claim in enumerate(deduped, start=1)
+    ]

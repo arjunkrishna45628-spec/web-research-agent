@@ -1,0 +1,18 @@
+# Core LLM and orchestration
+groq>=1.7.0,<2.0.0
+langgraph>=1.3.0,<2.0.0
+pydantic>=2.14.0,<3.0.0
+python-dotenv>=1.2.0,<2.0.0
+
+# Web search, browser automation, and HTML parsing
+ddgs>=9.16.0,<10.0.0
+playwright>=1.66.0,<2.0.0
+beautifulsoup4>=4.15.0,<5.0.0
+lxml>=6.2.0,<7.0.0
+
+# Frontend and data processing
+streamlit>=1.69.0,<2.0.0
+pandas>=3.1.0,<4.0.0
+
+# Testing
+pytest>=9.2.0,<10.0.0
