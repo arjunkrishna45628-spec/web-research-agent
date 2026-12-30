@@ -1,9 +1,12 @@
-"""Web search module using DuckDuckGo Search (ddgs).
+"""Web search module with multi-backend fallback, circuit breaker, and concurrency.
 
 Why this module exists:
 Before reading webpages, the agent needs candidate URLs to investigate.
-This module queries DuckDuckGo, normalizes and deduplicates URLs, filters out
-unsafe URL schemes/addresses, and returns structured SearchResult records.
+DuckDuckGo's direct HTML endpoint frequently returns empty results or HTTP 202
+challenges (`DDGSException`), so this module uses `ddgs` with a prioritized
+multi-backend fallback chain (yahoo -> brave -> mojeek -> bing -> auto),
+per-backend cooldowns (circuit breaker), short timeouts, and bounded parallel
+execution across independent queries.
 
 Important rule: Search snippets are used ONLY to decide which pages to visit.
 They are NOT treated as verified evidence.
@@ -14,6 +17,9 @@ from __future__ import annotations
 import ipaddress
 import logging
 import re
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from typing import Iterable
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
@@ -21,6 +27,18 @@ from ddgs import DDGS
 from pydantic import BaseModel, Field
 
 logger = logging.getLogger(__name__)
+
+# Ordered by observed speed and reliability in live checks.
+DEFAULT_SEARCH_BACKENDS: tuple[str, ...] = ("yahoo", "brave", "mojeek", "bing", "auto")
+BACKEND_FAILURE_THRESHOLD = 2
+BACKEND_COOLDOWN_SECONDS = 120.0
+DEFAULT_SEARCH_TIMEOUT_SECONDS = 8
+CACHE_TTL_SECONDS = 180.0
+
+_STATE_LOCK = threading.Lock()
+_BACKEND_FAILURES: dict[str, int] = {}
+_BACKEND_OPEN_UNTIL: dict[str, float] = {}
+_QUERY_CACHE: dict[tuple[str, int], tuple[float, list["SearchResult"]]] = {}
 
 TRACKING_QUERY_PARAMS = {
     "utm_source",
@@ -46,6 +64,68 @@ class SearchResult(BaseModel):
     source: str = ""
     query: str = ""
     normalized_url: str = Field(default="")
+
+
+def reset_search_runtime_state() -> None:
+    """Clear circuit-breaker counters and short-lived cache (handy for tests)."""
+    with _STATE_LOCK:
+        _BACKEND_FAILURES.clear()
+        _BACKEND_OPEN_UNTIL.clear()
+        _QUERY_CACHE.clear()
+
+
+def _is_backend_available(backend: str) -> bool:
+    now = time.monotonic()
+    with _STATE_LOCK:
+        open_until = _BACKEND_OPEN_UNTIL.get(backend, 0.0)
+        if open_until > now:
+            return False
+        if open_until and open_until <= now:
+            _BACKEND_OPEN_UNTIL.pop(backend, None)
+            _BACKEND_FAILURES[backend] = 0
+        return True
+
+
+def _record_backend_success(backend: str) -> None:
+    with _STATE_LOCK:
+        _BACKEND_FAILURES[backend] = 0
+        _BACKEND_OPEN_UNTIL.pop(backend, None)
+
+
+def _record_backend_failure(backend: str, exc: Exception) -> None:
+    with _STATE_LOCK:
+        count = _BACKEND_FAILURES.get(backend, 0) + 1
+        _BACKEND_FAILURES[backend] = count
+        if count >= BACKEND_FAILURE_THRESHOLD:
+            _BACKEND_OPEN_UNTIL[backend] = time.monotonic() + BACKEND_COOLDOWN_SECONDS
+            logger.warning(
+                "Search backend '%s' paused for %.0fs after %d consecutive failures (%s).",
+                backend,
+                BACKEND_COOLDOWN_SECONDS,
+                count,
+                type(exc).__name__,
+            )
+
+
+def _get_cached_results(key: tuple[str, int]) -> list[SearchResult] | None:
+    now = time.monotonic()
+    with _STATE_LOCK:
+        entry = _QUERY_CACHE.get(key)
+        if not entry:
+            return None
+        expires_at, data = entry
+        if expires_at <= now:
+            _QUERY_CACHE.pop(key, None)
+            return None
+        return [item.model_copy() for item in data]
+
+
+def _set_cached_results(key: tuple[str, int], results: list[SearchResult]) -> None:
+    with _STATE_LOCK:
+        _QUERY_CACHE[key] = (
+            time.monotonic() + CACHE_TTL_SECONDS,
+            [item.model_copy() for item in results],
+        )
 
 
 def extract_domain(url: str) -> str:
@@ -145,27 +225,7 @@ def deduplicate_results(results: Iterable[SearchResult]) -> list[SearchResult]:
     return unique
 
 
-def search_web(
-    query: str,
-    max_results: int = 8,
-    *,
-    timeout: int = 15,
-    ddgs_client: DDGS | None = None,
-) -> list[SearchResult]:
-    """Search DuckDuckGo for a single query and return deduplicated safe results."""
-    clean_query = (query or "").strip()
-    if not clean_query or max_results <= 0:
-        return []
-
-    raw_items: list[dict] = []
-    try:
-        client = ddgs_client if ddgs_client is not None else DDGS(timeout=timeout)
-        results = client.text(clean_query, max_results=max_results)
-        raw_items = list(results or [])
-    except Exception as exc:
-        logger.warning("Web search failed for query %r: %s", clean_query, type(exc).__name__)
-        return []
-
+def _parse_raw_items(raw_items: list[dict], clean_query: str) -> list[SearchResult]:
     parsed_results: list[SearchResult] = []
     for item in raw_items:
         url = (item.get("href") or item.get("url") or "").strip()
@@ -185,8 +245,68 @@ def search_web(
                 normalized_url=norm,
             )
         )
-
     return deduplicate_results(parsed_results)
+
+
+def search_web(
+    query: str,
+    max_results: int = 8,
+    *,
+    timeout: int = DEFAULT_SEARCH_TIMEOUT_SECONDS,
+    backends: tuple[str, ...] = DEFAULT_SEARCH_BACKENDS,
+    use_cache: bool = True,
+    ddgs_client: DDGS | None = None,
+) -> list[SearchResult]:
+    """Search the web with backend fallback, circuit breaker, and caching."""
+    clean_query = (query or "").strip()
+    if not clean_query or max_results <= 0:
+        return []
+
+    cache_key = (clean_query.lower(), max_results)
+    if use_cache and ddgs_client is None:
+        cached = _get_cached_results(cache_key)
+        if cached is not None:
+            return cached
+
+    # Injected mock/custom client path (used by unit tests).
+    if ddgs_client is not None:
+        try:
+            raw_items = list(ddgs_client.text(clean_query, max_results=max_results) or [])
+            return _parse_raw_items(raw_items, clean_query)
+        except Exception as exc:
+            logger.warning("Web search failed for query %r: %s", clean_query, type(exc).__name__)
+            return []
+
+    available_backends = [b for b in backends if _is_backend_available(b)]
+    if not available_backends:
+        # Avoid getting completely stuck if every backend hit cooldown simultaneously.
+        available_backends = ["auto"]
+
+    raw_items: list[dict] = []
+    for backend in available_backends:
+        try:
+            client = DDGS(timeout=timeout)
+            raw_items = list(client.text(clean_query, max_results=max_results, backend=backend) or [])
+            if raw_items:
+                _record_backend_success(backend)
+                break
+            _record_backend_failure(backend, RuntimeError("No results returned"))
+        except Exception as exc:
+            _record_backend_failure(backend, exc)
+            logger.warning(
+                "Search backend '%s' failed for query %r: %s",
+                backend,
+                clean_query,
+                type(exc).__name__,
+            )
+            # Only retry a brief transient pause before trying the next backend.
+            if "No results" not in str(exc):
+                time.sleep(0.25)
+
+    parsed = _parse_raw_items(raw_items, clean_query)
+    if use_cache and parsed:
+        _set_cached_results(cache_key, parsed)
+    return parsed
 
 
 def search_multiple_queries(
@@ -195,27 +315,49 @@ def search_multiple_queries(
     total_limit: int = 10,
     *,
     exclude_urls: set[str] | None = None,
+    max_workers: int = 3,
     ddgs_client: DDGS | None = None,
 ) -> list[SearchResult]:
-    """Run several search queries and merge results without duplicate URLs."""
+    """Run multiple independent search queries concurrently and merge unique URLs."""
+    clean_queries = [q.strip() for q in queries if q and q.strip()]
+    if not clean_queries or total_limit <= 0:
+        return []
+
+    batches_by_index: dict[int, list[SearchResult]] = {}
+
+    if ddgs_client is not None or len(clean_queries) == 1 or max_workers <= 1:
+        for idx, query in enumerate(clean_queries):
+            batches_by_index[idx] = search_web(
+                query,
+                max_results=max_results_per_query,
+                ddgs_client=ddgs_client,
+            )
+    else:
+        workers = min(max_workers, len(clean_queries))
+        with ThreadPoolExecutor(max_workers=workers) as executor:
+            future_map = {
+                executor.submit(search_web, query, max_results_per_query): idx
+                for idx, query in enumerate(clean_queries)
+            }
+            for future in as_completed(future_map):
+                idx = future_map[future]
+                try:
+                    batches_by_index[idx] = future.result()
+                except Exception as exc:
+                    logger.warning("Parallel search task failed: %s", type(exc).__name__)
+                    batches_by_index[idx] = []
+
     seen: set[str] = {normalize_url(u) for u in (exclude_urls or set()) if u}
     merged: list[SearchResult] = []
-
-    for query in queries:
-        if len(merged) >= total_limit:
-            break
-        batch = search_web(
-            query,
-            max_results=max_results_per_query,
-            ddgs_client=ddgs_client,
-        )
-        for result in batch:
+    # Merge in original query order for deterministic results.
+    for idx in range(len(clean_queries)):
+        for result in batches_by_index.get(idx, []):
             norm = result.normalized_url or normalize_url(result.url)
             if norm in seen:
                 continue
             seen.add(norm)
             merged.append(result)
             if len(merged) >= total_limit:
-                break
+                return merged
 
     return merged

@@ -24,7 +24,7 @@ from typing import Callable, Literal
 
 from pydantic import BaseModel, Field
 
-from agent.llm import LLMError, generate_structured
+from agent.llm import LLMError, QuotaExhaustedError, generate_structured
 from verification.claims import Claim
 from verification.evidence import EvidenceRecord
 
@@ -136,10 +136,8 @@ def verify_claim(
     for ev in relevant_evidence:
         valid_ids.add(ev.evidence_id)
         evidence_blocks.append(
-            f"- [{ev.evidence_id}] Source: {ev.source_title} ({ev.source_domain})\n"
-            f"  URL: {ev.source_url}\n"
-            f"  Independence: {ev.independence_status} — {ev.independence_note}\n"
-            f"  Passage: {ev.passage}"
+            f"[{ev.evidence_id}] {ev.source_domain} | {ev.independence_status}\n"
+            f"Passage: {ev.passage[:550]}"
         )
 
     user_prompt = (
@@ -161,8 +159,11 @@ def verify_claim(
                 user_prompt,
                 _LLMVerificationPayload,
                 temperature=0.0,
-                max_tokens=2000,
+                max_tokens=900,
             )
+    except QuotaExhaustedError as exc:
+        logger.warning("Verification stopped for %s due to quota exhaustion: %s", claim.claim_id, exc)
+        raise
     except LLMError as exc:
         logger.warning("Verification failed for %s: %s", claim.claim_id, exc)
         return VerificationResult(
@@ -170,7 +171,7 @@ def verify_claim(
             claim_text=claim.claim_text,
             status="INSUFFICIENT_EVIDENCE",
             explanation=(
-                "Claim verification could not be completed due to an LLM error. "
+                f"Claim verification could not be completed due to an LLM error ({exc}). "
                 "No judgment was fabricated."
             ),
             supporting_evidence_ids=[],

@@ -1,0 +1,1543 @@
+{
+  "research_question": "tell me the  use  of apples",
+  "max_search_queries": 4,
+  "max_search_results": 6,
+  "max_pages_to_fetch": 4,
+  "max_claims_per_doc": 3,
+  "max_total_claims": 6,
+  "max_retries": 1,
+  "retry_count": 1,
+  "research_objective": "Identify and describe the various uses of apples across culinary, nutritional, industrial, cultural, and agricultural contexts.",
+  "subtopics": [
+    "Culinary applications: fresh consumption, cooking, baking, and beverage preparation",
+    "Nutritional and health benefits, including vitamins, fiber, and disease‑prevention properties",
+    "Industrial and commercial uses such as cider production, apple‑based cosmetics, and bio‑fuel research",
+    "Cultural, historical, and symbolic roles of apples in folklore, art, and traditions",
+    "Agricultural considerations and potential limitations, including storage, pest management, and allergy risks"
+  ],
+  "search_queries": [
+    "culinary uses of apples in baking and cooking",
+    "nutritional benefits and health effects of apples",
+    "industrial applications of apples cider cosmetics biofuel",
+    "cultural symbolism and historical significance of apples"
+  ],
+  "evidence_queries": [
+    "cooking apple definition versus dessert apple",
+    "apple sauce apple butter fruit preserves recipes",
+    "UK roast pork served with apple sauce",
+    "Braeburn apples firmness baked pies and tarts",
+    "Cortland apple flesh browning rate compared to other varieties"
+  ],
+  "search_results": [
+    {
+      "title": "Cooking apple - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cooking_apple",
+      "snippet": "A cooking apple or culinary apple is an apple that is used primarily for cooking, as opposed to a dessert apple, which is eaten raw. Cooking apples are generally larger, and can be tarter than dessert varieties.",
+      "source": "en.wikipedia.org",
+      "query": "culinary uses of apples in baking and cooking",
+      "normalized_url": "https://en.wikipedia.org/wiki/Cooking_apple"
+    },
+    {
+      "title": "Your Guide to the Best Apples for Baking and Cooking - Allrecipes",
+      "url": "https://www.allrecipes.com/article/apples/",
+      "snippet": "Your Guide to the Best Apples for Baking and Cooking Learn how to choose the best apple variety for your recipe based on flavor and texture. Plus, get our best apple picking tricks and storage tips.",
+      "source": "allrecipes.com",
+      "query": "culinary uses of apples in baking and cooking",
+      "normalized_url": "https://allrecipes.com/article/apples"
+    },
+    {
+      "title": "How are apples used in food and cooking? | Britannica",
+      "url": "https://www.britannica.com/question/How-are-apples-used-in-food-and-cooking",
+      "snippet": "Apples are a versatile fruit used in diverse culinary applications. Predominantly sold as fresh fruit, they can be cooked or eaten fresh. They are frequently used as a pastry filling, with apple pie being perhaps the archetypal American dessert. In Europe, fried apples often accompany sausage or pork dishes. Apples are also processed into vinegar, juice, jelly, applesauce, and apple butter ...",
+      "source": "britannica.com",
+      "query": "culinary uses of apples in baking and cooking",
+      "normalized_url": "https://britannica.com/question/How-are-apples-used-in-food-and-cooking"
+    },
+    {
+      "title": "10 Impressive Health Benefits of Apples",
+      "url": "https://www.healthline.com/nutrition/10-health-benefits-of-apples",
+      "snippet": "Apples are rich in fiber and polyphenols, plant compounds that may help lower your chance of heart disease, type 2 diabetes, and some cancers. Eating apples may support weight loss, gut health ...",
+      "source": "healthline.com",
+      "query": "nutritional benefits and health effects of apples",
+      "normalized_url": "https://healthline.com/nutrition/10-health-benefits-of-apples"
+    },
+    {
+      "title": "Apples 101: Nutrition Facts and Health Benefits",
+      "url": "https://www.healthline.com/nutrition/foods/apples",
+      "snippet": "This is a detailed article about apples. What they are, what they look like, along with in-depth information on nutrition and health benefits.",
+      "source": "healthline.com",
+      "query": "nutritional benefits and health effects of apples",
+      "normalized_url": "https://healthline.com/nutrition/foods/apples"
+    },
+    {
+      "title": "Apples: Nutrition and Health Benefits - WebMD",
+      "url": "https://www.webmd.com/food-recipes/benefits-apples",
+      "snippet": "Apples are one of the most popular fruits to eat in the United States and around the world. Learn more about the health benefits and nutritional information about this fruit.",
+      "source": "webmd.com",
+      "query": "nutritional benefits and health effects of apples",
+      "normalized_url": "https://webmd.com/food-recipes/benefits-apples"
+    }
+  ],
+  "extracted_documents": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Cooking_apple",
+      "title": "Cooking apple - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "cleaned_text": "# Cooking apple\n\nA cooking apple or culinary apple is an apple that is used primarily for cooking, as opposed to a dessert apple , which is eaten raw. Cooking apples are generally larger, and can be tarter than dessert varieties. Some varieties have a firm flesh that does not break down much when cooked. Culinary varieties with a high acid content produce froth when cooked, which is desirable for some recipes. [ 1 ] Britain grows a large range of apples specifically for cooking. Worldwide, dual-purpose varieties (for both cooking and eating raw) are more widely grown.\n\nThere are many apples that have been cultivated to have the firmness and tartness desired for cooking. Yet each variety of apple has unique qualities, and categories such as \"cooking\" or \"eating\" are suggestive, rather than exact.\n\nHow an apple will perform once cooked is tested by simmering a half inch wedge in water until tender, then prodding to see if its shape is intact. The apple can then be tasted to see how its flavour has been maintained and if sugar should be added. [ 2 ]\n\nApples can be cooked down into sauce , apple butter , or fruit preserves . They can be baked in an oven and served with custard , and made into pies or apple crumble . In the UK roast pork is commonly served with cold apple sauce made from boiled and mashed apples.\n\nA baked apple is baked in an oven until it has become soft. The core is usually removed before baking and the resulting cavity stuffed with fruits, brown sugar , raisins , or cinnamon , and sometimes a liquor such as brandy . An apple dumpling adds a pastry crust.\n\nJohn Claudius Loudon wrote in 1842: [ 3 ]\n\n> Properties of a good apple — Apples for table are characterised by a firm pulp, elevated, poignant flavour, regular form, and beautiful colouring; those for kitchen use by the property of falling as it is technically termed, or forming in general a pulpy mass of equal consistency when baked or boiled, and by a large size. Some sorts of apples have the property of falling when green, as the Keswick , Carlisle, Hawthornden , and other codlins; and some only after being ripe, as the russet tribes. Those with this property when green are particularly valuable for affording sauces to geese early in the season, and for succeeding the gooseberry in tarts.\n\n## History\n\nPopular cooking apples in US, in the late 19th century:\n\nPopular cooking apples in early 20th century England:\n\n## Cooking apple cultivars\n\nD = Dual purpose (table + cooking); Cooking result: [ 6 ] P = puree, K = keeps shape\n\n- Blenheim Orange [ 9 ] P - K\n\n- Crab apple (primarily for jelly)\n\n- Calville Blanc d'hiver K\n\n- Calville Rouge d ́automne K\n\n- Calville Rouge d ́hiver P\n\n- Colloggett Pippin P - K\n\n- Hambledon Deux Ans P - K\n\n- King of the Pippins K D\n\n- Lane's Prince Albert [ 9 ] P\n\n- Newell-Kimzey (aka Airlie Red Flesh )\n\n- Northern greening [ 15 ]\n\n- Peasgood's Nonsuch P - K\n\n- Rome Beauty [ 13 ] [ 16 ]\n\n- Snow apple (aka Fameuse) [ 13 ]\n\n- Transparante de Croncels K\n\n## See also\n\n- List of apple cultivars\n\n## References\n\n- ↑ Geissler, Catherine; Vaughan, John A.M. (1997). The New Oxford Book of Plants . Oxford: Oxford University Press. ISBN 0-19-854825-7 .\n\n- ↑ Waters, Alice (2002). Chez Panisse Fruit (First ed.). New York: HarperCollins. p. 4. ISBN 0-06-019957-1 .\n\n- ↑ Loudon, J.C. (1842), The Suburban Horticulturist; Or, an Attempt to Teach the Science and Practice of the Culture and Management of the Kitchen, Fruit, and Forcing Garden to Those who Have Had No Previous Knowledge Or Practice in These Departments of Gardening , London: William Smith, p. 529\n\n- ↑ Downing, A.J. (1885). Fruits and Fruit-Trees of America . New York: John Wiley & Son.\n\n- ↑ Bunyard, Geo. (1906). Saunders, Geo. S (ed.). \"Foreign Competition and How to Meet It\". Journal of the Royal Horticultural Society . XXX : 5.\n\n- ↑ Morgan, Joan; Richards, Alison (1993). The Book of Apples . Brogdale Horticultural Trust. ISBN 0091777593 .\n\n- ↑ Hogg, Robert (1862). The Fruit Manual: Containing The Descriptions And Synonyms Of The Fruits And Fruit Trees Of Great Britain (2nd ed.). London: Journal of Horticulture . Retrieved 22 February 2016 – via ChestofBooks.com.\n\n- ↑ Fertig, Judith M. (2011). Prairie Home Cooking . Houghton Mifflin Harcourt. p. 69. ISBN 978-1558325821 .\n\n- Jump up to: 1 2 Thomas, Harry Higgott (1902). The Book of the Apple . J. Lane. pp. 71 .\n\n- ↑ Mulvihill, Mary (2003). Ingenious Ireland . Simon and Schuster. p. 135. ISBN 0684020947 .\n\n- ↑ \"Malus Domestic Doctor Harvey\" . Royal Horticultural Society . Retrieved 3 November 2026 .\n\n- ↑ Callery, Emma; Steel, Susannah, eds. (2012). \"Season's best apples\" . Cooking Season by Season: 1,000 Recipes to Cook Through the Year . DK. pp. 334– 335. ISBN 978-0-7566-9819-5 .\n\n- Jump up to: 1 2 3 4 5 6 Platt, Rutherford (2014). 1001 Questions Answered About Trees . Courier Dover Publications. p. 169. ISBN 978-0486167817 .\n\n- ↑ \"Apples\" . Dutch Kills CSA . 24 October 2018 . Retrieved 18 September 2024 .\n\n- ↑ Weathers, John (1901). A Practical Guide to Garden Plants . Longmans, Green. pp. 1056 –1059.\n\n- ↑ \"Apple Varieties and Their Uses\" . Knox County Farm Bureau Bulletin . Vol. IV, no. 10. October 1924. p. 6.\n\n- ↑ Gordon, Don (1991). Growing Fruit in the Upper Midwest . University of Minnesota Press. p. 47. ISBN 1452901066 .\n\n- Cripps Pink (Pink Lady)\n\n- Geheimrat Dr. Oldenburg\n\n- Gymnosporangium juniperi-virginianae\n\n- PRI disease resistant apple breeding program\n\n- Lists Countries by apple production Apple diseases\n\n- Countries by apple production\n\n- Isaac Newton's apple tree\n\n- Articles with short description\n\n- Short description is different from Wikidata\n\n- Articles needing additional references from September 2014\n\n- All articles needing additional references",
+      "paragraphs": [
+        "# Cooking apple",
+        "A cooking apple or culinary apple is an apple that is used primarily for cooking, as opposed to a dessert apple , which is eaten raw. Cooking apples are generally larger, and can be tarter than dessert varieties. Some varieties have a firm flesh that does not break down much when cooked. Culinary varieties with a high acid content produce froth when cooked, which is desirable for some recipes. [ 1 ] Britain grows a large range of apples specifically for cooking. Worldwide, dual-purpose varieties (for both cooking and eating raw) are more widely grown.",
+        "There are many apples that have been cultivated to have the firmness and tartness desired for cooking. Yet each variety of apple has unique qualities, and categories such as \"cooking\" or \"eating\" are suggestive, rather than exact.",
+        "How an apple will perform once cooked is tested by simmering a half inch wedge in water until tender, then prodding to see if its shape is intact. The apple can then be tasted to see how its flavour has been maintained and if sugar should be added. [ 2 ]",
+        "Apples can be cooked down into sauce , apple butter , or fruit preserves . They can be baked in an oven and served with custard , and made into pies or apple crumble . In the UK roast pork is commonly served with cold apple sauce made from boiled and mashed apples.",
+        "A baked apple is baked in an oven until it has become soft. The core is usually removed before baking and the resulting cavity stuffed with fruits, brown sugar , raisins , or cinnamon , and sometimes a liquor such as brandy . An apple dumpling adds a pastry crust.",
+        "John Claudius Loudon wrote in 1842: [ 3 ]",
+        "> Properties of a good apple — Apples for table are characterised by a firm pulp, elevated, poignant flavour, regular form, and beautiful colouring; those for kitchen use by the property of falling as it is technically termed, or forming in general a pulpy mass of equal consistency when baked or boiled, and by a large size. Some sorts of apples have the property of falling when green, as the Keswick , Carlisle, Hawthornden , and other codlins; and some only after being ripe, as the russet tribes. Those with this property when green are particularly valuable for affording sauces to geese early in the season, and for succeeding the gooseberry in tarts.",
+        "## History",
+        "Popular cooking apples in US, in the late 19th century:",
+        "Popular cooking apples in early 20th century England:",
+        "## Cooking apple cultivars",
+        "D = Dual purpose (table + cooking); Cooking result: [ 6 ] P = puree, K = keeps shape",
+        "- Blenheim Orange [ 9 ] P - K",
+        "- Crab apple (primarily for jelly)",
+        "- Calville Blanc d'hiver K",
+        "- Calville Rouge d ́automne K",
+        "- Calville Rouge d ́hiver P",
+        "- Colloggett Pippin P - K",
+        "- Hambledon Deux Ans P - K",
+        "- King of the Pippins K D",
+        "- Lane's Prince Albert [ 9 ] P",
+        "- Newell-Kimzey (aka Airlie Red Flesh )",
+        "- Northern greening [ 15 ]",
+        "- Peasgood's Nonsuch P - K",
+        "- Rome Beauty [ 13 ] [ 16 ]",
+        "- Snow apple (aka Fameuse) [ 13 ]",
+        "- Transparante de Croncels K",
+        "## See also",
+        "- List of apple cultivars",
+        "## References",
+        "- ↑ Geissler, Catherine; Vaughan, John A.M. (1997). The New Oxford Book of Plants . Oxford: Oxford University Press. ISBN 0-19-854825-7 .",
+        "- ↑ Waters, Alice (2002). Chez Panisse Fruit (First ed.). New York: HarperCollins. p. 4. ISBN 0-06-019957-1 .",
+        "- ↑ Loudon, J.C. (1842), The Suburban Horticulturist; Or, an Attempt to Teach the Science and Practice of the Culture and Management of the Kitchen, Fruit, and Forcing Garden to Those who Have Had No Previous Knowledge Or Practice in These Departments of Gardening , London: William Smith, p. 529",
+        "- ↑ Downing, A.J. (1885). Fruits and Fruit-Trees of America . New York: John Wiley & Son.",
+        "- ↑ Bunyard, Geo. (1906). Saunders, Geo. S (ed.). \"Foreign Competition and How to Meet It\". Journal of the Royal Horticultural Society . XXX : 5.",
+        "- ↑ Morgan, Joan; Richards, Alison (1993). The Book of Apples . Brogdale Horticultural Trust. ISBN 0091777593 .",
+        "- ↑ Hogg, Robert (1862). The Fruit Manual: Containing The Descriptions And Synonyms Of The Fruits And Fruit Trees Of Great Britain (2nd ed.). London: Journal of Horticulture . Retrieved 22 February 2016 – via ChestofBooks.com.",
+        "- ↑ Fertig, Judith M. (2011). Prairie Home Cooking . Houghton Mifflin Harcourt. p. 69. ISBN 978-1558325821 .",
+        "- Jump up to: 1 2 Thomas, Harry Higgott (1902). The Book of the Apple . J. Lane. pp. 71 .",
+        "- ↑ Mulvihill, Mary (2003). Ingenious Ireland . Simon and Schuster. p. 135. ISBN 0684020947 .",
+        "- ↑ \"Malus Domestic Doctor Harvey\" . Royal Horticultural Society . Retrieved 3 November 2026 .",
+        "- ↑ Callery, Emma; Steel, Susannah, eds. (2012). \"Season's best apples\" . Cooking Season by Season: 1,000 Recipes to Cook Through the Year . DK. pp. 334– 335. ISBN 978-0-7566-9819-5 .",
+        "- Jump up to: 1 2 3 4 5 6 Platt, Rutherford (2014). 1001 Questions Answered About Trees . Courier Dover Publications. p. 169. ISBN 978-0486167817 .",
+        "- ↑ \"Apples\" . Dutch Kills CSA . 24 October 2018 . Retrieved 18 September 2024 .",
+        "- ↑ Weathers, John (1901). A Practical Guide to Garden Plants . Longmans, Green. pp. 1056 –1059.",
+        "- ↑ \"Apple Varieties and Their Uses\" . Knox County Farm Bureau Bulletin . Vol. IV, no. 10. October 1924. p. 6.",
+        "- ↑ Gordon, Don (1991). Growing Fruit in the Upper Midwest . University of Minnesota Press. p. 47. ISBN 1452901066 .",
+        "- Cripps Pink (Pink Lady)",
+        "- Geheimrat Dr. Oldenburg",
+        "- Gymnosporangium juniperi-virginianae",
+        "- PRI disease resistant apple breeding program",
+        "- Lists Countries by apple production Apple diseases",
+        "- Countries by apple production",
+        "- Isaac Newton's apple tree",
+        "- Articles with short description",
+        "- Short description is different from Wikidata",
+        "- Articles needing additional references from September 2014",
+        "- All articles needing additional references"
+      ],
+      "word_count": 1021,
+      "is_empty": false,
+      "author": "Contributors to Wikimedia projects",
+      "publisher": "Wikimedia Foundation, Inc.",
+      "published_date": "2026-11-03T20:00:06Z",
+      "fetched_at": "2026-12-30T06:02:42.010301+00:00",
+      "outbound_links": [
+        "https://es.wikipedia.org/wiki/Manzana_de_cocina",
+        "https://fa.wikipedia.org/wiki/%D8%B3%DB%8C%D8%A8_%D9%BE%D8%AE%D8%AA%D9%86%DB%8C",
+        "https://fr.wikipedia.org/wiki/Pomme_%C3%A0_cuire",
+        "https://jv.wikipedia.org/wiki/Ngolah_apel",
+        "https://ko.wikipedia.org/wiki/%EC%BF%A0%ED%82%B9_%EC%95%A0%ED%94%8C",
+        "https://www.wikidata.org/wiki/Special:EntityPage/Q3395987#sitelinks-wikipedia",
+        "https://www.google.com/search?as_eq=wikipedia&q=%22Cooking+apple%22",
+        "https://www.google.com/search?tbm=nws&q=%22Cooking+apple%22+-wikipedia&tbs=ar:1",
+        "https://www.google.com/search?&q=%22Cooking+apple%22&tbs=bkt:s&tbm=bks",
+        "https://www.google.com/search?tbs=bks:1&q=%22Cooking+apple%22+-wikipedia",
+        "https://scholar.google.com/scholar?q=%22Cooking+apple%22",
+        "https://www.jstor.org/action/doBasicSearch?Query=%22Cooking+apple%22&acc=on&wc=on",
+        "https://books.google.com/books?id=A4lhAAAAcAAJ",
+        "http://chestofbooks.com/gardening-horticulture/Robert-Hogg/The-Fruit-Manual-Great-Britain/Apples-Part-9.html",
+        "https://books.google.com/books?id=9yA2Q0Y-uOkC&pg=PA69",
+        "https://archive.org/details/bookapple00robegoog",
+        "https://archive.org/details/bookapple00robegoog/page/n87",
+        "https://books.google.com/books?id=exics12jmtwC&pg=PA135",
+        "https://www.rhs.org.uk/plants/57856/malus-domestica-doctor-harvey-c/details",
+        "https://books.google.com/books?id=YDHIo-MY_U0C&pg=PA335",
+        "https://books.google.com/books?id=tL2fAwAAQBAJ&pg=PA169",
+        "https://www.dutchkillscsa.com/producetips/2018/10/24/apples",
+        "https://archive.org/details/apracticalguide01weatgoog",
+        "https://archive.org/details/apracticalguide01weatgoog/page/n1072",
+        "https://books.google.com/books?id=bkE5AQAAMAAJ&pg=PT82",
+        "https://books.google.com/books?id=3sl5CDqrT9MC&pg=PA47"
+      ],
+      "citation_count": 26,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://www.allrecipes.com/article/apples/",
+      "title": "Your Guide to the Best Apples for Baking and Cooking",
+      "source_domain": "allrecipes.com",
+      "cleaned_text": "# Your Guide to the Best Apples for Baking and Cooking\n\nLearn how to choose the best apple variety for your recipe based on flavor and texture. Plus, get our best apple picking tricks and storage tips.\n\nVanessa Greaves is a Senior Editor at Allrecipes with nearly two decades of experience helping home cooks gain confidence in the kitchen. A self-taught cook who grew up reading cookbooks for fun, Vanessa lives and breathes the challenges faced by busy everyday cooks to get dinner on the table.\n\nNot all apples are created equal. They come in many flavors and textures, and react to heat in different ways. That’s why the apples you choose to cook and bake with can make or break your dish. Read on to learn which apples are suited for your recipes.\n\n## Comparing Apples to Apples\n\nWith so many varieties of apples to choose from — more than 2,500 in the United States alone — no wonder it’s challenging to know which apple to use for what kind of recipe. Let’s compare some of the most popular commercially available apples to help you sort out which ones are the best apples for apple pie , the best apples for applesauce , the best apples for all-purpose baking, and more.\n\n### Braeburn\n\nBraeburns have a sweet-tart flavor, with a texture that remains firm when it’s baked. An all-purpose apple , it works well in pies and tarts where you don’t want the filling to be overly juicy.\n\n### Cortland\n\nCortlands are juicy and slightly tart, with bright red skin and snowy white flesh. They are a terrific baking apple: Great apples for pies, cobblers, and crisps . When sliced, Cortlands are a excellent for salads and cheese plates , as the flesh doesn’t brown and discolor quickly.\n\n### Empire\n\nEmpires are a cross between McIntosh and Red Delicious apples. Firm-textured and sweet-tart, the Empire is a fine all-purpose apple good for juice, sauce, pies, baking, salads, eating fresh, and drying .\n\n### Fuji\n\nFirm, crisp, and juicy, Fuji apples are among the most popular apples for eating fresh, but they’re also great for baking , as they hold their shape when they cook.\n\n### Gala\n\nA crisp, sweet apple with a mild flavor, Galas have yellow-orange skin with red striping. They’re among the best apples for applesauce, salads, eating out-of-hand, and pressing into cider .\n\n### Golden Delicious\n\nThe Golden Delicious is sweet, with a rich, mellow flavor. It is one of the best all-around cooking apples , as it maintains its shape after baking.\n\n### Granny Smith\n\nOne of the most popular tart apples, Granny Smiths are crisp and quite sour. They’re a good all-purpose cooking apple , and their flavor is enhanced when paired with sweeter, spicier apples in pies and crisps.\n\n### Gravenstein\n\nGravensteins come in red or yellow varieties, with a sweet-tart flavor and firm texture. They’re excellent apples for eating fresh as well as baking, cooking down into applesauce, and pressing into cider . They have a very short season and don’t keep well, so snap them up when you see them at a farmers’ market or farm stand.\n\n### Honeycrisp\n\nDeveloped in Minnesota, Honeycrisps are fantastic eating apples. As the name indicates, they are crisp and juicy, with a honey-sweet and tart flavor. Honeycrisps are also good for baking and applesauce .\n\n### Ida Red\n\nA very old variety, Ida Reds have a tangy flavor and a flesh that is sometimes tinted a rosy pink. Ida Red apples make beautiful applesauce : cook the apples with the skins on and strain the sauce to get the best pink color. Ida Reds keep their shape during baking and are also excellent in salads and for freezing.\n\n### Jonagold\n\nA blend of Jonathan and Golden Delicious apples, Jonagolds have a tangy-sweet flavor. With a yellow-green base and a blush stripe, is excellent both for eating fresh and for cooking .\n\n### Jonathan\n\nJonathans are quite tart, with a rich, slightly spicy apple flavor. They hold their shape well when baked . They are also good in salads and for applesauce .\n\n### Macoun\n\nSweet and aromatic, Macouns are excellent for snacking, in salads and for sauce . With bright red skin and juicy white flesh, they make an attractive apple on a cheese plate.\n\n### McIntosh\n\nA classic bright red apple with green undertones, juicy, crisp McIntoshes tend to break down when cooked. They are delicious eaten out of hand or in sauce, and are best paired with Golden Delicious or other apples in pies and other baked goods .\n\n### Mutsu (Crispin)\n\nThis large, yellow-green fruit is very juicy and super crisp. It has a sweet, refreshing flavor and is great for fresh eating, salads, freezing, sauce, and baking .\n\n### Northern Spy\n\nThis late-season apple has a crisp, white, juicy flesh with a sweet-tart flavor. A great storage apple, it’s also perfect for baking and juicing .\n\n### Winesap\n\nThe Winesap is very firm and aromatic, with a spicy bite. A sweet-flavored apple, Winesaps are good in sauces and for baking .\n\n## More About Apples\n\nEven though some apples are better suited for certain kinds of recipes than others, you don’t have to limit yourself to using just one kind of apple when you’re cooking or baking. Many cooks like to use a mixture of apples to get more complex flavors and textures.\n\nIf you’re buying apples during autumn’s apple season at farmers’ markets and specialty grocers, you have a better chance of finding regional and heirloom varieties. Be sure to ask the grower how they work in recipes.\n\n## How to Store Apples\n\nThough they’re at their best when they’re freshly picked in autumn, apples that ship and store well are available year-round. When you get them home, store in a dry, cool place. They’ll keep best if the individual apples don’t touch: It’s true, one bad apple spoils the bunch. If you store them in the fridge, keep them away from lettuce and other delicate produce, as the ethylene gas naturally produced by apples causes fruits and vegetables to ripen and/or spoil faster. Read more about how to store apples .\n\nCheck out our collection of Apple Recipes .\n\n- Check out 12 apple desserts that are easier than pie .",
+      "paragraphs": [
+        "# Your Guide to the Best Apples for Baking and Cooking",
+        "Learn how to choose the best apple variety for your recipe based on flavor and texture. Plus, get our best apple picking tricks and storage tips.",
+        "Vanessa Greaves is a Senior Editor at Allrecipes with nearly two decades of experience helping home cooks gain confidence in the kitchen. A self-taught cook who grew up reading cookbooks for fun, Vanessa lives and breathes the challenges faced by busy everyday cooks to get dinner on the table.",
+        "Not all apples are created equal. They come in many flavors and textures, and react to heat in different ways. That’s why the apples you choose to cook and bake with can make or break your dish. Read on to learn which apples are suited for your recipes.",
+        "## Comparing Apples to Apples",
+        "With so many varieties of apples to choose from — more than 2,500 in the United States alone — no wonder it’s challenging to know which apple to use for what kind of recipe. Let’s compare some of the most popular commercially available apples to help you sort out which ones are the best apples for apple pie , the best apples for applesauce , the best apples for all-purpose baking, and more.",
+        "### Braeburn",
+        "Braeburns have a sweet-tart flavor, with a texture that remains firm when it’s baked. An all-purpose apple , it works well in pies and tarts where you don’t want the filling to be overly juicy.",
+        "### Cortland",
+        "Cortlands are juicy and slightly tart, with bright red skin and snowy white flesh. They are a terrific baking apple: Great apples for pies, cobblers, and crisps . When sliced, Cortlands are a excellent for salads and cheese plates , as the flesh doesn’t brown and discolor quickly.",
+        "### Empire",
+        "Empires are a cross between McIntosh and Red Delicious apples. Firm-textured and sweet-tart, the Empire is a fine all-purpose apple good for juice, sauce, pies, baking, salads, eating fresh, and drying .",
+        "### Fuji",
+        "Firm, crisp, and juicy, Fuji apples are among the most popular apples for eating fresh, but they’re also great for baking , as they hold their shape when they cook.",
+        "### Gala",
+        "A crisp, sweet apple with a mild flavor, Galas have yellow-orange skin with red striping. They’re among the best apples for applesauce, salads, eating out-of-hand, and pressing into cider .",
+        "### Golden Delicious",
+        "The Golden Delicious is sweet, with a rich, mellow flavor. It is one of the best all-around cooking apples , as it maintains its shape after baking.",
+        "### Granny Smith",
+        "One of the most popular tart apples, Granny Smiths are crisp and quite sour. They’re a good all-purpose cooking apple , and their flavor is enhanced when paired with sweeter, spicier apples in pies and crisps.",
+        "### Gravenstein",
+        "Gravensteins come in red or yellow varieties, with a sweet-tart flavor and firm texture. They’re excellent apples for eating fresh as well as baking, cooking down into applesauce, and pressing into cider . They have a very short season and don’t keep well, so snap them up when you see them at a farmers’ market or farm stand.",
+        "### Honeycrisp",
+        "Developed in Minnesota, Honeycrisps are fantastic eating apples. As the name indicates, they are crisp and juicy, with a honey-sweet and tart flavor. Honeycrisps are also good for baking and applesauce .",
+        "### Ida Red",
+        "A very old variety, Ida Reds have a tangy flavor and a flesh that is sometimes tinted a rosy pink. Ida Red apples make beautiful applesauce : cook the apples with the skins on and strain the sauce to get the best pink color. Ida Reds keep their shape during baking and are also excellent in salads and for freezing.",
+        "### Jonagold",
+        "A blend of Jonathan and Golden Delicious apples, Jonagolds have a tangy-sweet flavor. With a yellow-green base and a blush stripe, is excellent both for eating fresh and for cooking .",
+        "### Jonathan",
+        "Jonathans are quite tart, with a rich, slightly spicy apple flavor. They hold their shape well when baked . They are also good in salads and for applesauce .",
+        "### Macoun",
+        "Sweet and aromatic, Macouns are excellent for snacking, in salads and for sauce . With bright red skin and juicy white flesh, they make an attractive apple on a cheese plate.",
+        "### McIntosh",
+        "A classic bright red apple with green undertones, juicy, crisp McIntoshes tend to break down when cooked. They are delicious eaten out of hand or in sauce, and are best paired with Golden Delicious or other apples in pies and other baked goods .",
+        "### Mutsu (Crispin)",
+        "This large, yellow-green fruit is very juicy and super crisp. It has a sweet, refreshing flavor and is great for fresh eating, salads, freezing, sauce, and baking .",
+        "### Northern Spy",
+        "This late-season apple has a crisp, white, juicy flesh with a sweet-tart flavor. A great storage apple, it’s also perfect for baking and juicing .",
+        "### Winesap",
+        "The Winesap is very firm and aromatic, with a spicy bite. A sweet-flavored apple, Winesaps are good in sauces and for baking .",
+        "## More About Apples",
+        "Even though some apples are better suited for certain kinds of recipes than others, you don’t have to limit yourself to using just one kind of apple when you’re cooking or baking. Many cooks like to use a mixture of apples to get more complex flavors and textures.",
+        "If you’re buying apples during autumn’s apple season at farmers’ markets and specialty grocers, you have a better chance of finding regional and heirloom varieties. Be sure to ask the grower how they work in recipes.",
+        "## How to Store Apples",
+        "Though they’re at their best when they’re freshly picked in autumn, apples that ship and store well are available year-round. When you get them home, store in a dry, cool place. They’ll keep best if the individual apples don’t touch: It’s true, one bad apple spoils the bunch. If you store them in the fridge, keep them away from lettuce and other delicate produce, as the ethylene gas naturally produced by apples causes fruits and vegetables to ripen and/or spoil faster. Read more about how to store apples .",
+        "Check out our collection of Apple Recipes .",
+        "- Check out 12 apple desserts that are easier than pie ."
+      ],
+      "word_count": 1052,
+      "is_empty": false,
+      "author": "https://www.facebook.com/allrecipes",
+      "publisher": "Allrecipes",
+      "published_date": "2021-08-19T11:45:00-04:00",
+      "fetched_at": "2026-12-30T06:02:44.367137+00:00",
+      "outbound_links": [
+        "https://www.google.com/preferences/favorites?q=allrecipes.com"
+      ],
+      "citation_count": 1,
+      "has_editorial_signals": true,
+      "editorial_notes": [
+        "Mentions 'editorial guidelines'"
+      ],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://www.britannica.com/question/How-are-apples-used-in-food-and-cooking",
+      "title": "How are apples used in food and cooking?  | Britannica",
+      "source_domain": "britannica.com",
+      "cleaned_text": "An apple is the fruit of the apple tree, Malus domestica , a widely cultivated plant of the rose family ( Rosaceae ). The modern apple is believed to have been domesticated from a wild apple, M. sieversii , in the Tien Shan mountains in Central Asia. The apple itself is a pome, a type of fleshy fruit. When harvested, apples are usually roundish, 5–10 cm (2–4 inches) in diameter, and some shade of red, green, or yellow. They are predominantly grown for sale as fresh fruit, though also used commercially for vinegar, juice, and other applications.",
+      "paragraphs": [
+        "An apple is the fruit of the apple tree, Malus domestica , a widely cultivated plant of the rose family ( Rosaceae ). The modern apple is believed to have been domesticated from a wild apple, M. sieversii , in the Tien Shan mountains in Central Asia. The apple itself is a pome, a type of fleshy fruit. When harvested, apples are usually roundish, 5–10 cm (2–4 inches) in diameter, and some shade of red, green, or yellow. They are predominantly grown for sale as fresh fruit, though also used commercially for vinegar, juice, and other applications."
+      ],
+      "word_count": 97,
+      "is_empty": false,
+      "author": "",
+      "publisher": "Encyclopedia Britannica",
+      "published_date": "2026-11-21T00:00:00CST",
+      "fetched_at": "2026-12-30T06:02:50.670623+00:00",
+      "outbound_links": [],
+      "citation_count": 0,
+      "has_editorial_signals": true,
+      "editorial_notes": [
+        "Mentions 'fact-checked by'"
+      ],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://www.simplyrecipes.com/recipes/apple_butter/",
+      "title": "You’ll Want to Spread This Spiced Apple Butter On Almost Everything",
+      "source_domain": "simplyrecipes.com",
+      "cleaned_text": "# Apple Butter\n\nFill your house with the aroma of cooking apples and spices and make this delicious apple butter.\n\n- Applesauce vs Apple Butter\n\n- Slow Cooker or Microwave\n\n### Why Make This\n\n- You won’t need to peel or core the apples, saving you time and effort right from the start.\n\n- Caramelized sugars from slow cooking give this apple butter a deep flavor and beautiful color.\n\n- The recipe includes instructions for canning, so you can preserve your batch to enjoy all year.\n\nIt’s hard to find any apple butter, let alone good apple butter in the grocery store these days. Making apple butter is a great way to preserve the fruits of an apple harvest.\n\n## What is Apple Butter?\n\nApple butter is made by slowly cooking pureed apples for over an hour. The sugars in the apples caramelize as the puree cooks, giving the apple butter its rich, sweet flavor and dark color.\n\nIn contrast to what the name implies, there is no “butter” in apple butter. The name comes from its smooth and buttery texture. Apple butter is delicious on buttered toast.\n\nSimply Recipes / Ciara Kehoe\n\n## Apple Cores Add Pectin for Body\n\nAlthough apple butter takes time to make, the upfront part is easy. You do not have to peel or core the apples.\n\nThe pectin for firming up the resulting apple butter resides mostly in the cores and there is a lot of flavor in the apple peels. After the first cooking, these parts get discarded as the pulp is run through a food mill.\n\nThis recipe produces a traditional apple butter, which is both sweet and sour, the addition of cider vinegar just intensifying the flavor and giving it its tangy edge. It’s seasoned with cinnamon, cloves, allspice and lemon.\n\n## The Difference Between Applesauce and Apple Butter\n\nApple butter is a smoother, more concentrated form of applesauce . The methods for making the two both start out similarly, by slow-cooking apples until they’re soft and mushy. Applesauce will be ready at this saucy stage, sometimes with the addition of sugar and/or spices to flavor it. But to make apple butter, you puree the stewed apples and cook them down further so more liquid evaporates and the apples caramelize.\n\n## Alternatives to Stovetop Cooking\n\nDon’t love standing at the stove stirring for ages? These two methods are way more hands-off.\n\n- Microwave: Instead of cooking the seasoned puree on the stovetop in Step 5, cook it uncovered in a microwave, on medium heat setting to simmer, for around 30 minutes. If you do this, monitor the cooking every 5 or 10 minutes. Microwaves vary in their power.\n\n- Slow cooker: In Step 5, transfer the seasoned puree to a slow cooker. Cook on low with the lid ajar (lay spoons across the cooker and set the lid on top) so steam can escape. Stir once every hour or so. Depending on your cooker, it could take up to 5 hours for the apple butter to cook down.\n\n## Storing and Freezing Apple Butter\n\n- Fresh apple butter will keep in the fridge for at least couple of weeks, if not longer.\n\n- Sealed, water-bathed canned jars of apple butter will keep for years in the pantry (they’re best used within a year, though). Once opened, they’ll also keep for weeks in the refrigerator.\n\n- Frozen apple butter will keep up to a year.\n\n## More Recipes for Peak Apple Season\n\n- Mile-High Deep Dish Apple Pie\n\nWhile some apple butters are sweet, concentrated versions of applesauce, this recipe produces one with a sweet and sour, deep rich flavor. It’s on the tart side. If you prefer apple butter on the sweeter side, we recommend trying a different recipe.\n\nGravenstein are the best apples to use for apple butter, if you can find them. They usually ripen mid summer. Granny Smiths work well too.\n\nWe offer detailed directions for water bath canning in the recipe below, but please note: For this recipe to be safe for canning, the sugar levels should not be reduced lower than to 1/3 cup sugar per 1 cup apple pulp.\n\n## Ingredients\n\n- 4 pounds good cooking apples (we use Granny Smith or Gravenstein)\n\n- 1 cup apple cider vinegar\n\n- Sugar (about 4 cups , see cooking instructions)\n\n- 1/2 teaspoon ground cloves\n\n- 1 tablespoon lemon zest\n\n- 3 tablespoons lemon juice\n\n## Directions\n\n- Quarter the apples: Cut the apples into quarters without peeling or coring them. Much of the pectin is in the cores and flavor in the peels. Cut out damaged parts. Simply Recipes / Ciara Kehoe\n\n### Quarter the apples:\n\nCut the apples into quarters without peeling or coring them. Much of the pectin is in the cores and flavor in the peels. Cut out damaged parts.\n\n- Cook the apples: Put the quartered apples into large pot, add the vinegar and water, cover, bring to a boil, reduce heat to simmer, cook until apples are soft, about 20 minutes. Remove from heat. Simply Recipes / Ciara Kehoe\n\n### Cook the apples:\n\nPut the quartered apples into large pot, add the vinegar and water, cover, bring to a boil, reduce heat to simmer, cook until apples are soft, about 20 minutes. Remove from heat.\n\n- Push the apples through a food mill: Ladle cooked apple mixture (apples and liquid) into a food mill or chinois sieve set over a large (8 cup) measuring cup pourer, and use a pestle to press the pulp through into the measuring cup below. Simply Recipes / Ciara Kehoe Simply Recipes / Ciara Kehoe\n\n### Push the apples through a food mill:\n\nLadle cooked apple mixture (apples and liquid) into a food mill or chinois sieve set over a large (8 cup) measuring cup pourer, and use a pestle to press the pulp through into the measuring cup below.\n\n- Add sugar, spices, lemon zest, and juice: Measure resulting apple pulp. Add 1/3 to 1/2 cup of sugar for each cup of apple pulp. Stir to dissolve sugar. Add cinnamon, ground cloves, allspice, lemon zest, lemon juice, and a pinch of salt. Taste and adjust seasonings if necessary. Simply Recipes / Ciara Kehoe\n\n### Add sugar, spices, lemon zest, and juice:\n\nMeasure resulting apple pulp. Add 1/3 to 1/2 cup of sugar for each cup of apple pulp. Stir to dissolve sugar. Add cinnamon, ground cloves, allspice, lemon zest, lemon juice, and a pinch of salt. Taste and adjust seasonings if necessary.\n\n- Cook the apple mixture and stir often: Cook the apple sugar mixture uncovered in an 8-quart, wide, thick-bottomed pot over medium-low heat, stirring often to prevent burning. Scrape the bottom of the pot as you stir to make sure a crust is not forming. Cook until thick, smooth, and dark brown in color (about 1 to 2 hours). A small bit spooned onto a chilled (in the freezer) plate will be thick, not runny. You can also cook the puree on low heat, stirring only occasionally, but this will take much longer as stirring encourages evaporation. (Note the wider the pan the better, as there is more surface for evaporation.) If you went with the lower amount of sugar, taste the apple butter and add a little more sugar if you think it needs it. Simply Recipes / Ciara Kehoe Simply Recipes / Ciara Kehoe\n\n### Cook the apple mixture and stir often:\n\nCook the apple sugar mixture uncovered in an 8-quart, wide, thick-bottomed pot over medium-low heat, stirring often to prevent burning. Scrape the bottom of the pot as you stir to make sure a crust is not forming.\n\nCook until thick, smooth, and dark brown in color (about 1 to 2 hours). A small bit spooned onto a chilled (in the freezer) plate will be thick, not runny.\n\nYou can also cook the puree on low heat, stirring only occasionally, but this will take much longer as stirring encourages evaporation. (Note the wider the pan the better, as there is more surface for evaporation.)\n\nIf you went with the lower amount of sugar, taste the apple butter and add a little more sugar if you think it needs it.\n\n### Give Your Apple Butter a Rest\n\nTry giving this apple butter a day two to age before you enjoy it. On the day it’s made, it can taste quite sharp. After a few days, it mellows out and the flavors meld.\n\n## How To Can the Apple Butter\n\n- Prep the canning jars: Midway through cooking the apple butter down, place a steamer rack in a large stockpot, and place 6 to 8 (8-ounce) canning jars on the rack. Fill the jars and the pot with water up to the rim of the jars. Bring to a boil and reduce to a simmer. Wash the lids in hot, soapy water. Because the jars will be processed in a water bath for 10 minutes, you do not need to sterilize the jars. They do, however, need to be warm.\n\n### Prep the canning jars:\n\nMidway through cooking the apple butter down, place a steamer rack in a large stockpot, and place 6 to 8 (8-ounce) canning jars on the rack. Fill the jars and the pot with water up to the rim of the jars.\n\nBring to a boil and reduce to a simmer.\n\nWash the lids in hot, soapy water.\n\nBecause the jars will be processed in a water bath for 10 minutes, you do not need to sterilize the jars. They do, however, need to be warm.\n\n- Pour the apple butter into hot jars and seal: Remove the jars from the water bath using jar lifters. Fill the hot jars with the hot apple butter, leaving 1/4 inch headspace. Screw on the lids so they are fingertip tight. Lower the jars into the boiling water bath. If needed, add enough water to cover the tops of the jars with at least 1 inch of water. When the water returns to a boil, process in the water bath for 10 minutes. Remove the jars from the water bath and set on a clean dishtowel. As the jars cool, you should hear the lids “popping” as they seal the jars. Simply Recipes / Ciara Kehoe\n\n### Pour the apple butter into hot jars and seal:\n\nRemove the jars from the water bath using jar lifters. Fill the hot jars with the hot apple butter, leaving 1/4 inch headspace. Screw on the lids so they are fingertip tight.\n\nLower the jars into the boiling water bath. If needed, add enough water to cover the tops of the jars with at least 1 inch of water. When the water returns to a boil, process in the water bath for 10 minutes.\n\nRemove the jars from the water bath and set on a clean dishtowel. As the jars cool, you should hear the lids “popping” as they seal the jars.\n\n- Enjoy! Simply Recipes / Ciara Kehoe\n\n## Nutrition Facts (per serving)\n\n* Percent Daily Values are based on a 2,000 calorie diet. Your daily values may be higher or lower depending on your calorie needs.\n\n## Reviews (271)\n\nCheck out our Community Guidelines about reviews.",
+      "paragraphs": [
+        "# Apple Butter",
+        "Fill your house with the aroma of cooking apples and spices and make this delicious apple butter.",
+        "- Applesauce vs Apple Butter",
+        "- Slow Cooker or Microwave",
+        "### Why Make This",
+        "- You won’t need to peel or core the apples, saving you time and effort right from the start.",
+        "- Caramelized sugars from slow cooking give this apple butter a deep flavor and beautiful color.",
+        "- The recipe includes instructions for canning, so you can preserve your batch to enjoy all year.",
+        "It’s hard to find any apple butter, let alone good apple butter in the grocery store these days. Making apple butter is a great way to preserve the fruits of an apple harvest.",
+        "## What is Apple Butter?",
+        "Apple butter is made by slowly cooking pureed apples for over an hour. The sugars in the apples caramelize as the puree cooks, giving the apple butter its rich, sweet flavor and dark color.",
+        "In contrast to what the name implies, there is no “butter” in apple butter. The name comes from its smooth and buttery texture. Apple butter is delicious on buttered toast.",
+        "Simply Recipes / Ciara Kehoe",
+        "## Apple Cores Add Pectin for Body",
+        "Although apple butter takes time to make, the upfront part is easy. You do not have to peel or core the apples.",
+        "The pectin for firming up the resulting apple butter resides mostly in the cores and there is a lot of flavor in the apple peels. After the first cooking, these parts get discarded as the pulp is run through a food mill.",
+        "This recipe produces a traditional apple butter, which is both sweet and sour, the addition of cider vinegar just intensifying the flavor and giving it its tangy edge. It’s seasoned with cinnamon, cloves, allspice and lemon.",
+        "## The Difference Between Applesauce and Apple Butter",
+        "Apple butter is a smoother, more concentrated form of applesauce . The methods for making the two both start out similarly, by slow-cooking apples until they’re soft and mushy. Applesauce will be ready at this saucy stage, sometimes with the addition of sugar and/or spices to flavor it. But to make apple butter, you puree the stewed apples and cook them down further so more liquid evaporates and the apples caramelize.",
+        "## Alternatives to Stovetop Cooking",
+        "Don’t love standing at the stove stirring for ages? These two methods are way more hands-off.",
+        "- Microwave: Instead of cooking the seasoned puree on the stovetop in Step 5, cook it uncovered in a microwave, on medium heat setting to simmer, for around 30 minutes. If you do this, monitor the cooking every 5 or 10 minutes. Microwaves vary in their power.",
+        "- Slow cooker: In Step 5, transfer the seasoned puree to a slow cooker. Cook on low with the lid ajar (lay spoons across the cooker and set the lid on top) so steam can escape. Stir once every hour or so. Depending on your cooker, it could take up to 5 hours for the apple butter to cook down.",
+        "## Storing and Freezing Apple Butter",
+        "- Fresh apple butter will keep in the fridge for at least couple of weeks, if not longer.",
+        "- Sealed, water-bathed canned jars of apple butter will keep for years in the pantry (they’re best used within a year, though). Once opened, they’ll also keep for weeks in the refrigerator.",
+        "- Frozen apple butter will keep up to a year.",
+        "## More Recipes for Peak Apple Season",
+        "- Mile-High Deep Dish Apple Pie",
+        "While some apple butters are sweet, concentrated versions of applesauce, this recipe produces one with a sweet and sour, deep rich flavor. It’s on the tart side. If you prefer apple butter on the sweeter side, we recommend trying a different recipe.",
+        "Gravenstein are the best apples to use for apple butter, if you can find them. They usually ripen mid summer. Granny Smiths work well too.",
+        "We offer detailed directions for water bath canning in the recipe below, but please note: For this recipe to be safe for canning, the sugar levels should not be reduced lower than to 1/3 cup sugar per 1 cup apple pulp.",
+        "## Ingredients",
+        "- 4 pounds good cooking apples (we use Granny Smith or Gravenstein)",
+        "- 1 cup apple cider vinegar",
+        "- Sugar (about 4 cups , see cooking instructions)",
+        "- 1/2 teaspoon ground cloves",
+        "- 1 tablespoon lemon zest",
+        "- 3 tablespoons lemon juice",
+        "## Directions",
+        "- Quarter the apples: Cut the apples into quarters without peeling or coring them. Much of the pectin is in the cores and flavor in the peels. Cut out damaged parts. Simply Recipes / Ciara Kehoe",
+        "### Quarter the apples:",
+        "Cut the apples into quarters without peeling or coring them. Much of the pectin is in the cores and flavor in the peels. Cut out damaged parts.",
+        "- Cook the apples: Put the quartered apples into large pot, add the vinegar and water, cover, bring to a boil, reduce heat to simmer, cook until apples are soft, about 20 minutes. Remove from heat. Simply Recipes / Ciara Kehoe",
+        "### Cook the apples:",
+        "Put the quartered apples into large pot, add the vinegar and water, cover, bring to a boil, reduce heat to simmer, cook until apples are soft, about 20 minutes. Remove from heat.",
+        "- Push the apples through a food mill: Ladle cooked apple mixture (apples and liquid) into a food mill or chinois sieve set over a large (8 cup) measuring cup pourer, and use a pestle to press the pulp through into the measuring cup below. Simply Recipes / Ciara Kehoe Simply Recipes / Ciara Kehoe",
+        "### Push the apples through a food mill:",
+        "Ladle cooked apple mixture (apples and liquid) into a food mill or chinois sieve set over a large (8 cup) measuring cup pourer, and use a pestle to press the pulp through into the measuring cup below.",
+        "- Add sugar, spices, lemon zest, and juice: Measure resulting apple pulp. Add 1/3 to 1/2 cup of sugar for each cup of apple pulp. Stir to dissolve sugar. Add cinnamon, ground cloves, allspice, lemon zest, lemon juice, and a pinch of salt. Taste and adjust seasonings if necessary. Simply Recipes / Ciara Kehoe",
+        "### Add sugar, spices, lemon zest, and juice:",
+        "Measure resulting apple pulp. Add 1/3 to 1/2 cup of sugar for each cup of apple pulp. Stir to dissolve sugar. Add cinnamon, ground cloves, allspice, lemon zest, lemon juice, and a pinch of salt. Taste and adjust seasonings if necessary.",
+        "- Cook the apple mixture and stir often: Cook the apple sugar mixture uncovered in an 8-quart, wide, thick-bottomed pot over medium-low heat, stirring often to prevent burning. Scrape the bottom of the pot as you stir to make sure a crust is not forming. Cook until thick, smooth, and dark brown in color (about 1 to 2 hours). A small bit spooned onto a chilled (in the freezer) plate will be thick, not runny. You can also cook the puree on low heat, stirring only occasionally, but this will take much longer as stirring encourages evaporation. (Note the wider the pan the better, as there is more surface for evaporation.) If you went with the lower amount of sugar, taste the apple butter and add a little more sugar if you think it needs it. Simply Recipes / Ciara Kehoe Simply Recipes / Ciara Kehoe",
+        "### Cook the apple mixture and stir often:",
+        "Cook the apple sugar mixture uncovered in an 8-quart, wide, thick-bottomed pot over medium-low heat, stirring often to prevent burning. Scrape the bottom of the pot as you stir to make sure a crust is not forming.",
+        "Cook until thick, smooth, and dark brown in color (about 1 to 2 hours). A small bit spooned onto a chilled (in the freezer) plate will be thick, not runny.",
+        "You can also cook the puree on low heat, stirring only occasionally, but this will take much longer as stirring encourages evaporation. (Note the wider the pan the better, as there is more surface for evaporation.)",
+        "If you went with the lower amount of sugar, taste the apple butter and add a little more sugar if you think it needs it.",
+        "### Give Your Apple Butter a Rest",
+        "Try giving this apple butter a day two to age before you enjoy it. On the day it’s made, it can taste quite sharp. After a few days, it mellows out and the flavors meld.",
+        "## How To Can the Apple Butter",
+        "- Prep the canning jars: Midway through cooking the apple butter down, place a steamer rack in a large stockpot, and place 6 to 8 (8-ounce) canning jars on the rack. Fill the jars and the pot with water up to the rim of the jars. Bring to a boil and reduce to a simmer. Wash the lids in hot, soapy water. Because the jars will be processed in a water bath for 10 minutes, you do not need to sterilize the jars. They do, however, need to be warm.",
+        "### Prep the canning jars:",
+        "Midway through cooking the apple butter down, place a steamer rack in a large stockpot, and place 6 to 8 (8-ounce) canning jars on the rack. Fill the jars and the pot with water up to the rim of the jars.",
+        "Bring to a boil and reduce to a simmer.",
+        "Wash the lids in hot, soapy water.",
+        "Because the jars will be processed in a water bath for 10 minutes, you do not need to sterilize the jars. They do, however, need to be warm.",
+        "- Pour the apple butter into hot jars and seal: Remove the jars from the water bath using jar lifters. Fill the hot jars with the hot apple butter, leaving 1/4 inch headspace. Screw on the lids so they are fingertip tight. Lower the jars into the boiling water bath. If needed, add enough water to cover the tops of the jars with at least 1 inch of water. When the water returns to a boil, process in the water bath for 10 minutes. Remove the jars from the water bath and set on a clean dishtowel. As the jars cool, you should hear the lids “popping” as they seal the jars. Simply Recipes / Ciara Kehoe",
+        "### Pour the apple butter into hot jars and seal:",
+        "Remove the jars from the water bath using jar lifters. Fill the hot jars with the hot apple butter, leaving 1/4 inch headspace. Screw on the lids so they are fingertip tight.",
+        "Lower the jars into the boiling water bath. If needed, add enough water to cover the tops of the jars with at least 1 inch of water. When the water returns to a boil, process in the water bath for 10 minutes.",
+        "Remove the jars from the water bath and set on a clean dishtowel. As the jars cool, you should hear the lids “popping” as they seal the jars.",
+        "- Enjoy! Simply Recipes / Ciara Kehoe",
+        "## Nutrition Facts (per serving)",
+        "* Percent Daily Values are based on a 2,000 calorie diet. Your daily values may be higher or lower depending on your calorie needs.",
+        "## Reviews (271)",
+        "Check out our Community Guidelines about reviews."
+      ],
+      "word_count": 1873,
+      "is_empty": false,
+      "author": "https://www.facebook.com/simplyrecipes",
+      "publisher": "Simply Recipes",
+      "published_date": "2026-07-06T15:37:05-04:00",
+      "fetched_at": "2026-12-30T06:03:14.902137+00:00",
+      "outbound_links": [],
+      "citation_count": 0,
+      "has_editorial_signals": true,
+      "editorial_notes": [
+        "Mentions 'editorial guidelines'"
+      ],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://theviewfromgreatisland.com/fall-apple-preserves/",
+      "title": "Fall Apple Preserves",
+      "source_domain": "theviewfromgreatisland.com",
+      "cleaned_text": "> My seasonal apple preserves are classic recipes that let you hold on to apple season throughout the year. These apple jams, jellies, sauces, and butters are easy and so delicious!\n\n### MY LATEST VIDEOS\n\n### Don't Lose This Recipe!\n\nEnter your email and I'll send it to you!\n\n## it’s all apples, all the time in the Great Island kitchen right now\n\nWe’ve found bags of crisp Macintosh at the supermarket, and all kinds of heirloom varieties at the local pick-your-own orchard. We love apple brats and cider doughnuts , of course, but I always look forward to my first batch of apple butter every season. Most of my apple preserve recipes are formulated for small batches and are intended for the refrigerator or freezer so plan on making multiples this season!\n\n## Easy Apple Butter Recipe\n\nPerfect golden caramel apple butter you can make in about an hour ~ ditch the slow cooker, this recipe is fast and fabulous!\n\n> This is great! I’m going to make your cranberry butter recipe as soon as I can buy cranberries! ~ Chef Mimi\n\n## Apple Hot Pepper Jelly\n\nSweet and spicy apple pepper jelly is irresistible with cream cheese and crackers, this classic apple preserve makes a thoughtful host gift, too!\n\n> I’m a hot pepper lover and this is possibly my favorite ever. I love that I can customize the level of heat!! ~Eddie\n\n## one hour no sugar apple butter\n\nMy One Hour No Sugar Apple Butter Recipe is a healthy small batch fruit butter that has the flavor of fresh apples with just a hint of spice, and best of all, this fresh fruit spread is ready in an hour!\n\n> Omg I was craving apple butter the other day and stumbled on your recipe, it is so incredibly silky! I’m making another batch today. ~ Jan\n\n## mulled cider jelly\n\nMy Mulled Cider Jelly is a beautifully golden spiced apple jelly that’s a fabulous addition to a fall cheese plate, or a simple turkey sandwich. It’s super quick to make, and it can be water bath canned for gift giving.\n\n> I made this for neighbor gifts this year and it turned out wonderful!! I had never made jelly before I tried your Hot Pepper Jelly back in the summer. This one was just as easy! Thank you!! ~ Sharon\n\n## french apple jam\n\nThis unique small batch French apple preserve is simple to make, has a gorgeous golden color, a fresh apple flavor, a chunky texture, and a surprise hint of spice from the cardamom.\n\n> Excellent recipe: we’ve made this twice. It’s the prettiest jam in our pantry! ~ Kelly\n\n## crock pot cranberry apple butter\n\nCrock Pot Cranberry Apple Butter is an easy, no sugar fruit spread for toast, biscuits, muffins, and scones. We always have a jar on our Thanksgiving table. Apple preserves don’t come prettier!\n\n> This is fantastic! I’ve never made anything like it so I was a little frightened, but it was so easy! I love that the only sweetener is honey – guilt free yumminess! ~ Colleen\n\n## 20 minute pink applesauce\n\nThis 20 Minute Pink Applesauce recipe adds the perfect hint of sweetness to every meal, whether it’s a holiday feast or simple weeknight dinner ~ and just look at that pretty rosy color!\n\n> Made this and my kids went wild for it, thank you! ~ Barbara\n\n## how to make apple butter from apple sauce\n\nOnce you know how to make apple butter from a jar of apple sauce you’ll wonder how you ever lived without this easy hack. Apple butter is one of the joys of fall, but those little jars are expensive, and it takes forever to make it from scratch. This silky apple butter recipe is ready in a fraction of the time, and cost!\n\n> I made this early this morning and enjoyed it on toast for breakfast. It was so good! I look forward to having it on oatmeal as well. Next I’m trying the Cranberry Apple Butter. ~ Judi\n\n## Old Fashioned Spiced Crab Apples\n\nOld Fashioned Spiced Crab Apples is a vintage pickled apple recipe that makes the perfect fall side dish and a must at Thanksgiving!\n\n> Thank you for this. I actually have a jar of this beautiful looking preserve. My grandmother used to do this! I loved it as a kid, it is so delicious with cinnamon stick added to the brine. ~ Kennedy\n\n### more apple recipes to try\n\n- Jams, Jellies, & Chutneys",
+      "paragraphs": [
+        "> My seasonal apple preserves are classic recipes that let you hold on to apple season throughout the year. These apple jams, jellies, sauces, and butters are easy and so delicious!",
+        "### MY LATEST VIDEOS",
+        "### Don't Lose This Recipe!",
+        "Enter your email and I'll send it to you!",
+        "## it’s all apples, all the time in the Great Island kitchen right now",
+        "We’ve found bags of crisp Macintosh at the supermarket, and all kinds of heirloom varieties at the local pick-your-own orchard. We love apple brats and cider doughnuts , of course, but I always look forward to my first batch of apple butter every season. Most of my apple preserve recipes are formulated for small batches and are intended for the refrigerator or freezer so plan on making multiples this season!",
+        "## Easy Apple Butter Recipe",
+        "Perfect golden caramel apple butter you can make in about an hour ~ ditch the slow cooker, this recipe is fast and fabulous!",
+        "> This is great! I’m going to make your cranberry butter recipe as soon as I can buy cranberries! ~ Chef Mimi",
+        "## Apple Hot Pepper Jelly",
+        "Sweet and spicy apple pepper jelly is irresistible with cream cheese and crackers, this classic apple preserve makes a thoughtful host gift, too!",
+        "> I’m a hot pepper lover and this is possibly my favorite ever. I love that I can customize the level of heat!! ~Eddie",
+        "## one hour no sugar apple butter",
+        "My One Hour No Sugar Apple Butter Recipe is a healthy small batch fruit butter that has the flavor of fresh apples with just a hint of spice, and best of all, this fresh fruit spread is ready in an hour!",
+        "> Omg I was craving apple butter the other day and stumbled on your recipe, it is so incredibly silky! I’m making another batch today. ~ Jan",
+        "## mulled cider jelly",
+        "My Mulled Cider Jelly is a beautifully golden spiced apple jelly that’s a fabulous addition to a fall cheese plate, or a simple turkey sandwich. It’s super quick to make, and it can be water bath canned for gift giving.",
+        "> I made this for neighbor gifts this year and it turned out wonderful!! I had never made jelly before I tried your Hot Pepper Jelly back in the summer. This one was just as easy! Thank you!! ~ Sharon",
+        "## french apple jam",
+        "This unique small batch French apple preserve is simple to make, has a gorgeous golden color, a fresh apple flavor, a chunky texture, and a surprise hint of spice from the cardamom.",
+        "> Excellent recipe: we’ve made this twice. It’s the prettiest jam in our pantry! ~ Kelly",
+        "## crock pot cranberry apple butter",
+        "Crock Pot Cranberry Apple Butter is an easy, no sugar fruit spread for toast, biscuits, muffins, and scones. We always have a jar on our Thanksgiving table. Apple preserves don’t come prettier!",
+        "> This is fantastic! I’ve never made anything like it so I was a little frightened, but it was so easy! I love that the only sweetener is honey – guilt free yumminess! ~ Colleen",
+        "## 20 minute pink applesauce",
+        "This 20 Minute Pink Applesauce recipe adds the perfect hint of sweetness to every meal, whether it’s a holiday feast or simple weeknight dinner ~ and just look at that pretty rosy color!",
+        "> Made this and my kids went wild for it, thank you! ~ Barbara",
+        "## how to make apple butter from apple sauce",
+        "Once you know how to make apple butter from a jar of apple sauce you’ll wonder how you ever lived without this easy hack. Apple butter is one of the joys of fall, but those little jars are expensive, and it takes forever to make it from scratch. This silky apple butter recipe is ready in a fraction of the time, and cost!",
+        "> I made this early this morning and enjoyed it on toast for breakfast. It was so good! I look forward to having it on oatmeal as well. Next I’m trying the Cranberry Apple Butter. ~ Judi",
+        "## Old Fashioned Spiced Crab Apples",
+        "Old Fashioned Spiced Crab Apples is a vintage pickled apple recipe that makes the perfect fall side dish and a must at Thanksgiving!",
+        "> Thank you for this. I actually have a jar of this beautiful looking preserve. My grandmother used to do this! I loved it as a kid, it is so delicious with cinnamon stick added to the brine. ~ Kennedy",
+        "### more apple recipes to try",
+        "- Jams, Jellies, & Chutneys"
+      ],
+      "word_count": 760,
+      "is_empty": false,
+      "author": "Sue Moran",
+      "publisher": "The View from Great Island",
+      "published_date": "2021-09-26T07:40:14+00:00",
+      "fetched_at": "2026-12-30T06:03:21.183537+00:00",
+      "outbound_links": [
+        "https://theviewfromgreatisland.ck.page/ec54541fc9",
+        "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftheviewfromgreatisland.com%2Ffall-apple-preserves%2F&t=Fall%20Apple%20Preserves",
+        "https://x.com/intent/tweet?text=Fall%20Apple%20Preserves&url=https%3A%2F%2Ftheviewfromgreatisland.com%2Ffall-apple-preserves%2F"
+      ],
+      "citation_count": 3,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://oakden.co.uk/roast-pork-with-apple-sauce/",
+      "title": "Roast Pork With Apple Sauce – OAKDEN",
+      "source_domain": "oakden.co.uk",
+      "cleaned_text": "# Roast Pork With Apple Sauce\n\nThis is a classic roast pork recipe, roasted in cider, and served with real apple sauce. Slow-Roasting: this recipe is one the best dishes that encapsulates everything great about this cooking method – it is both a great favourite to cook and eat, the smells in the kitchen are wonderful, and the rewards are worth the effort many times over. The meat comes out meltingly soft and served with mash, braised red cabbage and apple sauce it really does not get any better than this recipe – the braised red cabbage is recommended as the flavour combinations and contrasts are simply delicious .\n\n## Slow Roast Pork With Apple Sauce Recipe\n\n### Recipe Ingredients:\n\n- 2.5kg Boned Shoulder Of Pork (with rind)\n\n- 3 onions (peeled and halved)\n\n- 1 tsp ground black pepper\n\nFor The Braised Red Cabbage\n\n- 1 small red cabbage (approx 650g)\n\n- 1 small apple (Braeburn)\n\n- 1 tbsp chives (chopped fine)\n\n- 1/2 tsp ground black pepper\n\n- 4 large cooking apples (Granny Smith / Bramley)\n\n- 1kg of floury potatoes (Maris Piper)\n\n### Recipe Method:\n\nFor The Slow Roasted Pork\n\nThe Pork will take between 4 1/2 hours and 5 1/2 hours to roast.\n\nPreheat the oven to 250C – If refrigerated take the joint of pork out of the fridge 30 minutes before preparing it to come to room temperature.\n\nTake the pork and pat the rind dry all over with some paper kitchen towel. Using a sharp knife score the rind at intervals of 5mm all over making a diamond pattern. Rub all over with the salt and pepper seasoning, massaging it into the cuts. Lightly oil a roasting tin with the olive oil, scatter in the onion halves and bay leaves. Lay the pork on top of the onions (off the bottom of the tray) skin side up.\n\nRoast in the preheated oven for 20 minutes, until the skin starts to crispen.\n\nAfter this first 20 minutes carefully pull the roasting tray out of the oven, tilt slightly and spoon off most of the rendered fat, leave about 1 tbsp. Pour the cider in and around the pork, cover with foil or put the lid on the roasting tray. Place back in the oven, (now at a low temperature, 150C / Gas 2) and roast for another 4 to 5 hours, until the meat is very tender. Several times during the cooking time lift the foil or roasting tray lid and baste the joint with the pan juices.\n\nWhen cooked, take out the roasting tray, turn the oven back up to 250C. Carefully slice off the rind and place it on a flat baking sheet, greased with a little oil. Cover the pork joint loosely with the foil once more and allow to cool somewhere. Put the removed rind, uncovered, back into the hot oven for 10 minutes to crisp up and turn into a golden crackling. Remove it from the oven once crisp and break up into golden shards to sprinkle over the slices of slow roasted pork.\n\nRemove the pork once rested for 20 minutes and slice thickly. Strain the pan roasting juices through a fine seive, into a gravy boat or small bowl.\n\n2 hours before the pork is ready: Take the outer layers of cabbage off. Quarter, core and finely shred the rest of the red cabbage. Peel and core and grate the apple. In a casserole dish, over a low-medium heat on the stove, (use a flame proof casserole dish) place the butter, sugar, wine vinegar and port. Stir until the sugar has dissolved. Add the bay leaves, cinnamon, ground cloves, star anise, sea salt and ground black pepper. Stir this over a low-medium heat for 2 minutes.\n\nAdd in the finely shredded cabbage and grated apple. Stir continuously, bring to the boil on a high heat. Cook for three minutes. Take off the heat and cover the casserole dish with foil, or the lid, and place in the oven with the roasting pork. The red cabbage will now braise slowly for an hour (when you occasionally baste the roast pork, give the red cabbage a stir). After an hour remove the lid or foil and cook braise for a further 30 minutes until the cabbage is tender and the sauce has thickened into a syrup.\n\nAfter the full cooking time remove the cabbage, place into a serving bowl and sprinkle over the chopped chives.\n\n1 hour before the pork is ready: Peel, core and roughly chop the 4 cooking apples. In a heavy bottomed saucepan melt the butter, add the apples, water, lemon juice, sea salt and sugar. Cook this while stirring on a medium-high heat for 15 minutes, until the apples become soft and pulpy. Remove half the apple sauce. Use a hand blender (or normal blender) to reduce this removed half down to a smooth puree, add a little more water if needed. Return the pureed apple sauce to the saucepan and mix in. Allow to cool and reheat when needed. Then place into a small serving bowl.\n\n45 minutes before the pork is ready: For the mash, peel and cut the potatoes into even chunks. Add to a pan of salted water, bring the pan up to the boil, put a lid on the pan and cook for 17 minutes until tender. When the potatoes are cooked, drain them and allow to cool slightly and dry out a little. Tip the potatoes into a medium sized bowl and mash with a potato masher (or use a potato ricer for a finer texture). Warm the cream, milk and butter over a low heat in a heavy bottomed saucepan. Slowly stir this into the mashed potato when the butter has melted. Add the salt and pepper, mix everything well and bring together into a creamy, light consistency. (Optional: You could add in 2 tbsp of wholegrain mustard at this point to make it a mustard mash if you wanted). Spoon into a serving bowl or directly onto warmed plates.\n\nPlace thick slices of the Slow Roasted Pork onto a warmed plate. Spoon over some pan roasting juices. Sprinkle over some crackling. Add a generous spoonful of mash, braised cabbage and apple sauce.",
+      "paragraphs": [
+        "# Roast Pork With Apple Sauce",
+        "This is a classic roast pork recipe, roasted in cider, and served with real apple sauce. Slow-Roasting: this recipe is one the best dishes that encapsulates everything great about this cooking method – it is both a great favourite to cook and eat, the smells in the kitchen are wonderful, and the rewards are worth the effort many times over. The meat comes out meltingly soft and served with mash, braised red cabbage and apple sauce it really does not get any better than this recipe – the braised red cabbage is recommended as the flavour combinations and contrasts are simply delicious .",
+        "## Slow Roast Pork With Apple Sauce Recipe",
+        "### Recipe Ingredients:",
+        "- 2.5kg Boned Shoulder Of Pork (with rind)",
+        "- 3 onions (peeled and halved)",
+        "- 1 tsp ground black pepper",
+        "For The Braised Red Cabbage",
+        "- 1 small red cabbage (approx 650g)",
+        "- 1 small apple (Braeburn)",
+        "- 1 tbsp chives (chopped fine)",
+        "- 1/2 tsp ground black pepper",
+        "- 4 large cooking apples (Granny Smith / Bramley)",
+        "- 1kg of floury potatoes (Maris Piper)",
+        "### Recipe Method:",
+        "For The Slow Roasted Pork",
+        "The Pork will take between 4 1/2 hours and 5 1/2 hours to roast.",
+        "Preheat the oven to 250C – If refrigerated take the joint of pork out of the fridge 30 minutes before preparing it to come to room temperature.",
+        "Take the pork and pat the rind dry all over with some paper kitchen towel. Using a sharp knife score the rind at intervals of 5mm all over making a diamond pattern. Rub all over with the salt and pepper seasoning, massaging it into the cuts. Lightly oil a roasting tin with the olive oil, scatter in the onion halves and bay leaves. Lay the pork on top of the onions (off the bottom of the tray) skin side up.",
+        "Roast in the preheated oven for 20 minutes, until the skin starts to crispen.",
+        "After this first 20 minutes carefully pull the roasting tray out of the oven, tilt slightly and spoon off most of the rendered fat, leave about 1 tbsp. Pour the cider in and around the pork, cover with foil or put the lid on the roasting tray. Place back in the oven, (now at a low temperature, 150C / Gas 2) and roast for another 4 to 5 hours, until the meat is very tender. Several times during the cooking time lift the foil or roasting tray lid and baste the joint with the pan juices.",
+        "When cooked, take out the roasting tray, turn the oven back up to 250C. Carefully slice off the rind and place it on a flat baking sheet, greased with a little oil. Cover the pork joint loosely with the foil once more and allow to cool somewhere. Put the removed rind, uncovered, back into the hot oven for 10 minutes to crisp up and turn into a golden crackling. Remove it from the oven once crisp and break up into golden shards to sprinkle over the slices of slow roasted pork.",
+        "Remove the pork once rested for 20 minutes and slice thickly. Strain the pan roasting juices through a fine seive, into a gravy boat or small bowl.",
+        "2 hours before the pork is ready: Take the outer layers of cabbage off. Quarter, core and finely shred the rest of the red cabbage. Peel and core and grate the apple. In a casserole dish, over a low-medium heat on the stove, (use a flame proof casserole dish) place the butter, sugar, wine vinegar and port. Stir until the sugar has dissolved. Add the bay leaves, cinnamon, ground cloves, star anise, sea salt and ground black pepper. Stir this over a low-medium heat for 2 minutes.",
+        "Add in the finely shredded cabbage and grated apple. Stir continuously, bring to the boil on a high heat. Cook for three minutes. Take off the heat and cover the casserole dish with foil, or the lid, and place in the oven with the roasting pork. The red cabbage will now braise slowly for an hour (when you occasionally baste the roast pork, give the red cabbage a stir). After an hour remove the lid or foil and cook braise for a further 30 minutes until the cabbage is tender and the sauce has thickened into a syrup.",
+        "After the full cooking time remove the cabbage, place into a serving bowl and sprinkle over the chopped chives.",
+        "1 hour before the pork is ready: Peel, core and roughly chop the 4 cooking apples. In a heavy bottomed saucepan melt the butter, add the apples, water, lemon juice, sea salt and sugar. Cook this while stirring on a medium-high heat for 15 minutes, until the apples become soft and pulpy. Remove half the apple sauce. Use a hand blender (or normal blender) to reduce this removed half down to a smooth puree, add a little more water if needed. Return the pureed apple sauce to the saucepan and mix in. Allow to cool and reheat when needed. Then place into a small serving bowl.",
+        "45 minutes before the pork is ready: For the mash, peel and cut the potatoes into even chunks. Add to a pan of salted water, bring the pan up to the boil, put a lid on the pan and cook for 17 minutes until tender. When the potatoes are cooked, drain them and allow to cool slightly and dry out a little. Tip the potatoes into a medium sized bowl and mash with a potato masher (or use a potato ricer for a finer texture). Warm the cream, milk and butter over a low heat in a heavy bottomed saucepan. Slowly stir this into the mashed potato when the butter has melted. Add the salt and pepper, mix everything well and bring together into a creamy, light consistency. (Optional: You could add in 2 tbsp of wholegrain mustard at this point to make it a mustard mash if you wanted). Spoon into a serving bowl or directly onto warmed plates.",
+        "Place thick slices of the Slow Roasted Pork onto a warmed plate. Spoon over some pan roasting juices. Sprinkle over some crackling. Add a generous spoonful of mash, braised cabbage and apple sauce."
+      ],
+      "word_count": 1045,
+      "is_empty": false,
+      "author": "",
+      "publisher": "oakden.co.uk",
+      "published_date": "",
+      "fetched_at": "2026-12-30T06:03:38.040625+00:00",
+      "outbound_links": [],
+      "citation_count": 0,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://www.seriouseats.com/best-apples-for-baking-12192876",
+      "title": "Not All Apples Make Good Pies—Here’s Which Varieties Baking Experts Recommend",
+      "source_domain": "seriouseats.com",
+      "cleaned_text": "# Not All Apples Make Good Pies—Here’s Which Varieties Baking Experts Recommend\n\nNot all apples are created equal. Here’s how to pick the right one.\n\n- What Exactly Are Apples?\n\n- Limited Batch/Unusual Finds\n\n- Regional and Heirloom Favorites\n\nGetty Images / Alexander Spatari\n\n- Firm apple varieties like Granny Smith, Braeburn, and Honeycrisp excel in baking because their high pectin content and sturdy texture allow them to hold their shape while softening just enough, ensuring a balanced bite in pies, crisps, and tarts.\n\n- Softer apples such as McIntosh, Cortland, and Empire break down easily when cooked, making them ideal for applesauce, apple butter, and baked apples with a spoonable texture.\n\nApples cover a lot of culinary ground. Biting into a great one is a crisp, juicy revelation; baking with them gives you some of the best pies, crisps, and cakes of the season; and they make excellent applesauce and cider. Few fruits give cooks and eaters as much to work with. From late August through November, orchards are at their peak, and farmers markets brim with varieties beyond the usual standbys, including heirlooms and local gems available only briefly each year.\n\nThis guide will give you the lay of the apple land, including the best uses for each variety, with expert insights from Robert Schueller of Melissa’s Produce , and cookbook author Dorie Greenspan , whose new book, Dorie’s Anytime Cakes , comes out in October—just in time for apple season.\n\nApples ( Malus domestica ) belong to the rose family, making them relatives of pears, quinces, peaches, plums, cherries, and even strawberries. They’ve been cultivated for thousands of years and now number in the thousands of varieties worldwide. In the US, most commercial apples are grown in New York, Michigan, and Washington, though there are also orchards and growers of varying sizes scattered across the country. Apples span the full spectrum of flavors and textures: Some are crisp and tart, others are sweet and juicy, and some are even astringent and unpleasant to eat raw. Firm varieties such as Granny Smith, Braeburn, and Honeycrisp hold their shape well in baking, while softer ones like McIntosh, Cortland, Empire, and Jonagold break down more easily.\n\n## Classic Apples\n\nThese apples dominate store shelves year-round, delivering reliable flavor, texture, and availability.\n\n### Braeburn\n\nThese reddish-orange apples are crisp and firm, with balanced sweetness and warm spiced notes of cinnamon and nutmeg. In his guide to the best apples for apple pie, former Serious Eats editor Kenji found that Braeburn apples manage to “soften fully while still retaining a good deal of texture when baked,” and recommends using them in pies, tarts, and sauces. They are also a good apple for eating raw.\n\n### Cortland\n\nThese tender apples are suited for eating raw, adding to salads, and cooking into applesauce and apple butter. Greenspan recalls her mother using this variety for baked apples : “She used big fat Cortland or Rome apples, which are great for applesauce and baked apples because they break down nicely and become ‘spoonable.’”\n\n### Cripps Pink (Pink Lady)\n\nBecause this variety is slow to oxidize and has a sweet-tart flavor, it’s a versatile choice for eating fresh or baking, maintaining its texture and flavor across both uses. Serious Eats contributor Ozoz Sokoh prefers using this variety for her sweet and spicy applesauce : “They have crisp, firm yet juicy flesh and when cooked down into applesauce, a sweet-tart flavor that pairs well with the warming spices and aromatics.”\n\nGetty Images / Picture Partners\n\n### Empire\n\nA cross between Red Delicious and McIntosh, these crimson apples have creamy white flesh and a juicy, crunchy bite that makes them excellent for eating raw. Though they hold their texture when cooked, their sweetness can become cloying in baked desserts.\n\n### Fuji\n\nThese pinkish-yellow apples are very sweet and firm, ideal for snacking, salads, or pickling. While they can be used in baking, they don’t hold their shape exceptionally well. Use them to make gâteau invisible (invisible apple cake) , a classic French dessert where the apples practically melt into the sweet, custardy batter, becoming what Serious Eats contributor Tim Chin describes as “texturally indistinguishable from the custard.”\n\nGetty Images / Everyday better to do everything you love\n\n### Gala\n\nGala is the most widely grown apple variety in the US today. The variety is mild and sweet, with a subtle tanginess and thin skin. It’s a versatile variety that retains its shape well when baked, making it an excellent choice for pies, crumbles, cakes, and other baked goods. Galas can also be eaten raw on their own or in salads, such as this creamy broccoli salad , where they bring sweetness, juiciness, and crunch to balance rich, savory ingredients like bacon and cheddar.\n\n### Granny Smith\n\nThese bright-green apples are tart and crisp, a classic choice for pies and other baked desserts. Their firm texture helps them hold their shape when cooked, while their acidity makes them refreshing to eat raw. In her recipe for easy apple pie , former Serious Eats editor Stella recommends using Granny Smith apples, which “ensures a consistent texture from batch to batch, as their high pectin levels help maintain the pie’s thick filling.”\n\n### Golden Delicious\n\nThese yellow-green apples are mildly sweet with crisp, juicy flesh. They soften in the oven yet hold their shape, making them well-suited for pies, crisps, and tarts. They’re also excellent eaten fresh. This variety is senior culinary editor Leah’s choice when preparing her grilled apple crisp . Leah also calls for a mix of Golden Delicious and Granny Smith apples in her Pennsylvania Dutch apple pie .\n\nGetty Images / Oleh Voronai\n\n### Honeycrisp\n\nThese light red apples flecked with yellow are sweet, tangy, crisp, and juicy. Developed at the University of Minnesota and released in 1991, they’re a relatively new variety but have quickly become a staple. A good Honeycrisp is delicious eaten raw and baked into crumbles, pies, and other desserts. (See senior editor Genevieve’s article about the rise and fall of the Honeycrisp to see why we had to qualify that statement). Contributor Zola Gregory loves using them to prepare her baked apples , which are filled with a mixture of cinnamon sugar and butter and topped with a crisp.\n\nGetty Images / Perfectfood\n\n### McIntosh\n\nThese deep red apples are tender, sweet, and subtly tangy. They soften easily, becoming too mushy for pie filling, but are excellent for applesauce , apple butter , and baked apples.\n\n### Red Delicious\n\nThese scarlet apples are very sweet but can turn cloying and mealy when baked. They’re best eaten fresh— out of hand, juiced, or tossed into salads. Once the most widely grown apple in the US, Red Delicious held the top spot from the 1970s until 2018. Although Gala has since surpassed it, Red Delicious remains the country’s second-most produced apple today, according to a recent report from the US Apple Association .\n\nGetty Images / CarpathianPrince\n\n## Specialty Apples\n\nSome of these, including Cosmic Crisp, may be familiar. The others are more recent varieties and are being gradually rolled out. The registered trademark means that only specific orchards or companies are authorized to sell them under those names.\n\n### Cosmic Crisp\n\nThese crisp, juicy crimson apples are a cross between Enterprise and Honeycrisp apples. They are wonderful eaten fresh, baked into desserts, and made into applesauce or apple butter. Their well-balanced texture and flavor are the reasons they are so versatile.\n\n### SweeTango®\n\nAromatic, and very crisp and juicy with a firm bite, this apple has Honeycrisp and Zestar!® apples as its parents. The fruit is sweet and tangy, with notes of honey and cinnamon.\n\n### Envy®\n\nThe Envy apple is very sweet, with firm, dense flesh and thick skin. It’s ideal for using raw, as it is slow to oxidize. Use it in salads, relish, or simply enjoy it fresh.\n\nGetty Images / Josefe Photography\n\n### SugarBee\n\nThis all-purpose apple is a firm, crisp variety with sweet, caramel-like notes and a hint of tartness. It is excellent for eating fresh and holds its shape when baked.\n\nSchueller points out that these are some of the latest attention-getting varieties currently on the market. They’re grown by a few orchards in limited quantities, so keep an eye out or ask your local grocer about availability if you want to give them a try.\n\n### Green Dragon\n\nThis is a green Japanese heirloom variety that’s firm and sweet, with notes of pineapple and floral pear. The apple is slow to oxidize, making it a good choice for cheese boards, snacking, and enjoying raw.\n\n### Hidden Rose\n\nThough they are yellowish-green on the outside, these apples have a bright pink to red interior. They get their color from anthocyanins, the purple-red pigments that give blueberries, purple beets, and red cabbage their vivid hues. Though they are stunning to look at, they are quite tart and may be better appreciated when cooked.\n\nGetty Images / kudryavtsev\n\nThese varieties really show off apples’ incredible diversity, and you’ll find unique specimens all over the country. Some are prized explicitly for use in pies, cider, eating fresh, and making applesauce. Here are a few to look for.\n\n### Northern Spy (Northeast)\n\nSweet-tart, well-balanced flavor and a firm, crisp, and juicy texture that’s ideal for pies and applesauce,\n\n### Arkansas Black (Mid-Atlantic/South)\n\nDark skinned with a crunchy texture and a spicy-sweet flavor. Equally suitable for baking and eating fresh.\n\nGetty Images / smartstock\n\n### Gravenstein (West Coast)\n\nTangy, complex, and aromatic with a crisp, fine-grained, and juicy texture. Excellent for baking, making preserves, and cooking into applesauce.\n\n### Newtown Pippin\n\nFirm, crisp, and juicy, with a good sweet-tart balance. Excellent for eating fresh and for baking.\n\n## Cider Apples\n\nTraditional cider apples, many of which originated in England, aren’t grown for eating but for juice. The fruit has the right balance of sugar, acidity, and tannins to produce complex, well-structured ciders. While cider makers often blend varieties, some showcase a single apple in a varietal cider.\n\n### Kingston Black\n\nThis is a small, dark red, bittersweet apple that’s ideal for single-varietal British-style cider.\n\n### Dabinett\n\nThese apples are bittersweet with fruity tannins. It is commonly used in blends or single-variety ciders.\n\n### Ashmead’s Kernel\n\nCrisp, sweet, aromatic, and juicy, these apples work well for cider and are one of the few cider apples that aren’t too bitter to be enjoyed fresh.\n\n### Roxbury Russet\n\nA sweet, juicy, and sprightly apple with good balance. It is an American heirloom known for its excellence in cider production.\n\n## How to Shop for Apples\n\nLook for firm, brightly colored apples with smooth skin and no soft spots. If you live in an area with orchards nearby, we highly recommend buying local apples during their harvest season.\n\n## How to Store Apples\n\nApples will hold their peak quality in the fridge’s crisper drawer for at least a week or two. Harvest season runs from late August to early December, but thanks to modern storage methods, apples you see in grocery stores have likely been in storage for at least six months. Regular refrigeration slows down ripening, but controlled atmosphere (CA) storage takes it a step further by reducing oxygen, pausing the ripening process. As Schueller puts it, “The apples are essentially in a coma.” While apples typically last longest in the fridge, Schueller actually recommends letting them sit on the counter for up to five days before refrigerating. This gives the apples a chance to ripen a little further and develop the best flavor. For more advice, see our guide to storing apples.\n\n## Ideas for Using Apples\n\nBeyond eating them fresh and using them to make pies , crisps , and applesauce , try making cider doughnuts , apple fritters , and apple butter ; toss diced apples into your favorite stuffing; add slices to a sandwich (grilled cheese is especially excellent); or make an autumn salad showcasing your favorite apples together with roasted nuts, cheese, and seasonal greens.\n\n### October 2025",
+      "paragraphs": [
+        "# Not All Apples Make Good Pies—Here’s Which Varieties Baking Experts Recommend",
+        "Not all apples are created equal. Here’s how to pick the right one.",
+        "- What Exactly Are Apples?",
+        "- Limited Batch/Unusual Finds",
+        "- Regional and Heirloom Favorites",
+        "Getty Images / Alexander Spatari",
+        "- Firm apple varieties like Granny Smith, Braeburn, and Honeycrisp excel in baking because their high pectin content and sturdy texture allow them to hold their shape while softening just enough, ensuring a balanced bite in pies, crisps, and tarts.",
+        "- Softer apples such as McIntosh, Cortland, and Empire break down easily when cooked, making them ideal for applesauce, apple butter, and baked apples with a spoonable texture.",
+        "Apples cover a lot of culinary ground. Biting into a great one is a crisp, juicy revelation; baking with them gives you some of the best pies, crisps, and cakes of the season; and they make excellent applesauce and cider. Few fruits give cooks and eaters as much to work with. From late August through November, orchards are at their peak, and farmers markets brim with varieties beyond the usual standbys, including heirlooms and local gems available only briefly each year.",
+        "This guide will give you the lay of the apple land, including the best uses for each variety, with expert insights from Robert Schueller of Melissa’s Produce , and cookbook author Dorie Greenspan , whose new book, Dorie’s Anytime Cakes , comes out in October—just in time for apple season.",
+        "Apples ( Malus domestica ) belong to the rose family, making them relatives of pears, quinces, peaches, plums, cherries, and even strawberries. They’ve been cultivated for thousands of years and now number in the thousands of varieties worldwide. In the US, most commercial apples are grown in New York, Michigan, and Washington, though there are also orchards and growers of varying sizes scattered across the country. Apples span the full spectrum of flavors and textures: Some are crisp and tart, others are sweet and juicy, and some are even astringent and unpleasant to eat raw. Firm varieties such as Granny Smith, Braeburn, and Honeycrisp hold their shape well in baking, while softer ones like McIntosh, Cortland, Empire, and Jonagold break down more easily.",
+        "## Classic Apples",
+        "These apples dominate store shelves year-round, delivering reliable flavor, texture, and availability.",
+        "### Braeburn",
+        "These reddish-orange apples are crisp and firm, with balanced sweetness and warm spiced notes of cinnamon and nutmeg. In his guide to the best apples for apple pie, former Serious Eats editor Kenji found that Braeburn apples manage to “soften fully while still retaining a good deal of texture when baked,” and recommends using them in pies, tarts, and sauces. They are also a good apple for eating raw.",
+        "### Cortland",
+        "These tender apples are suited for eating raw, adding to salads, and cooking into applesauce and apple butter. Greenspan recalls her mother using this variety for baked apples : “She used big fat Cortland or Rome apples, which are great for applesauce and baked apples because they break down nicely and become ‘spoonable.’”",
+        "### Cripps Pink (Pink Lady)",
+        "Because this variety is slow to oxidize and has a sweet-tart flavor, it’s a versatile choice for eating fresh or baking, maintaining its texture and flavor across both uses. Serious Eats contributor Ozoz Sokoh prefers using this variety for her sweet and spicy applesauce : “They have crisp, firm yet juicy flesh and when cooked down into applesauce, a sweet-tart flavor that pairs well with the warming spices and aromatics.”",
+        "Getty Images / Picture Partners",
+        "### Empire",
+        "A cross between Red Delicious and McIntosh, these crimson apples have creamy white flesh and a juicy, crunchy bite that makes them excellent for eating raw. Though they hold their texture when cooked, their sweetness can become cloying in baked desserts.",
+        "### Fuji",
+        "These pinkish-yellow apples are very sweet and firm, ideal for snacking, salads, or pickling. While they can be used in baking, they don’t hold their shape exceptionally well. Use them to make gâteau invisible (invisible apple cake) , a classic French dessert where the apples practically melt into the sweet, custardy batter, becoming what Serious Eats contributor Tim Chin describes as “texturally indistinguishable from the custard.”",
+        "Getty Images / Everyday better to do everything you love",
+        "### Gala",
+        "Gala is the most widely grown apple variety in the US today. The variety is mild and sweet, with a subtle tanginess and thin skin. It’s a versatile variety that retains its shape well when baked, making it an excellent choice for pies, crumbles, cakes, and other baked goods. Galas can also be eaten raw on their own or in salads, such as this creamy broccoli salad , where they bring sweetness, juiciness, and crunch to balance rich, savory ingredients like bacon and cheddar.",
+        "### Granny Smith",
+        "These bright-green apples are tart and crisp, a classic choice for pies and other baked desserts. Their firm texture helps them hold their shape when cooked, while their acidity makes them refreshing to eat raw. In her recipe for easy apple pie , former Serious Eats editor Stella recommends using Granny Smith apples, which “ensures a consistent texture from batch to batch, as their high pectin levels help maintain the pie’s thick filling.”",
+        "### Golden Delicious",
+        "These yellow-green apples are mildly sweet with crisp, juicy flesh. They soften in the oven yet hold their shape, making them well-suited for pies, crisps, and tarts. They’re also excellent eaten fresh. This variety is senior culinary editor Leah’s choice when preparing her grilled apple crisp . Leah also calls for a mix of Golden Delicious and Granny Smith apples in her Pennsylvania Dutch apple pie .",
+        "Getty Images / Oleh Voronai",
+        "### Honeycrisp",
+        "These light red apples flecked with yellow are sweet, tangy, crisp, and juicy. Developed at the University of Minnesota and released in 1991, they’re a relatively new variety but have quickly become a staple. A good Honeycrisp is delicious eaten raw and baked into crumbles, pies, and other desserts. (See senior editor Genevieve’s article about the rise and fall of the Honeycrisp to see why we had to qualify that statement). Contributor Zola Gregory loves using them to prepare her baked apples , which are filled with a mixture of cinnamon sugar and butter and topped with a crisp.",
+        "Getty Images / Perfectfood",
+        "### McIntosh",
+        "These deep red apples are tender, sweet, and subtly tangy. They soften easily, becoming too mushy for pie filling, but are excellent for applesauce , apple butter , and baked apples.",
+        "### Red Delicious",
+        "These scarlet apples are very sweet but can turn cloying and mealy when baked. They’re best eaten fresh— out of hand, juiced, or tossed into salads. Once the most widely grown apple in the US, Red Delicious held the top spot from the 1970s until 2018. Although Gala has since surpassed it, Red Delicious remains the country’s second-most produced apple today, according to a recent report from the US Apple Association .",
+        "Getty Images / CarpathianPrince",
+        "## Specialty Apples",
+        "Some of these, including Cosmic Crisp, may be familiar. The others are more recent varieties and are being gradually rolled out. The registered trademark means that only specific orchards or companies are authorized to sell them under those names.",
+        "### Cosmic Crisp",
+        "These crisp, juicy crimson apples are a cross between Enterprise and Honeycrisp apples. They are wonderful eaten fresh, baked into desserts, and made into applesauce or apple butter. Their well-balanced texture and flavor are the reasons they are so versatile.",
+        "### SweeTango®",
+        "Aromatic, and very crisp and juicy with a firm bite, this apple has Honeycrisp and Zestar!® apples as its parents. The fruit is sweet and tangy, with notes of honey and cinnamon.",
+        "### Envy®",
+        "The Envy apple is very sweet, with firm, dense flesh and thick skin. It’s ideal for using raw, as it is slow to oxidize. Use it in salads, relish, or simply enjoy it fresh.",
+        "Getty Images / Josefe Photography",
+        "### SugarBee",
+        "This all-purpose apple is a firm, crisp variety with sweet, caramel-like notes and a hint of tartness. It is excellent for eating fresh and holds its shape when baked.",
+        "Schueller points out that these are some of the latest attention-getting varieties currently on the market. They’re grown by a few orchards in limited quantities, so keep an eye out or ask your local grocer about availability if you want to give them a try.",
+        "### Green Dragon",
+        "This is a green Japanese heirloom variety that’s firm and sweet, with notes of pineapple and floral pear. The apple is slow to oxidize, making it a good choice for cheese boards, snacking, and enjoying raw.",
+        "### Hidden Rose",
+        "Though they are yellowish-green on the outside, these apples have a bright pink to red interior. They get their color from anthocyanins, the purple-red pigments that give blueberries, purple beets, and red cabbage their vivid hues. Though they are stunning to look at, they are quite tart and may be better appreciated when cooked.",
+        "Getty Images / kudryavtsev",
+        "These varieties really show off apples’ incredible diversity, and you’ll find unique specimens all over the country. Some are prized explicitly for use in pies, cider, eating fresh, and making applesauce. Here are a few to look for.",
+        "### Northern Spy (Northeast)",
+        "Sweet-tart, well-balanced flavor and a firm, crisp, and juicy texture that’s ideal for pies and applesauce,",
+        "### Arkansas Black (Mid-Atlantic/South)",
+        "Dark skinned with a crunchy texture and a spicy-sweet flavor. Equally suitable for baking and eating fresh.",
+        "Getty Images / smartstock",
+        "### Gravenstein (West Coast)",
+        "Tangy, complex, and aromatic with a crisp, fine-grained, and juicy texture. Excellent for baking, making preserves, and cooking into applesauce.",
+        "### Newtown Pippin",
+        "Firm, crisp, and juicy, with a good sweet-tart balance. Excellent for eating fresh and for baking.",
+        "## Cider Apples",
+        "Traditional cider apples, many of which originated in England, aren’t grown for eating but for juice. The fruit has the right balance of sugar, acidity, and tannins to produce complex, well-structured ciders. While cider makers often blend varieties, some showcase a single apple in a varietal cider.",
+        "### Kingston Black",
+        "This is a small, dark red, bittersweet apple that’s ideal for single-varietal British-style cider.",
+        "### Dabinett",
+        "These apples are bittersweet with fruity tannins. It is commonly used in blends or single-variety ciders.",
+        "### Ashmead’s Kernel",
+        "Crisp, sweet, aromatic, and juicy, these apples work well for cider and are one of the few cider apples that aren’t too bitter to be enjoyed fresh.",
+        "### Roxbury Russet",
+        "A sweet, juicy, and sprightly apple with good balance. It is an American heirloom known for its excellence in cider production.",
+        "## How to Shop for Apples",
+        "Look for firm, brightly colored apples with smooth skin and no soft spots. If you live in an area with orchards nearby, we highly recommend buying local apples during their harvest season.",
+        "## How to Store Apples",
+        "Apples will hold their peak quality in the fridge’s crisper drawer for at least a week or two. Harvest season runs from late August to early December, but thanks to modern storage methods, apples you see in grocery stores have likely been in storage for at least six months. Regular refrigeration slows down ripening, but controlled atmosphere (CA) storage takes it a step further by reducing oxygen, pausing the ripening process. As Schueller puts it, “The apples are essentially in a coma.” While apples typically last longest in the fridge, Schueller actually recommends letting them sit on the counter for up to five days before refrigerating. This gives the apples a chance to ripen a little further and develop the best flavor. For more advice, see our guide to storing apples.",
+        "## Ideas for Using Apples",
+        "Beyond eating them fresh and using them to make pies , crisps , and applesauce , try making cider doughnuts , apple fritters , and apple butter ; toss diced apples into your favorite stuffing; add slices to a sandwich (grilled cheese is especially excellent); or make an autumn salad showcasing your favorite apples together with roasted nuts, cheese, and seasonal greens.",
+        "### October 2025"
+      ],
+      "word_count": 2007,
+      "is_empty": false,
+      "author": "https://www.facebook.com/seriouseats",
+      "publisher": "Serious Eats",
+      "published_date": "2026-10-26T06:00:00-04:00",
+      "fetched_at": "2026-12-30T06:03:53.590670+00:00",
+      "outbound_links": [
+        "https://www.melissas.com/",
+        "https://doriegreenspan.com/",
+        "https://usapple.org/"
+      ],
+      "citation_count": 3,
+      "has_editorial_signals": true,
+      "editorial_notes": [
+        "Mentions 'editorial guidelines'"
+      ],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://assortedapples.com/facts/best-apples-for-baking/",
+      "title": "Best Apples for Baking Pies, Crisps and Tarts | Assorted Apples",
+      "source_domain": "assortedapples.com",
+      "cleaned_text": "Which apples hold up in pies, crisps and tarts, and which turn to mush.\n\n# The best apples for baking, and the ones to skip\n\nNot every apple belongs in a pie. Some keep their shape and flavor in a hot oven, while others collapse into sauce or turn bland. Picking the right apple is the single biggest thing you can do for a better pie, crisp or tart.\n\nHere is how to tell them apart, plus every apple on our site sorted by how it bakes.\n\n## What makes a good baking apple?\n\nThree things matter most. Firmness : dense, crisp flesh holds its shape when heated, while soft flesh breaks down. Tartness : a tangy apple balances the sugar in a filling, so it does not taste flat. Flavor that lasts : some apples taste great raw but lose their character in the oven.\n\nThat is why bakers often mix apples: a firm, tart one for structure and tang, plus a sweeter one for flavor.\n\n## Our top baking apples\n\nThese apples rate excellent for baking on our variety pages.\n\n## Good in a mix\n\nThese work well, especially paired with a firmer, tarter apple: Autumn Glory , Cameo , Cosmic Crisp , Crimson Crisp , Empire , Fuji , Ginger Gold , Honeycrisp , Jazz , Kanzi , Lady Alice , Opal , Pazazz , RubyFrost , Smitten , SugarBee , Winesap , Zestar! .\n\n## Apples to skip for pie\n\nThese are better for snacking, salads or sauce, because they soften a lot or lose flavor when baked: Ambrosia , Envy , Gala , Kiku , Macoun , McIntosh , Pacific Rose , Paula Red , Rave , Red Delicious , Rockit , SnapDragon , SweeTango .\n\nSoft apples are not useless in the kitchen, though. McIntosh makes some of the best applesauce there is.\n\n## Put them to work\n\nA double-crust pie with a blend of apples.\n\nBaked apples under a buttery oat topping.\n\nWhole apples stuffed with cinnamon and pecans.",
+      "paragraphs": [
+        "Which apples hold up in pies, crisps and tarts, and which turn to mush.",
+        "# The best apples for baking, and the ones to skip",
+        "Not every apple belongs in a pie. Some keep their shape and flavor in a hot oven, while others collapse into sauce or turn bland. Picking the right apple is the single biggest thing you can do for a better pie, crisp or tart.",
+        "Here is how to tell them apart, plus every apple on our site sorted by how it bakes.",
+        "## What makes a good baking apple?",
+        "Three things matter most. Firmness : dense, crisp flesh holds its shape when heated, while soft flesh breaks down. Tartness : a tangy apple balances the sugar in a filling, so it does not taste flat. Flavor that lasts : some apples taste great raw but lose their character in the oven.",
+        "That is why bakers often mix apples: a firm, tart one for structure and tang, plus a sweeter one for flavor.",
+        "## Our top baking apples",
+        "These apples rate excellent for baking on our variety pages.",
+        "## Good in a mix",
+        "These work well, especially paired with a firmer, tarter apple: Autumn Glory , Cameo , Cosmic Crisp , Crimson Crisp , Empire , Fuji , Ginger Gold , Honeycrisp , Jazz , Kanzi , Lady Alice , Opal , Pazazz , RubyFrost , Smitten , SugarBee , Winesap , Zestar! .",
+        "## Apples to skip for pie",
+        "These are better for snacking, salads or sauce, because they soften a lot or lose flavor when baked: Ambrosia , Envy , Gala , Kiku , Macoun , McIntosh , Pacific Rose , Paula Red , Rave , Red Delicious , Rockit , SnapDragon , SweeTango .",
+        "Soft apples are not useless in the kitchen, though. McIntosh makes some of the best applesauce there is.",
+        "## Put them to work",
+        "A double-crust pie with a blend of apples.",
+        "Baked apples under a buttery oat topping.",
+        "Whole apples stuffed with cinnamon and pecans."
+      ],
+      "word_count": 336,
+      "is_empty": false,
+      "author": "Assorted Apples",
+      "publisher": "Assorted Apples",
+      "published_date": "2026-10-23T20:29:20+00:00",
+      "fetched_at": "2026-12-30T06:03:59.962762+00:00",
+      "outbound_links": [],
+      "citation_count": 0,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cortland_(apple)",
+      "title": "Cortland (apple) - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "cleaned_text": "# Cortland (apple)\n\nCortland is a cultivar of apple developed at the New York State Agricultural Experiment Station in Geneva, New York , United States in 1898. [ 1 ] It is a cross of the McIntosh and Ben Davis apples. It was named after Cortland County , near Ithaca , New York, home of Cornell University . [ 2 ] It was first bred by American horticulturalist S.A Beach . [ 3 ]\n\n## Characteristics\n\nAfter the many attributes of McIntosh were discovered, plant breeders began crossing it with other varieties to enhance its traits. One of the earliest was the Cortland. The Cortland is capable of high yield in cold climates. [ 4 ] It ripens in early October. [ 5 ] It is harvested after the Gala and McIntosh, and at about the same time as the Honeycrisp . [ 6 ]\n\nThe Cortland apple is a flattened and irregular apple. Its skin is greenish yellow and deep red. Compared to the McIntosh, the Cortland is a sweet apple. It has white and juicy flesh, with a somewhat coarse texture. [ 4 ] Cortland is a soft apple, but not as soft as McIntosh. [ 7 ] Cortland is resistant to browning and is therefore suitable for fruit salads and charcuterie boards . [ 4 ] It could also be used to make the filling for apple pie ; [ 8 ] in this capacity, the Cortland, a relatively sweet apple, can be used together with the McIntosh, which is more tart. [ 9 ] Apple sauce made with the Cortland has a pink tinge. [ 10 ] Using the Cortland with a sweeter variety, such the Honeygold or Mutsu , could enhance the flavor. [ 9 ]\n\n## Cultivation\n\nIn the United States, the Cortland is most commonly grown in New York, [ 2 ] which is responsible for four fifths of total Cortland production in the country. [ 11 ] : 20 It was a key variety in Vermont until the end of the twentieth century, when a tougher level of competition forced farmers to switch to more profitable varieties, such as the Honeycrisp, as well as new business models, notably pick-your-own orchards. [ 12 ]\n\nIn Nova Scotia, Canada, during the late 2000s, apple orchardists replaced the McIntosh and Cortland with newer varieties that brought multiple times more money per bin, namely the Ambrosia , Gala, and especially the Honeycrisp. [ 13 ] As of the mid-2020s, most of Canada's Cortland apples are harvested in Quebec and Ontario. [ 11 ] : 38 During that time, it was one of the dominant varieties in Quebec. [ 14 ]\n\n## Patented mutants (sports)\n\nThe original Cortland variety, introduced in 1915 by the New York State Agricultural Experiment Station, produced apples which were 20–30% red, and was not patented. [ 15 ] Since then, several sports have been identified and patented:\n\n## Descendant cultivars\n\n## See also\n\n## Footnotes\n\n- ↑ National Fruit Collection , retrieved 19 April 2016\n\n- Jump up to: 1 2 Newcomb, Melissa (September 19, 2024). \"Apples of Our Eye: A Love Letter to Cornell's Fabulous Fruit\" . Cornellians . Retrieved May 8, 2025 .\n\n- ↑ Michael H. Chaplin Department of Horticulture, 106 Horticulture Hall, Iowa State University, Ames, IA 50011 http://hortsci.ashspublications.org/content/28/11/1079.full.pdf\n\n- Jump up to: 1 2 3 Mikolajski, Andrew (2012). The Illustrated World Encyclopedia of Apples . Lorenz Books. p. 58. ISBN 978-0-7548-2066-6 .\n\n- ↑ \"Apple Season: Calendar and Varieties\" . Rougemont . Retrieved September 18, 2025 .\n\n- ↑ Coppolino, Andrew (September 24, 2022). \"The appeal of apples: changing consumer taste brings shift to crops grown\" . CBC News . Retrieved July 1, 2025 .\n\n- ↑ \"Cortland, Empire & Jonathan Apples\" . Apple Holler . Retrieved September 16, 2025 .\n\n- ↑ Zwieg, Chelsea (September 24, 2016). \"Comparing apples to apples\" . Milwaukee Journal Sentinel . Retrieved July 1, 2025 .\n\n- Jump up to: 1 2 Kottke, Colleen (September 30, 2025). \"Evercrisp, Empire, Fuji, oh my! Here's what Wisconsin apple growers say is best for pie, cider, applesauce\" . Green Bay Press Gazette . Retrieved September 30, 2025 . {{ cite news }} : CS1 maint: deprecated archival service ( link )\n\n- ↑ Beckerman, Jim (August 25, 2023). \"There are 2,500 varieties of apples in the U.S. Here's why — and a guide to the best\" . North Jersey . Retrieved July 1, 2025 . {{ cite news }} : CS1 maint: deprecated archival service ( link )\n\n- Jump up to: 1 2 \"U.S. Apple Industry Outlook 2025\" (PDF) . U.S. Apple Association . Retrieved October 20, 2025 .\n\n- ↑ \"The Honeycrisp Dilemma: Why Vermont Apple Growers Love and Hate the \"Diva\" Apple\" . Compass Vermont . October 18, 2025 . Retrieved November 10, 2025 .\n\n- ↑ McMillan, Elizabeth (October 10, 2017). \" 'Complete turnaround': Honeycrisps reviving Nova Scotia apple farms\" . CBC News . Retrieved March 30, 2025 .\n\n- ↑ \"Where do new apple varieties come from?\" . Faculty of Agricultural and Environmental Sciences, McGill University. October 11, 2023 . Retrieved September 23, 2026 .\n\n- List of apple cultivars\n\n- Cripps Pink (Pink Lady)\n\n- Geheimrat Dr. Oldenburg\n\n- Gymnosporangium juniperi-virginianae\n\n- PRI disease resistant apple breeding program\n\n- Lists Countries by apple production Apple diseases\n\n- Countries by apple production\n\n- Isaac Newton's apple tree\n\nThis article about apples or apple cultivars is a stub . You can help Wikipedia by adding missing information .\n\n- Apple cultivars with patented mutants\n\n- Articles with short description\n\n- Short description matches Wikidata\n\n- Articles with 'species' microformats\n\n- CS1 maint: deprecated archival service\n\n- Commons category link is on Wikidata",
+      "paragraphs": [
+        "# Cortland (apple)",
+        "Cortland is a cultivar of apple developed at the New York State Agricultural Experiment Station in Geneva, New York , United States in 1898. [ 1 ] It is a cross of the McIntosh and Ben Davis apples. It was named after Cortland County , near Ithaca , New York, home of Cornell University . [ 2 ] It was first bred by American horticulturalist S.A Beach . [ 3 ]",
+        "## Characteristics",
+        "After the many attributes of McIntosh were discovered, plant breeders began crossing it with other varieties to enhance its traits. One of the earliest was the Cortland. The Cortland is capable of high yield in cold climates. [ 4 ] It ripens in early October. [ 5 ] It is harvested after the Gala and McIntosh, and at about the same time as the Honeycrisp . [ 6 ]",
+        "The Cortland apple is a flattened and irregular apple. Its skin is greenish yellow and deep red. Compared to the McIntosh, the Cortland is a sweet apple. It has white and juicy flesh, with a somewhat coarse texture. [ 4 ] Cortland is a soft apple, but not as soft as McIntosh. [ 7 ] Cortland is resistant to browning and is therefore suitable for fruit salads and charcuterie boards . [ 4 ] It could also be used to make the filling for apple pie ; [ 8 ] in this capacity, the Cortland, a relatively sweet apple, can be used together with the McIntosh, which is more tart. [ 9 ] Apple sauce made with the Cortland has a pink tinge. [ 10 ] Using the Cortland with a sweeter variety, such the Honeygold or Mutsu , could enhance the flavor. [ 9 ]",
+        "## Cultivation",
+        "In the United States, the Cortland is most commonly grown in New York, [ 2 ] which is responsible for four fifths of total Cortland production in the country. [ 11 ] : 20 It was a key variety in Vermont until the end of the twentieth century, when a tougher level of competition forced farmers to switch to more profitable varieties, such as the Honeycrisp, as well as new business models, notably pick-your-own orchards. [ 12 ]",
+        "In Nova Scotia, Canada, during the late 2000s, apple orchardists replaced the McIntosh and Cortland with newer varieties that brought multiple times more money per bin, namely the Ambrosia , Gala, and especially the Honeycrisp. [ 13 ] As of the mid-2020s, most of Canada's Cortland apples are harvested in Quebec and Ontario. [ 11 ] : 38 During that time, it was one of the dominant varieties in Quebec. [ 14 ]",
+        "## Patented mutants (sports)",
+        "The original Cortland variety, introduced in 1915 by the New York State Agricultural Experiment Station, produced apples which were 20–30% red, and was not patented. [ 15 ] Since then, several sports have been identified and patented:",
+        "## Descendant cultivars",
+        "## See also",
+        "## Footnotes",
+        "- ↑ National Fruit Collection , retrieved 19 April 2016",
+        "- Jump up to: 1 2 Newcomb, Melissa (September 19, 2024). \"Apples of Our Eye: A Love Letter to Cornell's Fabulous Fruit\" . Cornellians . Retrieved May 8, 2025 .",
+        "- ↑ Michael H. Chaplin Department of Horticulture, 106 Horticulture Hall, Iowa State University, Ames, IA 50011 http://hortsci.ashspublications.org/content/28/11/1079.full.pdf",
+        "- Jump up to: 1 2 3 Mikolajski, Andrew (2012). The Illustrated World Encyclopedia of Apples . Lorenz Books. p. 58. ISBN 978-0-7548-2066-6 .",
+        "- ↑ \"Apple Season: Calendar and Varieties\" . Rougemont . Retrieved September 18, 2025 .",
+        "- ↑ Coppolino, Andrew (September 24, 2022). \"The appeal of apples: changing consumer taste brings shift to crops grown\" . CBC News . Retrieved July 1, 2025 .",
+        "- ↑ \"Cortland, Empire & Jonathan Apples\" . Apple Holler . Retrieved September 16, 2025 .",
+        "- ↑ Zwieg, Chelsea (September 24, 2016). \"Comparing apples to apples\" . Milwaukee Journal Sentinel . Retrieved July 1, 2025 .",
+        "- Jump up to: 1 2 Kottke, Colleen (September 30, 2025). \"Evercrisp, Empire, Fuji, oh my! Here's what Wisconsin apple growers say is best for pie, cider, applesauce\" . Green Bay Press Gazette . Retrieved September 30, 2025 . {{ cite news }} : CS1 maint: deprecated archival service ( link )",
+        "- ↑ Beckerman, Jim (August 25, 2023). \"There are 2,500 varieties of apples in the U.S. Here's why — and a guide to the best\" . North Jersey . Retrieved July 1, 2025 . {{ cite news }} : CS1 maint: deprecated archival service ( link )",
+        "- Jump up to: 1 2 \"U.S. Apple Industry Outlook 2025\" (PDF) . U.S. Apple Association . Retrieved October 20, 2025 .",
+        "- ↑ \"The Honeycrisp Dilemma: Why Vermont Apple Growers Love and Hate the \"Diva\" Apple\" . Compass Vermont . October 18, 2025 . Retrieved November 10, 2025 .",
+        "- ↑ McMillan, Elizabeth (October 10, 2017). \" 'Complete turnaround': Honeycrisps reviving Nova Scotia apple farms\" . CBC News . Retrieved March 30, 2025 .",
+        "- ↑ \"Where do new apple varieties come from?\" . Faculty of Agricultural and Environmental Sciences, McGill University. October 11, 2023 . Retrieved September 23, 2026 .",
+        "- List of apple cultivars",
+        "- Cripps Pink (Pink Lady)",
+        "- Geheimrat Dr. Oldenburg",
+        "- Gymnosporangium juniperi-virginianae",
+        "- PRI disease resistant apple breeding program",
+        "- Lists Countries by apple production Apple diseases",
+        "- Countries by apple production",
+        "- Isaac Newton's apple tree",
+        "This article about apples or apple cultivars is a stub . You can help Wikipedia by adding missing information .",
+        "- Apple cultivars with patented mutants",
+        "- Articles with short description",
+        "- Short description matches Wikidata",
+        "- Articles with 'species' microformats",
+        "- CS1 maint: deprecated archival service",
+        "- Commons category link is on Wikidata"
+      ],
+      "word_count": 952,
+      "is_empty": false,
+      "author": "Contributors to Wikimedia projects",
+      "publisher": "Wikimedia Foundation, Inc.",
+      "published_date": "2026-09-23T14:27:07Z",
+      "fetched_at": "2026-12-30T06:04:13.739515+00:00",
+      "outbound_links": [
+        "https://es.wikipedia.org/wiki/Cortland_(manzana)",
+        "https://et.wikipedia.org/wiki/Cortland_(%C3%B5unasort)",
+        "https://fr.wikipedia.org/wiki/Cortland_(pomme)",
+        "https://pl.wikipedia.org/wiki/Cortland_(jab%C5%82o%C5%84)",
+        "https://sv.wikipedia.org/wiki/Cortland",
+        "https://vi.wikipedia.org/wiki/T%C3%A1o_Cortland",
+        "https://www.wikidata.org/wiki/Special:EntityPage/Q2998137#sitelinks-wikipedia",
+        "http://www.freepatentsonline.com/PP4800.html",
+        "http://www.freepatentsonline.com/PP5095.html",
+        "http://www.freepatentsonline.com/PP10049.html",
+        "https://commons.wikimedia.org/wiki/Category:Cortland%20(apple)",
+        "http://www.nationalfruitcollection.org.uk/full2.php?id=1291&&fruit=apple",
+        "https://alumni.cornell.edu/cornellians/apple-varieties/",
+        "http://hortsci.ashspublications.org/content/28/11/1079.full.pdf",
+        "https://rougemontcanada.ca/en/news/apple-season-calendar-and-varieties/",
+        "https://www.cbc.ca/news/canada/kitchener-waterloo/andrew-coppolino-apple-season-1.6593203",
+        "https://www.appleholler.com/cortland-empire-jonathan-apples/",
+        "https://www.jsonline.com/story/life/seasons/fall/2016/09/24/comparing-apples-apples/89911134/",
+        "https://www.greenbaypressgazette.com/story/news/2025/09/30/wisconsin-apple-growers-recommend-best-types-for-pie-applesauce-cider/86169780007/",
+        "https://www.northjersey.com/story/entertainment/dining/2023/08/25/apple-guide-best-ways-cooking-and-eating/70615106007/",
+        "https://usaa.memberclicks.net/assets/Industry%20Outlook%202025%20FINAL.pdf",
+        "https://www.compassvermont.com/p/the-honeycrisp-dilemma-why-vermont",
+        "https://www.cbc.ca/news/canada/nova-scotia/honeycrisp-apples-nova-scotia-s-cash-crop-1.4346780",
+        "https://www.mcgill.ca/macdonald/channels/news/where-do-new-apple-varieties-come-351785"
+      ],
+      "citation_count": 24,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    },
+    {
+      "url": "https://www.foodrepublic.com/1511727/which-apple-varities-brown-faster/",
+      "title": "The Apple Varieties That Brown The Slowest After Slicing - Food Republic",
+      "source_domain": "foodrepublic.com",
+      "cleaned_text": "- Storage and Preservation Tips\n\n# The Apple Varieties That Brown The Slowest After Slicing\n\nBrown, squishy apple slices are a sad sight, indeed. Though this discoloration does not affect how safe the apple is to eat, that oxygen exposure that causes browning can change the taste, texture, and certainly the appearance. While there are many tips and tricks that can stave off the inevitable, it might be even wiser to buy apple varieties that are the least susceptible to browning in the first place. This is especially helpful if you want to use apples to meal prep in advance, or on a cheese board that might sit out for a while at a party.\n\nThe type and quantity of enzymes present in an apple, along with its amount of antioxidants, determines how quickly it will brown. Varieties such as Pink Lady, Empire, Cortland, RubyFrost, Ginger Gold, Evercrisp, Snow Sweet, Cosmic Crisp, and Ambrosia are good options for apples that will not brown too fast, and many of these can likely be found at your local supermarket.\n\nOn the other hand, the apple breed known as Arctic has been genetically engineered so that \"the genes that code for the enzyme that causes browning\" are \"silenced,\" per the Journal of Young Investigators . Opal apples were also created using gene silencing to prevent browning. Other slow-to-brown types of apples are created by selective breeding and combining different apple varieties that have favorable qualities.\n\n## What causes apples to brown?\n\nThe browning in apples happens because of a chemical reaction between phenols in the apple and oxygen in the surrounding air, which is accelerated by another enzyme in the fruit called polyphenol oxidase. This causes the apple to produce the brown pigment melanin, which may sound familiar, because it's what creates eye, hair, and skin pigmentation in humans and other organisms.\n\nTechnically speaking, you want apples that are low in polyphenol oxidase and peroxidase. Additionally, greater amounts of antioxidants such as vitamin C can also contribute to a slower rate of browning. Of course, you can't exactly go to the store and ask an employee to show you apples that have low amounts of these enzymes. Looking for the aforementioned apple varieties and doing your part to delay browning is key.\n\nOnce you slice your apples, try storing them in cold water with the addition of salt, lemon juice, honey, vinegar, or sugar. Acidic lemon and vinegar alter the pH of the water to prevent browning, sugar or honey can provide a barrier to oxygen, and salt can inhibit the enzymes that cause discoloration. Though everyone who's tried to preserve apples before has a favorite method, a salt water solution typically proves to be the most effective. Just make sure to rinse the slices off to remove the salty taste .\n\n## What to do with browned apples\n\nDespite your best efforts to shop wisely and store your fruit properly, sometimes your apples end up browning anyway. Maybe you sliced up some apples, got distracted, and left them languishing on the kitchen counter. Or perhaps all your local store had to offer was quick-to-brown breeds like McIntosh, and time caught up to them. What do you do if you hate to waste food, but your apples are now unappetizing to eat raw?\n\nThe good news is that oxidized apples are perfectly suited for cooking. Apple pie is the most obvious solution, but there are plenty of less labor-intensive preparations that can encourage you to use up your browned apples ASAP. Cut them into cubes, add some water and sugar, and cook them down into a compote to top oatmeal, yogurt, or ice cream. If you have some time to spare, get to baking an apple crisp, crumble, or even an apple croissant bread pudding .\n\nIf you can't be bothered to deal with browned apples in the moment, you can also freeze them. The texture will turn even more spongy, but they will still work great whenever the craving for homemade applesauce or apple pie strikes. After cooking them with spices and sugar, no one will be able to tell that you started out with apples past their prime.",
+      "paragraphs": [
+        "- Storage and Preservation Tips",
+        "# The Apple Varieties That Brown The Slowest After Slicing",
+        "Brown, squishy apple slices are a sad sight, indeed. Though this discoloration does not affect how safe the apple is to eat, that oxygen exposure that causes browning can change the taste, texture, and certainly the appearance. While there are many tips and tricks that can stave off the inevitable, it might be even wiser to buy apple varieties that are the least susceptible to browning in the first place. This is especially helpful if you want to use apples to meal prep in advance, or on a cheese board that might sit out for a while at a party.",
+        "The type and quantity of enzymes present in an apple, along with its amount of antioxidants, determines how quickly it will brown. Varieties such as Pink Lady, Empire, Cortland, RubyFrost, Ginger Gold, Evercrisp, Snow Sweet, Cosmic Crisp, and Ambrosia are good options for apples that will not brown too fast, and many of these can likely be found at your local supermarket.",
+        "On the other hand, the apple breed known as Arctic has been genetically engineered so that \"the genes that code for the enzyme that causes browning\" are \"silenced,\" per the Journal of Young Investigators . Opal apples were also created using gene silencing to prevent browning. Other slow-to-brown types of apples are created by selective breeding and combining different apple varieties that have favorable qualities.",
+        "## What causes apples to brown?",
+        "The browning in apples happens because of a chemical reaction between phenols in the apple and oxygen in the surrounding air, which is accelerated by another enzyme in the fruit called polyphenol oxidase. This causes the apple to produce the brown pigment melanin, which may sound familiar, because it's what creates eye, hair, and skin pigmentation in humans and other organisms.",
+        "Technically speaking, you want apples that are low in polyphenol oxidase and peroxidase. Additionally, greater amounts of antioxidants such as vitamin C can also contribute to a slower rate of browning. Of course, you can't exactly go to the store and ask an employee to show you apples that have low amounts of these enzymes. Looking for the aforementioned apple varieties and doing your part to delay browning is key.",
+        "Once you slice your apples, try storing them in cold water with the addition of salt, lemon juice, honey, vinegar, or sugar. Acidic lemon and vinegar alter the pH of the water to prevent browning, sugar or honey can provide a barrier to oxygen, and salt can inhibit the enzymes that cause discoloration. Though everyone who's tried to preserve apples before has a favorite method, a salt water solution typically proves to be the most effective. Just make sure to rinse the slices off to remove the salty taste .",
+        "## What to do with browned apples",
+        "Despite your best efforts to shop wisely and store your fruit properly, sometimes your apples end up browning anyway. Maybe you sliced up some apples, got distracted, and left them languishing on the kitchen counter. Or perhaps all your local store had to offer was quick-to-brown breeds like McIntosh, and time caught up to them. What do you do if you hate to waste food, but your apples are now unappetizing to eat raw?",
+        "The good news is that oxidized apples are perfectly suited for cooking. Apple pie is the most obvious solution, but there are plenty of less labor-intensive preparations that can encourage you to use up your browned apples ASAP. Cut them into cubes, add some water and sugar, and cook them down into a compote to top oatmeal, yogurt, or ice cream. If you have some time to spare, get to baking an apple crisp, crumble, or even an apple croissant bread pudding .",
+        "If you can't be bothered to deal with browned apples in the moment, you can also freeze them. The texture will turn even more spongy, but they will still work great whenever the craving for homemade applesauce or apple pie strikes. After cooking them with spices and sugar, no one will be able to tell that you started out with apples past their prime."
+      ],
+      "word_count": 697,
+      "is_empty": false,
+      "author": "Sarah Sierra-Mohamed",
+      "publisher": "Food Republic",
+      "published_date": "2024-02-11T12:15:07+00:00",
+      "fetched_at": "2026-12-30T06:04:16.822243+00:00",
+      "outbound_links": [
+        "https://www.jyi.org/2012-october/2017/7/19/apples-that-dont-turn-brown-whats-keeping-them-off-the-shelves"
+      ],
+      "citation_count": 1,
+      "has_editorial_signals": false,
+      "editorial_notes": [],
+      "has_paywall_hint": false
+    }
+  ],
+  "failed_urls": [
+    {
+      "url": "https://www.healthline.com/nutrition/10-health-benefits-of-apples",
+      "error": "Failed to load webpage in browser."
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-001",
+      "claim_text": "A cooking apple is an apple that is used primarily for cooking, unlike a dessert apple which is eaten raw.",
+      "source_url": "https://en.wikipedia.org/wiki/Cooking_apple",
+      "source_title": "Cooking apple - Wikipedia",
+      "supporting_text": "A cooking apple or culinary apple is an apple that is used primarily for cooking, as opposed to a dessert apple , which is eaten raw.",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim_text": "Apples can be cooked down into sauce, apple butter, or fruit preserves, and can be baked and served with custard, pies, or apple crumble.",
+      "source_url": "https://en.wikipedia.org/wiki/Cooking_apple",
+      "source_title": "Cooking apple - Wikipedia",
+      "supporting_text": "Apples can be cooked down into sauce , apple butter , or fruit preserves . They can be baked in an oven and served with custard , and made into pies or apple crumble .",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim_text": "In the United Kingdom, roast pork is commonly served with cold apple sauce made from boiled and mashed apples.",
+      "source_url": "https://en.wikipedia.org/wiki/Cooking_apple",
+      "source_title": "Cooking apple - Wikipedia",
+      "supporting_text": "In the UK roast pork is commonly served with cold apple sauce made from boiled and mashed apples.",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim_text": "Braeburn apples remain firm when baked and are well suited for pies and tarts that should not be overly juicy.",
+      "source_url": "https://www.allrecipes.com/article/apples/",
+      "source_title": "Your Guide to the Best Apples for Baking and Cooking",
+      "supporting_text": "Braeburns have a sweet-tart flavor, with a texture that remains firm when it’s baked. An all-purpose apple , it works well in pies and tarts where you don’t want the filling to be overly juicy.",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-005",
+      "claim_text": "Cortland apples’ flesh does not brown quickly, making sliced Cortlands ideal for salads and cheese plates.",
+      "source_url": "https://www.allrecipes.com/article/apples/",
+      "source_title": "Your Guide to the Best Apples for Baking and Cooking",
+      "supporting_text": "When sliced, Cortlands are a excellent for salads and cheese plates , as the flesh doesn’t brown and discolor quickly.",
+      "claim_type": "factual"
+    },
+    {
+      "claim_id": "CLM-006",
+      "claim_text": "Fuji apples hold their shape when cooked, making them a good choice for baking.",
+      "source_url": "https://www.allrecipes.com/article/apples/",
+      "source_title": "Your Guide to the Best Apples for Baking and Cooking",
+      "supporting_text": "Fuji apples are among the most popular apples for eating fresh, but they’re also great for baking , as they hold their shape when they cook.",
+      "claim_type": "factual"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EVD-001",
+      "claim_id": "CLM-001",
+      "source_url": "https://www.allrecipes.com/article/apples/",
+      "source_title": "Your Guide to the Best Apples for Baking and Cooking",
+      "source_domain": "allrecipes.com",
+      "passage": "One of the most popular tart apples, Granny Smiths are crisp and quite sour. They’re a good all-purpose cooking apple , and their flavor is enhanced when paired with sweeter, spicier apples in pies and crisps.",
+      "retrieved_at": "2026-12-30T06:02:44.367137+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-002",
+      "claim_id": "CLM-002",
+      "source_url": "https://www.allrecipes.com/article/apples/",
+      "source_title": "Your Guide to the Best Apples for Baking and Cooking",
+      "source_domain": "allrecipes.com",
+      "passage": "A classic bright red apple with green undertones, juicy, crisp McIntoshes tend to break down when cooked. They are delicious eaten out of hand or in sauce, and are best paired with Golden Delicious or other apples in pies and other baked goods .",
+      "retrieved_at": "2026-12-30T06:02:44.367137+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-003",
+      "claim_id": "CLM-003",
+      "source_url": "https://www.allrecipes.com/article/apples/",
+      "source_title": "Your Guide to the Best Apples for Baking and Cooking",
+      "source_domain": "allrecipes.com",
+      "passage": "With so many varieties of apples to choose from — more than 2,500 in the United States alone — no wonder it’s challenging to know which apple to use for what kind of recipe. Let’s compare some of the most popular commercially available apples to help you sort out which ones are the best apples for apple pie , the best apples for applesauce , the best apples for all-purpose baking, and more.",
+      "retrieved_at": "2026-12-30T06:02:44.367137+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-004",
+      "claim_id": "CLM-004",
+      "source_url": "https://en.wikipedia.org/wiki/Cooking_apple",
+      "source_title": "Cooking apple - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "passage": "> Properties of a good apple — Apples for table are characterised by a firm pulp, elevated, poignant flavour, regular form, and beautiful colouring; those for kitchen use by the property of falling as it is technically termed, or forming in general a pulpy mass of equal consistency when baked or boiled, and by a large size. Some sorts of apples have the property of falling when green, as the Keswick , Carlisle, Hawthornden , and other codlins; and some only after being ripe, as the russet tribes. Those with this property when green are particularly valuable for affording sauces to geese early in the season, and for succeeding the gooseberry in tarts.",
+      "retrieved_at": "2026-12-30T06:02:42.010301+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-005",
+      "claim_id": "CLM-005",
+      "source_url": "https://en.wikipedia.org/wiki/Cooking_apple",
+      "source_title": "Cooking apple - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "passage": "A cooking apple or culinary apple is an apple that is used primarily for cooking, as opposed to a dessert apple , which is eaten raw. Cooking apples are generally larger, and can be tarter than dessert varieties. Some varieties have a firm flesh that does not break down much when cooked. Culinary varieties with a high acid content produce froth when cooked, which is desirable for some recipes. [ 1 ] Britain grows a large range of apples specifically for cooking. Worldwide, dual-purpose varieties (for both cooking and eating raw) are more widely grown.",
+      "retrieved_at": "2026-12-30T06:02:42.010301+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-006",
+      "claim_id": "CLM-006",
+      "source_url": "https://en.wikipedia.org/wiki/Cooking_apple",
+      "source_title": "Cooking apple - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "passage": "A cooking apple or culinary apple is an apple that is used primarily for cooking, as opposed to a dessert apple , which is eaten raw. Cooking apples are generally larger, and can be tarter than dessert varieties. Some varieties have a firm flesh that does not break down much when cooked. Culinary varieties with a high acid content produce froth when cooked, which is desirable for some recipes. [ 1 ] Britain grows a large range of apples specifically for cooking. Worldwide, dual-purpose varieties (for both cooking and eating raw) are more widely grown.",
+      "retrieved_at": "2026-12-30T06:02:42.010301+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-007",
+      "claim_id": "CLM-002",
+      "source_url": "https://www.simplyrecipes.com/recipes/apple_butter/",
+      "source_title": "You’ll Want to Spread This Spiced Apple Butter On Almost Everything",
+      "source_domain": "simplyrecipes.com",
+      "passage": "Apple butter is a smoother, more concentrated form of applesauce . The methods for making the two both start out similarly, by slow-cooking apples until they’re soft and mushy. Applesauce will be ready at this saucy stage, sometimes with the addition of sugar and/or spices to flavor it. But to make apple butter, you puree the stewed apples and cook them down further so more liquid evaporates and the apples caramelize.",
+      "retrieved_at": "2026-12-30T06:03:14.902137+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-008",
+      "claim_id": "CLM-002",
+      "source_url": "https://theviewfromgreatisland.com/fall-apple-preserves/",
+      "source_title": "Fall Apple Preserves",
+      "source_domain": "theviewfromgreatisland.com",
+      "passage": "My One Hour No Sugar Apple Butter Recipe is a healthy small batch fruit butter that has the flavor of fresh apples with just a hint of spice, and best of all, this fresh fruit spread is ready in an hour!",
+      "retrieved_at": "2026-12-30T06:03:21.183537+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-009",
+      "claim_id": "CLM-003",
+      "source_url": "https://oakden.co.uk/roast-pork-with-apple-sauce/",
+      "source_title": "Roast Pork With Apple Sauce – OAKDEN",
+      "source_domain": "oakden.co.uk",
+      "passage": "This is a classic roast pork recipe, roasted in cider, and served with real apple sauce. Slow-Roasting: this recipe is one the best dishes that encapsulates everything great about this cooking method – it is both a great favourite to cook and eat, the smells in the kitchen are wonderful, and the rewards are worth the effort many times over. The meat comes out meltingly soft and served with mash, braised red cabbage and apple sauce it really does not get any better than this recipe – the braised red cabbage is recommended as the flavour combinations and contrasts are simply delicious .",
+      "retrieved_at": "2026-12-30T06:03:38.040625+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-010",
+      "claim_id": "CLM-006",
+      "source_url": "https://www.simplyrecipes.com/recipes/apple_butter/",
+      "source_title": "You’ll Want to Spread This Spiced Apple Butter On Almost Everything",
+      "source_domain": "simplyrecipes.com",
+      "passage": "It’s hard to find any apple butter, let alone good apple butter in the grocery store these days. Making apple butter is a great way to preserve the fruits of an apple harvest.",
+      "retrieved_at": "2026-12-30T06:03:14.902137+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-011",
+      "claim_id": "CLM-006",
+      "source_url": "https://oakden.co.uk/roast-pork-with-apple-sauce/",
+      "source_title": "Roast Pork With Apple Sauce – OAKDEN",
+      "source_domain": "oakden.co.uk",
+      "passage": "When cooked, take out the roasting tray, turn the oven back up to 250C. Carefully slice off the rind and place it on a flat baking sheet, greased with a little oil. Cover the pork joint loosely with the foil once more and allow to cool somewhere. Put the removed rind, uncovered, back into the hot oven for 10 minutes to crisp up and turn into a golden crackling. Remove it from the oven once crisp and break up into golden shards to sprinkle over the slices of slow roasted pork.",
+      "retrieved_at": "2026-12-30T06:03:38.040625+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-012",
+      "claim_id": "CLM-004",
+      "source_url": "https://www.seriouseats.com/best-apples-for-baking-12192876",
+      "source_title": "Not All Apples Make Good Pies—Here’s Which Varieties Baking Experts Recommend",
+      "source_domain": "seriouseats.com",
+      "passage": "These reddish-orange apples are crisp and firm, with balanced sweetness and warm spiced notes of cinnamon and nutmeg. In his guide to the best apples for apple pie, former Serious Eats editor Kenji found that Braeburn apples manage to “soften fully while still retaining a good deal of texture when baked,” and recommends using them in pies, tarts, and sauces. They are also a good apple for eating raw.",
+      "retrieved_at": "2026-12-30T06:03:53.590670+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-013",
+      "claim_id": "CLM-004",
+      "source_url": "https://assortedapples.com/facts/best-apples-for-baking/",
+      "source_title": "Best Apples for Baking Pies, Crisps and Tarts | Assorted Apples",
+      "source_domain": "assortedapples.com",
+      "passage": "Which apples hold up in pies, crisps and tarts, and which turn to mush.",
+      "retrieved_at": "2026-12-30T06:03:59.962762+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-014",
+      "claim_id": "CLM-005",
+      "source_url": "https://en.wikipedia.org/wiki/Cortland_(apple)",
+      "source_title": "Cortland (apple) - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "passage": "The Cortland apple is a flattened and irregular apple. Its skin is greenish yellow and deep red. Compared to the McIntosh, the Cortland is a sweet apple. It has white and juicy flesh, with a somewhat coarse texture. [ 4 ] Cortland is a soft apple, but not as soft as McIntosh. [ 7 ] Cortland is resistant to browning and is therefore suitable for fruit salads and charcuterie boards . [ 4 ] It could also be used to make the filling for apple pie ; [ 8 ] in this capacity, the Cortland, a relatively sweet apple, can be used together with the McIntosh, which is more tart. [ 9 ] Apple sauce made with the Cortland has a pink tinge. [ 10 ] Using the Cortland with a sweeter variety, such the Honeygold or Mutsu , could enhance the flavor. [ 9 ]",
+      "retrieved_at": "2026-12-30T06:04:13.739515+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    },
+    {
+      "evidence_id": "EVD-015",
+      "claim_id": "CLM-005",
+      "source_url": "https://www.foodrepublic.com/1511727/which-apple-varities-brown-faster/",
+      "source_title": "The Apple Varieties That Brown The Slowest After Slicing - Food Republic",
+      "source_domain": "foodrepublic.com",
+      "passage": "Brown, squishy apple slices are a sad sight, indeed. Though this discoloration does not affect how safe the apple is to eat, that oxygen exposure that causes browning can change the taste, texture, and certainly the appearance. While there are many tips and tricks that can stave off the inevitable, it might be even wiser to buy apple varieties that are the least susceptible to browning in the first place. This is especially helpful if you want to use apples to meal prep in advance, or on a cheese board that might sit out for a while at a party.",
+      "retrieved_at": "2026-12-30T06:04:16.822243+00:00",
+      "independence_status": "independent",
+      "independence_note": "Different domain with no detected copied text or shared outbound links.",
+      "shared_references": []
+    }
+  ],
+  "verification_results": [
+    {
+      "claim_id": "CLM-001",
+      "claim_text": "A cooking apple is an apple that is used primarily for cooking, unlike a dessert apple which is eaten raw.",
+      "status": "PARTIALLY_SUPPORTED",
+      "explanation": "The evidence states that Granny Smith apples are a good all‑purpose cooking apple, confirming that a cooking apple is used for cooking. However, the passage does not mention dessert apples or the contrast that dessert apples are eaten raw, so that part of the claim is not verified by the provided evidence.",
+      "supporting_evidence_ids": [
+        "EVD-001"
+      ],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.85,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-002",
+      "claim_text": "Apples can be cooked down into sauce, apple butter, or fruit preserves, and can be baked and served with custard, pies, or apple crumble.",
+      "status": "PARTIALLY_SUPPORTED",
+      "explanation": "The evidence confirms that apples can be cooked down into sauce (EVD-002 mentions apples in sauce; EVD-007 describes applesauce) and into apple butter (EVD-007 and EVD-008 describe making apple butter by cooking apples down). It also shows that apples are used in baked goods such as pies (EVD-002) and other baked goods, supporting the claim that they can be baked and served in pies. However, none of the passages mention serving apples with custard or apple crumble, nor do they explicitly refer to fruit preserves (they discuss apple butter, which is a type of fruit spread but not labeled as \"preserves\"). Therefore the claim is only partially supported by the available evidence.",
+      "supporting_evidence_ids": [
+        "EVD-002",
+        "EVD-007",
+        "EVD-008"
+      ],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.78,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-003",
+      "claim_text": "In the United Kingdom, roast pork is commonly served with cold apple sauce made from boiled and mashed apples.",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "explanation": "The provided evidence includes a UK-based roast pork recipe that mentions serving the dish with apple sauce (EVD-009), but it does not specify that the sauce is cold, nor that it is made from boiled and mashed apples. Additionally, a single recipe does not establish that this practice is common across the United Kingdom. No evidence directly addresses the preparation method or the prevalence of the serving style, so the claim cannot be verified nor refuted.",
+      "supporting_evidence_ids": [],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.2,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-004",
+      "claim_text": "Braeburn apples remain firm when baked and are well suited for pies and tarts that should not be overly juicy.",
+      "status": "PARTIALLY_SUPPORTED",
+      "explanation": "EVD-012 explicitly states that Braeburn apples are crisp and firm, and that they \"soften fully while still retaining a good deal of texture when baked,\" and recommends them for pies and tarts. This directly supports the claim that Braeburn apples remain firm when baked and are well suited for pies and tarts. However, the evidence does not mention anything about the apples being low‑juiciness or that the pies/tarts should not be overly juicy, so that part of the claim is unverified.",
+      "supporting_evidence_ids": [
+        "EVD-012"
+      ],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.85,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-005",
+      "claim_text": "Cortland apples’ flesh does not brown quickly, making sliced Cortlands ideal for salads and cheese plates.",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "explanation": "Claim verification could not be completed due to an LLM error. No judgment was fabricated.",
+      "supporting_evidence_ids": [],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.0,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    },
+    {
+      "claim_id": "CLM-006",
+      "claim_text": "Fuji apples hold their shape when cooked, making them a good choice for baking.",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "explanation": "Claim verification could not be completed due to an LLM error. No judgment was fabricated.",
+      "supporting_evidence_ids": [],
+      "contradicting_evidence_ids": [],
+      "confidence_estimate": 0.0,
+      "confidence_note": "Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.",
+      "independence_warning": ""
+    }
+  ],
+  "reliability_scores": [
+    {
+      "url": "https://www.seriouseats.com/best-apples-for-baking-12192876",
+      "title": "Not All Apples Make Good Pies—Here’s Which Varieties Baking Experts Recommend",
+      "source_domain": "seriouseats.com",
+      "total_score": 85.4,
+      "rating_band": "High Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'https://www.facebook.com/seriouseats'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Serious Eats' (seriouseats.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 13.0,
+          "max_score": 20.0,
+          "explanation": "3 external reference links found inside the article."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 17.4,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (2007 words), some data/date references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-10-26, ~0.2 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 7.0,
+          "max_score": 10.0,
+          "explanation": "Observable review/editorial signals: Mentions 'editorial guidelines'."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cooking_apple",
+      "title": "Cooking apple - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "total_score": 83.0,
+      "rating_band": "High Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 13.0,
+          "max_score": 20.0,
+          "explanation": "Collective attribution present ('Contributors to Wikimedia projects')."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Wikimedia Foundation, Inc.' (en.wikipedia.org)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "26 external reference links detected in the article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (1021 words), frequent data/study references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-11-03, ~0.2 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cortland_(apple)",
+      "title": "Cortland (apple) - Wikipedia",
+      "source_domain": "en.wikipedia.org",
+      "total_score": 83.0,
+      "rating_band": "High Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 13.0,
+          "max_score": 20.0,
+          "explanation": "Collective attribution present ('Contributors to Wikimedia projects')."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Wikimedia Foundation, Inc.' (en.wikipedia.org)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "24 external reference links detected in the article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (952 words), frequent data/study references."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-09-23, ~0.3 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://theviewfromgreatisland.com/fall-apple-preserves/",
+      "title": "Fall Apple Preserves",
+      "source_domain": "theviewfromgreatisland.com",
+      "total_score": 69.0,
+      "rating_band": "Moderate Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Sue Moran'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'The View from Great Island' (theviewfromgreatisland.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 13.0,
+          "max_score": 20.0,
+          "explanation": "3 external reference links found inside the article."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 13.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (760 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 3.0,
+          "max_score": 10.0,
+          "explanation": "Older publication (2021-09-26, ~5.3 years ago); check for newer updates."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://www.allrecipes.com/article/apples/",
+      "title": "Your Guide to the Best Apples for Baking and Cooking",
+      "source_domain": "allrecipes.com",
+      "total_score": 67.0,
+      "rating_band": "Moderate Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'https://www.facebook.com/allrecipes'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Allrecipes' (allrecipes.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 8.0,
+          "max_score": 20.0,
+          "explanation": "1 external reference link(s) found inside the article."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 11.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (1052 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 3.0,
+          "max_score": 10.0,
+          "explanation": "Older publication (2021-08-19, ~5.4 years ago); check for newer updates."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 7.0,
+          "max_score": 10.0,
+          "explanation": "Observable review/editorial signals: Mentions 'editorial guidelines'."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://www.simplyrecipes.com/recipes/apple_butter/",
+      "title": "You’ll Want to Spread This Spiced Apple Butter On Almost Everything",
+      "source_domain": "simplyrecipes.com",
+      "total_score": 64.0,
+      "rating_band": "Moderate Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'https://www.facebook.com/simplyrecipes'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Simply Recipes' (simplyrecipes.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No external reference links detected in the main article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 9.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (1873 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-07-06, ~0.5 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 7.0,
+          "max_score": 10.0,
+          "explanation": "Observable review/editorial signals: Mentions 'editorial guidelines'."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://www.foodrepublic.com/1511727/which-apple-varities-brown-faster/",
+      "title": "The Apple Varieties That Brown The Slowest After Slicing - Food Republic",
+      "source_domain": "foodrepublic.com",
+      "total_score": 61.5,
+      "rating_band": "Moderate Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Sarah Sierra-Mohamed'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Food Republic' (foodrepublic.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 8.0,
+          "max_score": 20.0,
+          "explanation": "1 external reference link(s) found inside the article."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 8.0,
+          "max_score": 20.0,
+          "explanation": "Based on moderate length (697 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 5.5,
+          "max_score": 10.0,
+          "explanation": "Moderately dated (2024-02-11, ~2.9 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://assortedapples.com/facts/best-apples-for-baking/",
+      "title": "Best Apples for Baking Pies, Crisps and Tarts | Assorted Apples",
+      "source_domain": "assortedapples.com",
+      "total_score": 56.0,
+      "rating_band": "Limited Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 20.0,
+          "max_score": 20.0,
+          "explanation": "Named author identified: 'Assorted Apples'."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Assorted Apples' (assortedapples.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No external reference links detected in the main article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 6.0,
+          "max_score": 20.0,
+          "explanation": "Based on moderate length (336 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026-10-23, ~0.2 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://www.britannica.com/question/How-are-apples-used-in-food-and-cooking",
+      "title": "How are apples used in food and cooking?  | Britannica",
+      "source_domain": "britannica.com",
+      "total_score": 38.0,
+      "rating_band": "Low Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No named author or contributor metadata found."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 18.0,
+          "max_score": 20.0,
+          "explanation": "Explicit publisher metadata found: 'Encyclopedia Britannica' (britannica.com)."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No external reference links detected in the main article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 3.0,
+          "max_score": 20.0,
+          "explanation": "Based on brief content (97 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 10.0,
+          "max_score": 10.0,
+          "explanation": "Published/updated recently (2026, ~0.5 years ago)."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 7.0,
+          "max_score": 10.0,
+          "explanation": "Observable review/editorial signals: Mentions 'fact-checked by'."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    },
+    {
+      "url": "https://oakden.co.uk/roast-pork-with-apple-sauce/",
+      "title": "Roast Pork With Apple Sauce – OAKDEN",
+      "source_domain": "oakden.co.uk",
+      "total_score": 24.0,
+      "rating_band": "Low Transparency",
+      "criteria": [
+        {
+          "criterion": "Author transparency",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No named author or contributor metadata found."
+        },
+        {
+          "criterion": "Publisher transparency",
+          "score": 11.0,
+          "max_score": 20.0,
+          "explanation": "Publisher fell back to domain name ('oakden.co.uk') with no separate structured publisher metadata."
+        },
+        {
+          "criterion": "References and citations",
+          "score": 0.0,
+          "max_score": 20.0,
+          "explanation": "No external reference links detected in the main article body."
+        },
+        {
+          "criterion": "Evidence quality",
+          "score": 9.0,
+          "max_score": 20.0,
+          "explanation": "Based on substantial length (1045 words), few explicit data or study cues."
+        },
+        {
+          "criterion": "Publication date and freshness",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No publication or update date found in page metadata."
+        },
+        {
+          "criterion": "Editorial transparency",
+          "score": 2.0,
+          "max_score": 10.0,
+          "explanation": "No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide)."
+        }
+      ],
+      "disclaimer": "Source reliability measures transparency signals only; it does not guarantee that an individual claim is true."
+    }
+  ],
+  "final_report": "# Autonomous Web Research Report\n\n*Generated: 2026-12-30 06:04 UTC*\n\n## 1. Research Question\n\n> tell me the  use  of apples\n\n**Objective:** Identify and describe the various uses of apples across culinary, nutritional, industrial, cultural, and agricultural contexts.\n\n**Subtopics investigated:** Culinary applications: fresh consumption, cooking, baking, and beverage preparation, Nutritional and health benefits, including vitamins, fiber, and disease‑prevention properties, Industrial and commercial uses such as cider production, apple‑based cosmetics, and bio‑fuel research, Cultural, historical, and symbolic roles of apples in folklore, art, and traditions, Agricultural considerations and potential limitations, including storage, pest management, and allergy risks\n\n## 2. Executive Summary\n\nAutomated research for 'tell me the  use  of apples' evaluated 6 extracted factual claim(s): 0 supported, 3 partially supported, 0 contradicted, and 3 with insufficient evidence.\n\n**Verification Snapshot:** `SUPPORTED`: 0 | `PARTIALLY_SUPPORTED`: 3 | `CONTRADICTED`: 0 | `INSUFFICIENT_EVIDENCE`: 3\n\n## 3. Research Methodology\n\nThis report was produced using a modular LangGraph pipeline: question analysis, diverse query generation, DuckDuckGo web search, headless Chromium page fetching (Playwright with URL/SSRF safety guards and `robots.txt` checks), BeautifulSoup HTML extraction, content cleaning, atomic factual claim extraction, independent evidence retrieval (1 retry round(s)), meaning-based claim verification, and transparent source reliability scoring.\n\n**Initial search queries:**\n- culinary uses of apples in baking and cooking\n- nutritional benefits and health effects of apples\n- industrial applications of apples cider cosmetics biofuel\n- cultural symbolism and historical significance of apples\n\n**Claim-level evidence queries:**\n- cooking apple definition versus dessert apple\n- apple sauce apple butter fruit preserves recipes\n- UK roast pork served with apple sauce\n- Braeburn apples firmness baked pies and tarts\n- Cortland apple flesh browning rate compared to other varieties\n\n## 4. Main Findings\n\n- [CLM-001] (PARTIALLY_SUPPORTED) A cooking apple is an apple that is used primarily for cooking, unlike a dessert apple which is eaten raw.\n- [CLM-002] (PARTIALLY_SUPPORTED) Apples can be cooked down into sauce, apple butter, or fruit preserves, and can be baked and served with custard, pies, or apple crumble.\n- [CLM-003] (INSUFFICIENT_EVIDENCE) In the United Kingdom, roast pork is commonly served with cold apple sauce made from boiled and mashed apples.\n- [CLM-004] (PARTIALLY_SUPPORTED) Braeburn apples remain firm when baked and are well suited for pies and tarts that should not be overly juicy.\n- [CLM-005] (INSUFFICIENT_EVIDENCE) Cortland apples’ flesh does not brown quickly, making sliced Cortlands ideal for salads and cheese plates.\n- [CLM-006] (INSUFFICIENT_EVIDENCE) Fuji apples hold their shape when cooked, making them a good choice for baking.\n\n## 5. Individual Factual Claims\n\n- **CLM-001:** A cooking apple is an apple that is used primarily for cooking, unlike a dessert apple which is eaten raw. [[1]](https://en.wikipedia.org/wiki/Cooking_apple)\n  - *Source excerpt:* \"A cooking apple or culinary apple is an apple that is used primarily for cooking, as opposed to a dessert apple , which is eaten raw.\"\n- **CLM-002:** Apples can be cooked down into sauce, apple butter, or fruit preserves, and can be baked and served with custard, pies, or apple crumble. [[1]](https://en.wikipedia.org/wiki/Cooking_apple)\n  - *Source excerpt:* \"Apples can be cooked down into sauce , apple butter , or fruit preserves . They can be baked in an oven and served with custard , and made into pies or apple crumble .\"\n- **CLM-003:** In the United Kingdom, roast pork is commonly served with cold apple sauce made from boiled and mashed apples. [[1]](https://en.wikipedia.org/wiki/Cooking_apple)\n  - *Source excerpt:* \"In the UK roast pork is commonly served with cold apple sauce made from boiled and mashed apples.\"\n- **CLM-004:** Braeburn apples remain firm when baked and are well suited for pies and tarts that should not be overly juicy. [[2]](https://www.allrecipes.com/article/apples/)\n  - *Source excerpt:* \"Braeburns have a sweet-tart flavor, with a texture that remains firm when it’s baked. An all-purpose apple , it works well in pies and tarts where you don’t want the filling to be overly juicy.\"\n- **CLM-005:** Cortland apples’ flesh does not brown quickly, making sliced Cortlands ideal for salads and cheese plates. [[2]](https://www.allrecipes.com/article/apples/)\n  - *Source excerpt:* \"When sliced, Cortlands are a excellent for salads and cheese plates , as the flesh doesn’t brown and discolor quickly.\"\n- **CLM-006:** Fuji apples hold their shape when cooked, making them a good choice for baking. [[2]](https://www.allrecipes.com/article/apples/)\n  - *Source excerpt:* \"Fuji apples are among the most popular apples for eating fresh, but they’re also great for baking , as they hold their shape when they cook.\"\n\n## 6. Claim Verification Status\n\n| Claim ID | Status | Est. Confidence* | Explanation |\n| :--- | :--- | :---: | :--- |\n| **CLM-001** | `PARTIALLY_SUPPORTED` | 0.85 | The evidence states that Granny Smith apples are a good all‑purpose cooking apple, confirming that a cooking apple is used for cooking. However, the passage does not mention dessert apples or the contrast that dessert apples are eaten raw, so that part of the claim is not verified by the provided evidence. |\n| **CLM-002** | `PARTIALLY_SUPPORTED` | 0.78 | The evidence confirms that apples can be cooked down into sauce (EVD-002 mentions apples in sauce; EVD-007 describes applesauce) and into apple butter (EVD-007 and EVD-008 describe making apple butter by cooking apples down). It also shows that apples are used in baked goods such as pies (EVD-002) and other baked goods, supporting the claim that they can be baked and served in pies. However, none of the passages mention serving apples with custard or apple crumble, nor do they explicitly refer to fruit preserves (they discuss apple butter, which is a type of fruit spread but not labeled as \"preserves\"). Therefore the claim is only partially supported by the available evidence. |\n| **CLM-003** | `INSUFFICIENT_EVIDENCE` | 0.20 | The provided evidence includes a UK-based roast pork recipe that mentions serving the dish with apple sauce (EVD-009), but it does not specify that the sauce is cold, nor that it is made from boiled and mashed apples. Additionally, a single recipe does not establish that this practice is common across the United Kingdom. No evidence directly addresses the preparation method or the prevalence of the serving style, so the claim cannot be verified nor refuted. |\n| **CLM-004** | `PARTIALLY_SUPPORTED` | 0.85 | EVD-012 explicitly states that Braeburn apples are crisp and firm, and that they \"soften fully while still retaining a good deal of texture when baked,\" and recommends them for pies and tarts. This directly supports the claim that Braeburn apples remain firm when baked and are well suited for pies and tarts. However, the evidence does not mention anything about the apples being low‑juiciness or that the pies/tarts should not be overly juicy, so that part of the claim is unverified. |\n| **CLM-005** | `INSUFFICIENT_EVIDENCE` | 0.00 | Claim verification could not be completed due to an LLM error. No judgment was fabricated. |\n| **CLM-006** | `INSUFFICIENT_EVIDENCE` | 0.00 | Claim verification could not be completed due to an LLM error. No judgment was fabricated. |\n\n*\\*Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.*\n\n## 7. Supporting Evidence\n\n- **CLM-001 ← EVD-001** ([2] [Your Guide to the Best Apples for Baking and Cooking](https://www.allrecipes.com/article/apples/), retrieved 2026-12-30, independence: `independent`)\n  - > One of the most popular tart apples, Granny Smiths are crisp and quite sour. They’re a good all-purpose cooking apple , and their flavor is enhanced when paired with sweeter, spicier apples in pies and crisps.\n  - *Independence note:* Different domain with no detected copied text or shared outbound links.\n- **CLM-002 ← EVD-002** ([2] [Your Guide to the Best Apples for Baking and Cooking](https://www.allrecipes.com/article/apples/), retrieved 2026-12-30, independence: `independent`)\n  - > A classic bright red apple with green undertones, juicy, crisp McIntoshes tend to break down when cooked. They are delicious eaten out of hand or in sauce, and are best paired with Golden Delicious or other apples in pies and other baked goods .\n  - *Independence note:* Different domain with no detected copied text or shared outbound links.\n- **CLM-002 ← EVD-007** ([4] [You’ll Want to Spread This Spiced Apple Butter On Almost Everything](https://www.simplyrecipes.com/recipes/apple_butter/), retrieved 2026-12-30, independence: `independent`)\n  - > Apple butter is a smoother, more concentrated form of applesauce . The methods for making the two both start out similarly, by slow-cooking apples until they’re soft and mushy. Applesauce will be ready at this saucy stage, sometimes with the addition of sugar and/or spices to flavor it. But to make apple butter, you puree the stewed apples and cook them down further so more liquid evaporates and the apples caramelize.\n  - *Independence note:* Different domain with no detected copied text or shared outbound links.\n- **CLM-002 ← EVD-008** ([5] [Fall Apple Preserves](https://theviewfromgreatisland.com/fall-apple-preserves/), retrieved 2026-12-30, independence: `independent`)\n  - > My One Hour No Sugar Apple Butter Recipe is a healthy small batch fruit butter that has the flavor of fresh apples with just a hint of spice, and best of all, this fresh fruit spread is ready in an hour!\n  - *Independence note:* Different domain with no detected copied text or shared outbound links.\n- **CLM-004 ← EVD-012** ([7] [Not All Apples Make Good Pies—Here’s Which Varieties Baking Experts Recommend](https://www.seriouseats.com/best-apples-for-baking-12192876), retrieved 2026-12-30, independence: `independent`)\n  - > These reddish-orange apples are crisp and firm, with balanced sweetness and warm spiced notes of cinnamon and nutmeg. In his guide to the best apples for apple pie, former Serious Eats editor Kenji found that Braeburn apples manage to “soften fully while still retaining a good deal of texture when baked,” and recommends using them in pies, tarts, and sauces. They are also a good apple for eating raw.\n  - *Independence note:* Different domain with no detected copied text or shared outbound links.\n\n## 8. Contradicting Evidence\n\nNo contradicting evidence passages were identified in retrieved sources.\n\n## 9. Source Reliability Scores\n\n| Ref | Source | Domain | Score (0–100) | Transparency Band |\n| :---: | :--- | :--- | :---: | :--- |\n| [7] | [Not All Apples Make Good Pies—Here’s Which Varieties Baking Experts Recommend](https://www.seriouseats.com/best-apples-for-baking-12192876) | seriouseats.com | **85.4/100** | High Transparency |\n| [1] | [Cooking apple - Wikipedia](https://en.wikipedia.org/wiki/Cooking_apple) | en.wikipedia.org | **83.0/100** | High Transparency |\n| [9] | [Cortland (apple) - Wikipedia](https://en.wikipedia.org/wiki/Cortland_(apple)) | en.wikipedia.org | **83.0/100** | High Transparency |\n| [5] | [Fall Apple Preserves](https://theviewfromgreatisland.com/fall-apple-preserves/) | theviewfromgreatisland.com | **69.0/100** | Moderate Transparency |\n| [2] | [Your Guide to the Best Apples for Baking and Cooking](https://www.allrecipes.com/article/apples/) | allrecipes.com | **67.0/100** | Moderate Transparency |\n| [4] | [You’ll Want to Spread This Spiced Apple Butter On Almost Everything](https://www.simplyrecipes.com/recipes/apple_butter/) | simplyrecipes.com | **64.0/100** | Moderate Transparency |\n| [10] | [The Apple Varieties That Brown The Slowest After Slicing - Food Republic](https://www.foodrepublic.com/1511727/which-apple-varities-brown-faster/) | foodrepublic.com | **61.5/100** | Moderate Transparency |\n| [8] | [Best Apples for Baking Pies, Crisps and Tarts \\| Assorted Apples](https://assortedapples.com/facts/best-apples-for-baking/) | assortedapples.com | **56.0/100** | Limited Transparency |\n| [3] | [How are apples used in food and cooking?  \\| Britannica](https://www.britannica.com/question/How-are-apples-used-in-food-and-cooking) | britannica.com | **38.0/100** | Low Transparency |\n| [6] | [Roast Pork With Apple Sauce – OAKDEN](https://oakden.co.uk/roast-pork-with-apple-sauce/) | oakden.co.uk | **24.0/100** | Low Transparency |\n\n*Note: Source reliability reflects observable transparency signals (author, publisher, citations, evidence quality, freshness, editorial cues) and does NOT guarantee that an individual claim on that page is true.*\n\n### Criterion Breakdown\n\n**Not All Apples Make Good Pies—Here’s Which Varieties Baking Experts Recommend** (`85.4/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'https://www.facebook.com/seriouseats'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Serious Eats' (seriouseats.com).\n- References and citations: 13.0/20.0 — 3 external reference links found inside the article.\n- Evidence quality: 17.4/20.0 — Based on substantial length (2007 words), some data/date references.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-10-26, ~0.2 years ago).\n- Editorial transparency: 7.0/10.0 — Observable review/editorial signals: Mentions 'editorial guidelines'.\n\n**Cooking apple - Wikipedia** (`83.0/100`)\n- Author transparency: 13.0/20.0 — Collective attribution present ('Contributors to Wikimedia projects').\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Wikimedia Foundation, Inc.' (en.wikipedia.org).\n- References and citations: 20.0/20.0 — 26 external reference links detected in the article body.\n- Evidence quality: 20.0/20.0 — Based on substantial length (1021 words), frequent data/study references.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-11-03, ~0.2 years ago).\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**Cortland (apple) - Wikipedia** (`83.0/100`)\n- Author transparency: 13.0/20.0 — Collective attribution present ('Contributors to Wikimedia projects').\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Wikimedia Foundation, Inc.' (en.wikipedia.org).\n- References and citations: 20.0/20.0 — 24 external reference links detected in the article body.\n- Evidence quality: 20.0/20.0 — Based on substantial length (952 words), frequent data/study references.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-09-23, ~0.3 years ago).\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**Fall Apple Preserves** (`69.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Sue Moran'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'The View from Great Island' (theviewfromgreatisland.com).\n- References and citations: 13.0/20.0 — 3 external reference links found inside the article.\n- Evidence quality: 13.0/20.0 — Based on substantial length (760 words), few explicit data or study cues.\n- Publication date and freshness: 3.0/10.0 — Older publication (2021-09-26, ~5.3 years ago); check for newer updates.\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**Your Guide to the Best Apples for Baking and Cooking** (`67.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'https://www.facebook.com/allrecipes'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Allrecipes' (allrecipes.com).\n- References and citations: 8.0/20.0 — 1 external reference link(s) found inside the article.\n- Evidence quality: 11.0/20.0 — Based on substantial length (1052 words), few explicit data or study cues.\n- Publication date and freshness: 3.0/10.0 — Older publication (2021-08-19, ~5.4 years ago); check for newer updates.\n- Editorial transparency: 7.0/10.0 — Observable review/editorial signals: Mentions 'editorial guidelines'.\n\n**You’ll Want to Spread This Spiced Apple Butter On Almost Everything** (`64.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'https://www.facebook.com/simplyrecipes'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Simply Recipes' (simplyrecipes.com).\n- References and citations: 0.0/20.0 — No external reference links detected in the main article body.\n- Evidence quality: 9.0/20.0 — Based on substantial length (1873 words), few explicit data or study cues.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-07-06, ~0.5 years ago).\n- Editorial transparency: 7.0/10.0 — Observable review/editorial signals: Mentions 'editorial guidelines'.\n\n**The Apple Varieties That Brown The Slowest After Slicing - Food Republic** (`61.5/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Sarah Sierra-Mohamed'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Food Republic' (foodrepublic.com).\n- References and citations: 8.0/20.0 — 1 external reference link(s) found inside the article.\n- Evidence quality: 8.0/20.0 — Based on moderate length (697 words), few explicit data or study cues.\n- Publication date and freshness: 5.5/10.0 — Moderately dated (2024-02-11, ~2.9 years ago).\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**Best Apples for Baking Pies, Crisps and Tarts | Assorted Apples** (`56.0/100`)\n- Author transparency: 20.0/20.0 — Named author identified: 'Assorted Apples'.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Assorted Apples' (assortedapples.com).\n- References and citations: 0.0/20.0 — No external reference links detected in the main article body.\n- Evidence quality: 6.0/20.0 — Based on moderate length (336 words), few explicit data or study cues.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026-10-23, ~0.2 years ago).\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n**How are apples used in food and cooking?  | Britannica** (`38.0/100`)\n- Author transparency: 0.0/20.0 — No named author or contributor metadata found.\n- Publisher transparency: 18.0/20.0 — Explicit publisher metadata found: 'Encyclopedia Britannica' (britannica.com).\n- References and citations: 0.0/20.0 — No external reference links detected in the main article body.\n- Evidence quality: 3.0/20.0 — Based on brief content (97 words), few explicit data or study cues.\n- Publication date and freshness: 10.0/10.0 — Published/updated recently (2026, ~0.5 years ago).\n- Editorial transparency: 7.0/10.0 — Observable review/editorial signals: Mentions 'fact-checked by'.\n\n**Roast Pork With Apple Sauce – OAKDEN** (`24.0/100`)\n- Author transparency: 0.0/20.0 — No named author or contributor metadata found.\n- Publisher transparency: 11.0/20.0 — Publisher fell back to domain name ('oakden.co.uk') with no separate structured publisher metadata.\n- References and citations: 0.0/20.0 — No external reference links detected in the main article body.\n- Evidence quality: 9.0/20.0 — Based on substantial length (1045 words), few explicit data or study cues.\n- Publication date and freshness: 2.0/10.0 — No publication or update date found in page metadata.\n- Editorial transparency: 2.0/10.0 — No explicit peer-review, fact-check, or editorial policy cues detected on the page (does not rule them out site-wide).\n\n## 10. Final Conclusion\n\nFindings above reflect only retrieved and inspected webpages. Claims marked INSUFFICIENT_EVIDENCE or PARTIALLY_SUPPORTED require additional primary-source investigation before being relied upon.\n\n## 11. Limitations\n\n- Search snippets are never used as evidence; only accessible, non-paywalled public webpages were inspected.\n- Uncalibrated LLM estimate reflecting evidence alignment, not a statistical probability.\n- Unresolved or partially verified claims requiring follow-up: CLM-001, CLM-002, CLM-003, CLM-004, CLM-005, CLM-006.\n- 1 candidate page(s) could not be fetched or were skipped:\n  - `https://www.healthline.com/nutrition/10-health-benefits-of-apples` — Failed to load webpage in browser.\n\n## 12. References\n\n1. [Cooking apple - Wikipedia](https://en.wikipedia.org/wiki/Cooking_apple) (Author: Contributors to Wikimedia projects; Publisher: Wikimedia Foundation, Inc.; Date: 2026-11-03; Retrieved: 2026-12-30)\n2. [Your Guide to the Best Apples for Baking and Cooking](https://www.allrecipes.com/article/apples/) (Author: https://www.facebook.com/allrecipes; Publisher: Allrecipes; Date: 2021-08-19; Retrieved: 2026-12-30)\n3. [How are apples used in food and cooking?  | Britannica](https://www.britannica.com/question/How-are-apples-used-in-food-and-cooking) (Publisher: Encyclopedia Britannica; Date: 2026-11-21; Retrieved: 2026-12-30)\n4. [You’ll Want to Spread This Spiced Apple Butter On Almost Everything](https://www.simplyrecipes.com/recipes/apple_butter/) (Author: https://www.facebook.com/simplyrecipes; Publisher: Simply Recipes; Date: 2026-07-06; Retrieved: 2026-12-30)\n5. [Fall Apple Preserves](https://theviewfromgreatisland.com/fall-apple-preserves/) (Author: Sue Moran; Publisher: The View from Great Island; Date: 2021-09-26; Retrieved: 2026-12-30)\n6. [Roast Pork With Apple Sauce – OAKDEN](https://oakden.co.uk/roast-pork-with-apple-sauce/) (Publisher: oakden.co.uk; Retrieved: 2026-12-30)\n7. [Not All Apples Make Good Pies—Here’s Which Varieties Baking Experts Recommend](https://www.seriouseats.com/best-apples-for-baking-12192876) (Author: https://www.facebook.com/seriouseats; Publisher: Serious Eats; Date: 2026-10-26; Retrieved: 2026-12-30)\n8. [Best Apples for Baking Pies, Crisps and Tarts | Assorted Apples](https://assortedapples.com/facts/best-apples-for-baking/) (Author: Assorted Apples; Publisher: Assorted Apples; Date: 2026-10-23; Retrieved: 2026-12-30)\n9. [Cortland (apple) - Wikipedia](https://en.wikipedia.org/wiki/Cortland_(apple)) (Author: Contributors to Wikimedia projects; Publisher: Wikimedia Foundation, Inc.; Date: 2026-09-23; Retrieved: 2026-12-30)\n10. [The Apple Varieties That Brown The Slowest After Slicing - Food Republic](https://www.foodrepublic.com/1511727/which-apple-varities-brown-faster/) (Author: Sarah Sierra-Mohamed; Publisher: Food Republic; Date: 2024-02-11; Retrieved: 2026-12-30)\n",
+  "stage_history": [
+    "Question Analysis",
+    "Query Generation",
+    "Web Search",
+    "Website Extraction & Cleaning",
+    "Claim Extraction",
+    "Evidence Retrieval",
+    "Claim Verification",
+    "Evidence Retrieval (Retry 1)",
+    "Claim Verification",
+    "Source Reliability Scoring",
+    "Report Generation"
+  ],
+  "current_stage": "Completed",
+  "errors": [],
+  "status": "completed"
+}

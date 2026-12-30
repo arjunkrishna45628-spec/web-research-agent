@@ -15,7 +15,7 @@ from typing import Callable, Literal
 
 from pydantic import BaseModel, Field
 
-from agent.llm import LLMError, generate_structured
+from agent.llm import LLMError, QuotaExhaustedError, generate_structured
 from research.cleaner import CleanedDocument
 
 logger = logging.getLogger(__name__)
@@ -114,13 +114,14 @@ def extract_claims_from_document(
     max_claims: int = 4,
     start_index: int = 1,
     llm_callable: Callable[..., _ClaimExtractionPayload] | None = None,
+    errors_out: list[str] | None = None,
 ) -> list[Claim]:
     """Extract verifiable factual claims from one cleaned webpage."""
     if document.is_empty or not document.cleaned_text.strip():
         return []
 
-    # Cap input length so reasoning prompts stay fast and focused.
-    snippet_text = document.cleaned_text[:8000]
+    # Cap input length so requests stay safely under Groq's 8,000 TPM limit.
+    snippet_text = document.cleaned_text[:3600]
     user_prompt = (
         f"Research question: {research_question}\n"
         f"Source title: {document.title}\n"
@@ -138,10 +139,17 @@ def extract_claims_from_document(
                 user_prompt,
                 _ClaimExtractionPayload,
                 temperature=0.0,
-                max_tokens=3000,
+                max_tokens=1200,
             )
+    except QuotaExhaustedError as exc:
+        logger.warning("Claim extraction stopped due to quota exhaustion: %s", exc)
+        if errors_out is not None:
+            errors_out.append(f"Claim extraction stopped: {exc}")
+        raise
     except LLMError as exc:
         logger.warning("Claim extraction failed for %s: %s", document.url, exc)
+        if errors_out is not None:
+            errors_out.append(f"Claim extraction failed for {document.source_domain}: {exc}")
         return []
 
     extracted: list[Claim] = []
@@ -179,21 +187,50 @@ def extract_claims_from_documents(
     *,
     max_claims_per_doc: int = 3,
     max_total_claims: int = 12,
+    max_docs_to_analyze: int = 3,
     llm_callable: Callable[..., _ClaimExtractionPayload] | None = None,
+    errors_out: list[str] | None = None,
 ) -> list[Claim]:
-    """Extract and deduplicate factual claims across all cleaned webpages."""
+    """Extract and deduplicate factual claims across cleaned webpages.
+
+    Limits extraction to the top substantive documents to conserve daily API
+    request quota (RPD) while still pulling claims from multiple sources.
+    """
+    substantive = [d for d in documents if not d.is_empty and d.cleaned_text.strip()]
+    # Prefer distinct domains first, keeping longer substantive articles.
+    selected: list[CleanedDocument] = []
+    seen_domains: set[str] = set()
+    for doc in substantive:
+        if doc.source_domain not in seen_domains:
+            selected.append(doc)
+            seen_domains.add(doc.source_domain)
+        if len(selected) >= max_docs_to_analyze:
+            break
+    if len(selected) < max_docs_to_analyze:
+        selected_urls = {d.url for d in selected}
+        for doc in substantive:
+            if doc.url not in selected_urls:
+                selected.append(doc)
+            if len(selected) >= max_docs_to_analyze:
+                break
+
     all_claims: list[Claim] = []
-    for doc in documents:
+    for doc in selected:
         if len(all_claims) >= max_total_claims:
             break
         remaining = max_total_claims - len(all_claims)
-        batch = extract_claims_from_document(
-            doc,
-            research_question,
-            max_claims=min(max_claims_per_doc, remaining),
-            start_index=len(all_claims) + 1,
-            llm_callable=llm_callable,
-        )
+        try:
+            batch = extract_claims_from_document(
+                doc,
+                research_question,
+                max_claims=min(max_claims_per_doc, remaining),
+                start_index=len(all_claims) + 1,
+                llm_callable=llm_callable,
+                errors_out=errors_out,
+            )
+        except QuotaExhaustedError:
+            # Stop immediately instead of firing doomed requests for remaining docs.
+            break
         all_claims.extend(batch)
 
     deduped = _deduplicate_claims(all_claims)[:max_total_claims]

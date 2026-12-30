@@ -18,7 +18,7 @@ import pandas as pd
 import streamlit as st
 
 from agent.graph import run_research
-from agent.llm import get_groq_model, has_groq_api_key
+from agent.llm import get_fast_model, get_groq_model, has_groq_api_key
 from reporting.generator import save_research_run
 from verification.verifier import CONFIDENCE_DISCLAIMER
 
@@ -316,7 +316,10 @@ if not api_ready:
 with st.sidebar:
     st.header("Research settings", anchor=False)
     if api_ready:
-        st.success(f"Groq API configured (model: {get_groq_model()})", icon=":material/verified:")
+        st.success(
+            f"Groq API configured\n\nPrimary: `{get_groq_model()}`\n\nFast: `{get_fast_model()}`",
+            icon=":material/verified:",
+        )
     else:
         st.warning("Groq API key missing", icon=":material/warning:")
 

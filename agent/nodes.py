@@ -21,7 +21,7 @@ from typing import Any
 from langchain_core.runnables import RunnableConfig
 from pydantic import BaseModel, Field
 
-from agent.llm import LLMError, generate_structured
+from agent.llm import LLMError, QuotaExhaustedError, generate_structured, get_fast_model
 from agent.state import ResearchState
 from reporting.generator import generate_markdown_report
 from research.browser import fetch_pages
@@ -83,6 +83,7 @@ def analyze_question_node(state: ResearchState, config: RunnableConfig | None = 
             "status": "failed",
         }
 
+    quota_exhausted = bool(state.get("quota_exhausted"))
     try:
         analysis = generate_structured(
             (
@@ -93,11 +94,18 @@ def analyze_question_node(state: ResearchState, config: RunnableConfig | None = 
             f"Research question: {question}",
             _QuestionAnalysis,
             temperature=0.2,
-            max_tokens=1500,
+            max_tokens=600,
+            model=get_fast_model(),
         )
         objective = analysis.objective.strip()
         subtopics = [s.strip() for s in analysis.subtopics if s.strip()][:6]
         errors = list(state.get("errors", []))
+    except QuotaExhaustedError as exc:
+        logger.warning("Question analysis hit quota limit: %s", exc)
+        objective = f"Investigate and verify key facts regarding: {question}"
+        subtopics = [question]
+        errors = [*state.get("errors", []), f"Question analysis fallback used: {exc}"]
+        quota_exhausted = True
     except LLMError as exc:
         logger.warning("Question analysis failed: %s", exc)
         objective = f"Investigate and verify key facts regarding: {question}"
@@ -108,6 +116,7 @@ def analyze_question_node(state: ResearchState, config: RunnableConfig | None = 
         "research_objective": objective,
         "subtopics": subtopics,
         "errors": errors,
+        "quota_exhausted": quota_exhausted,
         "current_stage": "Question Analysis",
         "stage_history": _append_stage(state, "Question Analysis"),
     }
@@ -119,31 +128,45 @@ def generate_queries_node(state: ResearchState, config: RunnableConfig | None = 
     objective = state.get("research_objective", "")
     subtopics = state.get("subtopics", [])
     limit = int(state.get("max_search_queries", 5))
+    quota_exhausted = bool(state.get("quota_exhausted"))
     _report_progress(config, "Query Generation", f"Generating up to {limit} diverse search queries...")
 
-    try:
-        payload = generate_structured(
-            (
-                "You generate diverse, concrete web search queries for factual research. "
-                "Cover different subtopics and include balanced/critical perspectives when helpful. "
-                "Avoid repeating the same phrasing."
-            ),
-            (
-                f"Question: {question}\n"
-                f"Objective: {objective}\n"
-                f"Subtopics: {', '.join(subtopics)}\n"
-                f"Generate {limit} distinct search queries (each 4-9 words)."
-            ),
-            _GeneratedQueries,
-            temperature=0.3,
-            max_tokens=1500,
-        )
-        raw_queries = payload.queries
-        errors = list(state.get("errors", []))
-    except LLMError as exc:
-        logger.warning("Query generation failed: %s", exc)
+    if quota_exhausted:
         raw_queries = [question, *[f"{question} {st}" for st in subtopics[: max(0, limit - 1)]]]
-        errors = [*state.get("errors", []), f"Query generation fallback used: {exc}"]
+        errors = [
+            *state.get("errors", []),
+            "Query generation skipped LLM call because daily Groq quota was exhausted; using basic fallback queries.",
+        ]
+    else:
+        try:
+            payload = generate_structured(
+                (
+                    "You generate diverse, concrete web search queries for factual research. "
+                    "Cover different subtopics and include balanced/critical perspectives when helpful. "
+                    "Avoid repeating the same phrasing."
+                ),
+                (
+                    f"Question: {question}\n"
+                    f"Objective: {objective}\n"
+                    f"Subtopics: {', '.join(subtopics)}\n"
+                    f"Generate {limit} distinct search queries (each 4-9 words)."
+                ),
+                _GeneratedQueries,
+                temperature=0.3,
+                max_tokens=500,
+                model=get_fast_model(),
+            )
+            raw_queries = payload.queries
+            errors = list(state.get("errors", []))
+        except QuotaExhaustedError as exc:
+            logger.warning("Query generation hit quota limit: %s", exc)
+            raw_queries = [question, *[f"{question} {st}" for st in subtopics[: max(0, limit - 1)]]]
+            errors = [*state.get("errors", []), f"Query generation fallback used: {exc}"]
+            quota_exhausted = True
+        except LLMError as exc:
+            logger.warning("Query generation failed: %s", exc)
+            raw_queries = [question, *[f"{question} {st}" for st in subtopics[: max(0, limit - 1)]]]
+            errors = [*state.get("errors", []), f"Query generation fallback used: {exc}"]
 
     # Deduplicate queries case-insensitively.
     queries: list[str] = []
@@ -163,6 +186,7 @@ def generate_queries_node(state: ResearchState, config: RunnableConfig | None = 
     return {
         "search_queries": queries,
         "errors": errors,
+        "quota_exhausted": quota_exhausted,
         "current_stage": "Query Generation",
         "stage_history": _append_stage(state, "Query Generation"),
     }
@@ -256,20 +280,34 @@ def extract_claims_node(state: ResearchState, config: RunnableConfig | None = No
         f"Extracting factual claims from {len(docs)} cleaned page(s)...",
     )
 
-    claims = extract_claims_from_documents(
-        docs,
-        question,
-        max_claims_per_doc=per_doc,
-        max_total_claims=max_total,
-    )
-
     errors = list(state.get("errors", []))
-    if docs and not claims:
-        errors.append("No verifiable factual claims could be extracted from the fetched pages.")
+    extraction_errors: list[str] = []
+    quota_exhausted = bool(state.get("quota_exhausted"))
+
+    if quota_exhausted:
+        claims = []
+        errors.append(
+            "Claim extraction skipped because the Groq daily quota was already exhausted earlier in this run."
+        )
+    else:
+        claims = extract_claims_from_documents(
+            docs,
+            question,
+            max_claims_per_doc=per_doc,
+            max_total_claims=max_total,
+            errors_out=extraction_errors,
+        )
+        if extraction_errors:
+            errors.extend(extraction_errors)
+            if any("RPD" in msg or "daily request limit" in msg or "Retrying immediately was skipped" in msg for msg in extraction_errors):
+                quota_exhausted = True
+        elif docs and not claims:
+            errors.append("No verifiable factual claims could be extracted from the fetched pages.")
 
     return {
         "claims": [c.model_dump() for c in claims],
         "errors": errors,
+        "quota_exhausted": quota_exhausted,
         "current_stage": "Claim Extraction",
         "stage_history": _append_stage(state, "Claim Extraction"),
     }
@@ -352,19 +390,81 @@ def retrieve_evidence_node(state: ResearchState, config: RunnableConfig | None =
 
 
 def verify_claims_node(state: ResearchState, config: RunnableConfig | None = None) -> dict[str, Any]:
-    """Stage 8: Compare each claim's meaning against all retrieved evidence."""
+    """Stage 8: Compare each claim's meaning against all retrieved evidence.
+
+    On retry rounds, already-settled claims (SUPPORTED, CONTRADICTED,
+    PARTIALLY_SUPPORTED) are preserved without spending redundant LLM calls.
+    """
     claims = [Claim.model_validate(c) for c in state.get("claims", [])]
     evidence = [EvidenceRecord.model_validate(e) for e in state.get("evidence", [])]
+    previous = {
+        v.get("claim_id"): v
+        for v in state.get("verification_results", [])
+        if v.get("claim_id")
+    }
+    errors = list(state.get("errors", []))
+    quota_exhausted = bool(state.get("quota_exhausted"))
+
+    claims_to_verify: list[Claim] = []
+    preserved_results: dict[str, dict[str, Any]] = {}
+    for claim in claims:
+        prev = previous.get(claim.claim_id)
+        if prev and prev.get("status") != "INSUFFICIENT_EVIDENCE":
+            preserved_results[claim.claim_id] = prev
+        else:
+            claims_to_verify.append(claim)
 
     _report_progress(
         config,
         "Claim Verification",
-        f"Verifying {len(claims)} claim(s) against {len(evidence)} evidence passage(s)...",
+        f"Verifying {len(claims_to_verify)} claim(s) against {len(evidence)} evidence passage(s)...",
     )
 
-    results = verify_all_claims(claims, evidence)
+    new_results: dict[str, dict[str, Any]] = {}
+    if claims_to_verify:
+        if quota_exhausted:
+            errors.append(
+                "Claim verification skipped LLM calls because Groq daily quota was exhausted."
+            )
+            for claim in claims_to_verify:
+                new_results[claim.claim_id] = VerificationResult(
+                    claim_id=claim.claim_id,
+                    claim_text=claim.claim_text,
+                    status="INSUFFICIENT_EVIDENCE",
+                    explanation="Skipped verification because Groq daily quota was exhausted. No judgment was fabricated.",
+                    supporting_evidence_ids=[],
+                    contradicting_evidence_ids=[],
+                    confidence_estimate=0.0,
+                ).model_dump()
+        else:
+            try:
+                verified_batch = verify_all_claims(claims_to_verify, evidence)
+                for res in verified_batch:
+                    new_results[res.claim_id] = res.model_dump()
+            except QuotaExhaustedError as exc:
+                quota_exhausted = True
+                errors.append(f"Claim verification stopped: {exc}")
+                for claim in claims_to_verify:
+                    if claim.claim_id not in new_results:
+                        new_results[claim.claim_id] = VerificationResult(
+                            claim_id=claim.claim_id,
+                            claim_text=claim.claim_text,
+                            status="INSUFFICIENT_EVIDENCE",
+                            explanation=f"Verification stopped: {exc}",
+                            supporting_evidence_ids=[],
+                            contradicting_evidence_ids=[],
+                            confidence_estimate=0.0,
+                        ).model_dump()
+
+    ordered_results = [
+        preserved_results.get(c.claim_id) or new_results[c.claim_id]
+        for c in claims
+        if c.claim_id in preserved_results or c.claim_id in new_results
+    ]
     return {
-        "verification_results": [r.model_dump() for r in results],
+        "verification_results": ordered_results,
+        "errors": errors,
+        "quota_exhausted": quota_exhausted,
         "current_stage": "Claim Verification",
         "stage_history": _append_stage(state, "Claim Verification"),
     }

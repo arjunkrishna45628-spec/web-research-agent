@@ -34,9 +34,9 @@ from research.search import extract_domain, is_safe_http_url, normalize_url
 logger = logging.getLogger(__name__)
 
 USER_AGENT = "AutonomousResearchAgent/1.0 (+https://github.com/; educational-research-bot)"
-DEFAULT_TIMEOUT_MS = 20000
-DEFAULT_DOMAIN_DELAY_SECONDS = 0.75
-MAX_HTML_BYTES = 2_500_000  # 2.5 MB limit to avoid runaway memory usage.
+DEFAULT_TIMEOUT_MS = 15000
+DEFAULT_DOMAIN_DELAY_SECONDS = 0.4
+MAX_HTML_BYTES = 2_000_000  # 2 MB limit to avoid runaway memory usage.
 
 
 class FetchedPage(BaseModel):
@@ -98,7 +98,7 @@ def is_allowed_by_robots(
     url: str,
     cache: dict[str, RobotFileParser | None],
     *,
-    timeout: float = 5.0,
+    timeout: float = 3.0,
 ) -> bool:
     """Check robots.txt politely for the target URL's origin.
 
@@ -298,7 +298,7 @@ def fetch_pages(
 
                     # Give client-side JS a brief window to finish rendering article text.
                     try:
-                        page.wait_for_load_state("networkidle", timeout=4000)
+                        page.wait_for_load_state("networkidle", timeout=2000)
                     except PlaywrightTimeoutError:
                         pass
 

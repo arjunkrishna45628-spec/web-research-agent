@@ -19,7 +19,7 @@ from typing import Any, Callable
 
 from pydantic import BaseModel, Field
 
-from agent.llm import LLMError, generate_structured
+from agent.llm import LLMError, generate_structured, get_fast_model
 from research.search import normalize_url
 from verification.claims import Claim
 from verification.evidence import EvidenceRecord
@@ -155,8 +155,9 @@ def _generate_narrative(
     url_to_num: dict[str, int],
     *,
     llm_callable: Callable[..., _NarrativeSummary] | None = None,
+    skip_llm: bool = False,
 ) -> _NarrativeSummary:
-    if not verifications:
+    if not verifications or skip_llm:
         return _fallback_narrative(question, verifications)
 
     digest_lines = []
@@ -165,8 +166,8 @@ def _generate_narrative(
         ref_num = url_to_num.get(normalize_url(claim.source_url), 0) if claim else 0
         ref_label = f"[{ref_num}]" if ref_num else ""
         digest_lines.append(
-            f"- {vr.claim_id} {ref_label} | Status: {vr.status} | "
-            f"Claim: {vr.claim_text} | Reasoning: {vr.explanation}"
+            f"- {vr.claim_id} {ref_label} | {vr.status} | "
+            f"{vr.claim_text} | {vr.explanation[:220]}"
         )
 
     user_prompt = (
@@ -183,7 +184,8 @@ def _generate_narrative(
             user_prompt,
             _NarrativeSummary,
             temperature=0.2,
-            max_tokens=2000,
+            max_tokens=900,
+            model=get_fast_model(),
         )
     except LLMError as exc:
         logger.warning("Report narrative LLM call failed; using factual fallback: %s", exc)
@@ -237,6 +239,7 @@ def generate_markdown_report(
         claims_by_id,
         url_to_num,
         llm_callable=llm_callable,
+        skip_llm=bool(state.get("quota_exhausted")),
     )
 
     generated_at = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")

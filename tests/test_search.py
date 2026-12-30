@@ -90,3 +90,33 @@ def test_search_multiple_queries_respects_limit_and_dedupes():
     )
     merged = search_multiple_queries(["q1", "q2"], max_results_per_query=2, total_limit=3, ddgs_client=fake)
     assert [m.source for m in merged] == ["one.org", "two.org", "three.org"]
+
+
+def test_search_backend_fallback_and_circuit_breaker(monkeypatch):
+    from research import search as search_module
+
+    search_module.reset_search_runtime_state()
+    calls: list[str] = []
+
+    class FakeDDGS:
+        def __init__(self, timeout=8):
+            self.timeout = timeout
+
+        def text(self, query, max_results=8, backend="auto"):
+            calls.append(backend)
+            if backend == "yahoo":
+                raise RuntimeError("DDGSException: No results found.")
+            if backend == "brave":
+                return [{"title": "Hit", "href": "https://nih.gov/result", "body": "ok"}]
+            return []
+
+    monkeypatch.setattr(search_module, "DDGS", FakeDDGS)
+
+    r1 = search_web("query one", max_results=3, use_cache=False)
+    r2 = search_web("query two", max_results=3, use_cache=False)
+    r3 = search_web("query three", max_results=3, use_cache=False)
+
+    assert len(r1) == len(r2) == len(r3) == 1
+    # First 2 queries try yahoo (fails -> opens breaker), 3rd skips yahoo straight to brave!
+    assert calls == ["yahoo", "brave", "yahoo", "brave", "brave"]
+    search_module.reset_search_runtime_state()

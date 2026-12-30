@@ -47,6 +47,7 @@ class ResearchState(TypedDict, total=False):
     stage_history: list[str]
     current_stage: str
     errors: list[str]
+    quota_exhausted: bool
     status: str
 
 
@@ -85,5 +86,6 @@ def build_initial_state(
         stage_history=[],
         current_stage="Initialized",
         errors=[],
+        quota_exhausted=False,
         status="running",
     )

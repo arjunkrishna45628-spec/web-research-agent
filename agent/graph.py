@@ -34,7 +34,7 @@ def should_retry_evidence(state: ResearchState) -> Literal["retry_evidence", "sc
     retry_count = int(state.get("retry_count", 0))
     max_retries = int(state.get("max_retries", 1))
     verifications = state.get("verification_results", [])
-    if not verifications or retry_count >= max_retries:
+    if state.get("quota_exhausted") or not verifications or retry_count >= max_retries:
         return "score_sources"
 
     has_unresolved = any(

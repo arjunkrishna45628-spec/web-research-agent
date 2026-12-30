@@ -337,3 +337,229 @@ def test_full_langgraph_workflow_mocked(monkeypatch):
     assert "## 12. References" in final_state["final_report"]
     assert "Report Generation" in progress_events
     assert final_state["retry_count"] == 0
+
+
+def test_quota_exhausted_rate_limit_skips_retries_and_sleep(monkeypatch):
+    import httpx
+    from groq import RateLimitError
+    from pydantic import BaseModel
+
+    from agent import llm as llm_module
+
+    class Dummy(BaseModel):
+        ok: bool
+
+    calls = {"count": 0}
+    sleeps: list[float] = []
+
+    class FakeCompletions:
+        def create(self, **_kwargs):
+            calls["count"] += 1
+            request = httpx.Request("POST", "https://api.groq.com/openai/v1/chat/completions")
+            response = httpx.Response(
+                429,
+                headers={"x-should-retry": "false", "retry-after": "864"},
+                json={
+                    "error": {
+                        "message": "Rate limit reached for model `openai/gpt-oss-120b` on requests per day (RPD): Limit 100, Used 100, Requested 1."
+                    }
+                },
+                request=request,
+            )
+            raise RateLimitError(
+                message="Rate limit reached on requests per day (RPD)",
+                response=response,
+                body=response.json(),
+            )
+
+    class FakeClient:
+        chat = type("Chat", (), {"completions": FakeCompletions()})()
+
+    monkeypatch.setattr(llm_module.time, "sleep", lambda secs: sleeps.append(secs))
+
+    try:
+        llm_module.generate_structured(
+            "sys",
+            "usr",
+            Dummy,
+            max_retries=2,
+            client=FakeClient(),
+            model="openai/gpt-oss-120b",
+        )
+        raise AssertionError("Expected QuotaExhaustedError")
+    except llm_module.QuotaExhaustedError as exc:
+        msg = str(exc)
+        assert "HTTP 429" in msg
+        assert "RPD" in msg
+        assert "openai/gpt-oss-120b" in msg
+        assert "14m 24s" in msg
+
+    assert calls["count"] == 1
+    assert sleeps == []
+
+
+def test_claim_extraction_records_quota_error_and_stops_early():
+    from agent.llm import QuotaExhaustedError
+    from verification.claims import extract_claims_from_documents
+
+    html = "<html><body><article><h1>Apples</h1><p>" + ("Apples contain dietary fiber and vitamin C in nutritional analyses. " * 6) + "</p></article></body></html>"
+    doc1 = clean_document(extract_content(html, "https://site-a.org/apples"))
+    doc2 = clean_document(extract_content(html, "https://site-b.org/apples"))
+
+    calls = {"count": 0}
+    errors: list[str] = []
+
+    def failing_llm(_sys, _usr, _model):
+        calls["count"] += 1
+        raise QuotaExhaustedError("Groq HTTP 429 on 'openai/gpt-oss-120b' (daily request limit (RPD)).")
+
+    claims = extract_claims_from_documents(
+        [doc1, doc2],
+        "Uses of apples",
+        llm_callable=failing_llm,
+        errors_out=errors,
+    )
+    assert claims == []
+    assert calls["count"] == 1
+    assert len(errors) == 1
+    assert "HTTP 429" in errors[0]
+
+
+def test_batch_claim_query_generation_uses_single_llm_call():
+    from verification.evidence import _BatchClaimQueryItem, _BatchSearchQueriesPayload, generate_claim_queries_batch
+
+    claims = [
+        Claim(claim_id="CLM-001", claim_text="Apples contain soluble fiber.", source_url="https://a.org", source_title="A", supporting_text="Apples contain soluble fiber."),
+        Claim(claim_id="CLM-002", claim_text="Apples are used in baking pies.", source_url="https://a.org", source_title="A", supporting_text="Apples are used in baking pies."),
+    ]
+    calls = {"count": 0}
+
+    def fake_batch_llm(_sys, _usr, _model):
+        calls["count"] += 1
+        return _BatchSearchQueriesPayload(
+            queries=[
+                _BatchClaimQueryItem(claim_id="CLM-001", query="apple soluble fiber nutrition"),
+                _BatchClaimQueryItem(claim_id="CLM-002", query="culinary uses apples baking"),
+            ]
+        )
+
+    queries = generate_claim_queries_batch(claims, llm_callable=fake_batch_llm)
+    assert calls["count"] == 1
+    assert queries["CLM-001"] == "apple soluble fiber nutrition"
+    assert queries["CLM-002"] == "culinary uses apples baking"
+
+
+def test_verify_claims_node_skips_already_settled_claims_on_retry(monkeypatch):
+    called_ids: list[str] = []
+
+    def fake_verify_all(claims, _evidence):
+        called_ids.extend(c.claim_id for c in claims)
+        return [
+            verify_claim(
+                c,
+                [],
+            )
+            for c in claims
+        ]
+
+    monkeypatch.setattr(nodes_module, "verify_all_claims", fake_verify_all)
+
+    state = {
+        "claims": [
+            {"claim_id": "CLM-001", "claim_text": "Claim one.", "source_url": "https://a.org", "source_title": "A", "supporting_text": "Claim one."},
+            {"claim_id": "CLM-002", "claim_text": "Claim two.", "source_url": "https://a.org", "source_title": "A", "supporting_text": "Claim two."},
+        ],
+        "evidence": [],
+        "verification_results": [
+            {"claim_id": "CLM-001", "claim_text": "Claim one.", "status": "SUPPORTED", "explanation": "Already verified.", "supporting_evidence_ids": ["EVD-001"], "contradicting_evidence_ids": [], "confidence_estimate": 0.9},
+            {"claim_id": "CLM-002", "claim_text": "Claim two.", "status": "INSUFFICIENT_EVIDENCE", "explanation": "Needs more evidence.", "supporting_evidence_ids": [], "contradicting_evidence_ids": [], "confidence_estimate": 0.0},
+        ],
+        "errors": [],
+        "stage_history": [],
+        "quota_exhausted": False,
+    }
+    out = nodes_module.verify_claims_node(state)
+    assert called_ids == ["CLM-002"]
+    by_id = {v["claim_id"]: v for v in out["verification_results"]}
+    assert by_id["CLM-001"]["status"] == "SUPPORTED"
+    assert by_id["CLM-002"]["status"] == "INSUFFICIENT_EVIDENCE"
+
+
+def test_retrieve_evidence_fetches_all_claims_in_single_browser_session():
+    claims = [
+        Claim(claim_id="CLM-001", claim_text="Topical tretinoin is used for acne.", source_url="https://origin.org/a", source_title="Origin", supporting_text="Topical tretinoin is used for acne."),
+        Claim(claim_id="CLM-002", claim_text="Oral isotretinoin treats severe nodular acne.", source_url="https://origin.org/a", source_title="Origin", supporting_text="Oral isotretinoin treats severe nodular acne."),
+    ]
+    fetch_calls = {"count": 0}
+
+    def fake_search(query, max_results=5):
+        if "tretinoin" in query:
+            return [SearchResult(title="T", url="https://indep-a.org/t", snippet="s", source="indep-a.org")]
+        return [SearchResult(title="I", url="https://indep-b.org/i", snippet="s", source="indep-b.org")]
+
+    def fake_fetch(urls, max_pages=4, already_visited=None):
+        fetch_calls["count"] += 1
+        return [
+            FetchedPage(
+                url="https://indep-a.org/t",
+                normalized_url="https://indep-a.org/t",
+                final_url="https://indep-a.org/t",
+                title="Indep A",
+                html="<html><body><article><p>Topical tretinoin is a widely prescribed retinoid used for acne treatment in dermatology clinics worldwide, with multiple randomized clinical trials supporting its effectiveness for mild to moderate acne lesions.</p></article></body></html>",
+                success=True,
+                fetched_at="2026-12-30T06:00:00Z",
+            ),
+            FetchedPage(
+                url="https://indep-b.org/i",
+                normalized_url="https://indep-b.org/i",
+                final_url="https://indep-b.org/i",
+                title="Indep B",
+                html="<html><body><article><p>Oral isotretinoin is approved and widely used to treat severe nodular acne that resists standard therapies, showing high remission rates in peer-reviewed dermatology studies.</p></article></body></html>",
+                success=True,
+                fetched_at="2026-12-30T06:00:00Z",
+            ),
+        ]
+
+    ev, docs, _qs = retrieve_evidence_for_claims(
+        claims,
+        max_new_pages_total=4,
+        search_fn=fake_search,
+        fetch_fn=fake_fetch,
+        llm_query_callable=lambda _s, usr, m: m(query="tretinoin acne" if "tretinoin" in usr.lower() else "isotretinoin severe nodular acne"),
+    )
+    assert fetch_calls["count"] == 1
+    assert len(docs) == 2
+    assert {e.claim_id for e in ev} == {"CLM-001", "CLM-002"}
+
+
+def test_structured_prompt_uses_compact_json_schema():
+    from pydantic import BaseModel
+
+    from agent import llm as llm_module
+
+    class CompactModel(BaseModel):
+        status: str
+        items: list[str]
+
+    captured = {}
+
+    class FakeCompletions:
+        def create(self, **kwargs):
+            captured["system"] = kwargs["messages"][0]["content"]
+            return type(
+                "Resp",
+                (),
+                {
+                    "choices": [type("C", (), {"message": type("M", (), {"content": '{"status":"ok","items":["a"]}'})()})()],
+                    "usage": type("U", (), {"total_tokens": 50})(),
+                },
+            )()
+
+    class FakeClient:
+        chat = type("Chat", (), {"completions": FakeCompletions()})()
+
+    res = llm_module.generate_structured("Sys", "Usr", CompactModel, client=FakeClient(), model="test-model")
+    assert res.status == "ok"
+    assert "\n  " not in captured["system"]
+
+
