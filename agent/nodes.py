@@ -16,6 +16,7 @@ debug individually.
 """
 
 import logging
+import time
 from typing import Any
 
 from langchain_core.runnables import RunnableConfig
@@ -70,8 +71,15 @@ def _append_stage(state: ResearchState, name: str) -> list[str]:
     return history
 
 
+def _append_timing(state: ResearchState, stage: str, started_at: float) -> list[dict[str, Any]]:
+    timings = list(state.get("stage_timings", []))
+    timings.append({"stage": stage, "seconds": round(time.monotonic() - started_at, 2)})
+    return timings
+
+
 def analyze_question_node(state: ResearchState, config: RunnableConfig | None = None) -> dict[str, Any]:
     """Stage 1: Understand the research question, objective, and key subtopics."""
+    t0 = time.monotonic()
     question = state.get("research_question", "").strip()
     _report_progress(config, "Question Analysis", "Identifying research objective and subtopics...")
 
@@ -119,11 +127,13 @@ def analyze_question_node(state: ResearchState, config: RunnableConfig | None = 
         "quota_exhausted": quota_exhausted,
         "current_stage": "Question Analysis",
         "stage_history": _append_stage(state, "Question Analysis"),
+        "stage_timings": _append_timing(state, "Question Analysis", t0),
     }
 
 
 def generate_queries_node(state: ResearchState, config: RunnableConfig | None = None) -> dict[str, Any]:
     """Stage 2: Generate 4–6 diverse, non-repetitive search queries."""
+    t0 = time.monotonic()
     question = state.get("research_question", "")
     objective = state.get("research_objective", "")
     subtopics = state.get("subtopics", [])
@@ -189,11 +199,13 @@ def generate_queries_node(state: ResearchState, config: RunnableConfig | None = 
         "quota_exhausted": quota_exhausted,
         "current_stage": "Query Generation",
         "stage_history": _append_stage(state, "Query Generation"),
+        "stage_timings": _append_timing(state, "Query Generation", t0),
     }
 
 
 def web_search_node(state: ResearchState, config: RunnableConfig | None = None) -> dict[str, Any]:
     """Stage 3: Search DuckDuckGo across generated queries and deduplicate URLs."""
+    t0 = time.monotonic()
     queries = state.get("search_queries", [])
     total_limit = int(state.get("max_search_results", 8))
     _report_progress(config, "Web Search", f"Searching DuckDuckGo with {len(queries)} queries...")
@@ -214,11 +226,13 @@ def web_search_node(state: ResearchState, config: RunnableConfig | None = None) 
         "errors": errors,
         "current_stage": "Web Search",
         "stage_history": _append_stage(state, "Web Search"),
+        "stage_timings": _append_timing(state, "Web Search", t0),
     }
 
 
 def extract_content_node(state: ResearchState, config: RunnableConfig | None = None) -> dict[str, Any]:
     """Stage 4 & 5: Fetch rendered pages via Playwright, extract HTML, and clean text."""
+    t0 = time.monotonic()
     search_results = state.get("search_results", [])
     max_pages = int(state.get("max_pages_to_fetch", 5))
     urls = [r.get("url", "") for r in search_results if r.get("url")]
@@ -259,11 +273,13 @@ def extract_content_node(state: ResearchState, config: RunnableConfig | None = N
         "errors": errors,
         "current_stage": "Content Cleaning",
         "stage_history": _append_stage(state, "Website Extraction & Cleaning"),
+        "stage_timings": _append_timing(state, "Website Extraction & Cleaning", t0),
     }
 
 
 def extract_claims_node(state: ResearchState, config: RunnableConfig | None = None) -> dict[str, Any]:
     """Stage 6: Extract atomic, source-grounded factual claims from cleaned documents."""
+    t0 = time.monotonic()
     question = state.get("research_question", "")
     docs = [CleanedDocument.model_validate(d) for d in state.get("extracted_documents", [])]
     per_doc = int(state.get("max_claims_per_doc", 3))
@@ -305,6 +321,7 @@ def extract_claims_node(state: ResearchState, config: RunnableConfig | None = No
         "quota_exhausted": quota_exhausted,
         "current_stage": "Claim Extraction",
         "stage_history": _append_stage(state, "Claim Extraction"),
+        "stage_timings": _append_timing(state, "Claim Extraction", t0),
     }
 
 
@@ -314,6 +331,7 @@ def retrieve_evidence_node(state: ResearchState, config: RunnableConfig | None =
     On retry rounds (triggered conditionally when claims remain INSUFFICIENT_EVIDENCE),
     only those unresolved claims are searched again with broader queries.
     """
+    t0 = time.monotonic()
     all_claims = [Claim.model_validate(c) for c in state.get("claims", [])]
     existing_docs = [CleanedDocument.model_validate(d) for d in state.get("extracted_documents", [])]
     existing_evidence = [EvidenceRecord.model_validate(e) for e in state.get("evidence", [])]
@@ -387,6 +405,7 @@ def retrieve_evidence_node(state: ResearchState, config: RunnableConfig | None =
         "retry_count": retry_count,
         "current_stage": label,
         "stage_history": _append_stage(state, label),
+        "stage_timings": _append_timing(state, label, t0),
     }
 
 
@@ -396,6 +415,7 @@ def verify_claims_node(state: ResearchState, config: RunnableConfig | None = Non
     On retry rounds, already-settled claims (SUPPORTED, CONTRADICTED,
     PARTIALLY_SUPPORTED) are preserved without spending redundant LLM calls.
     """
+    t0 = time.monotonic()
     claims = [Claim.model_validate(c) for c in state.get("claims", [])]
     evidence = [EvidenceRecord.model_validate(e) for e in state.get("evidence", [])]
     previous = {
@@ -468,11 +488,13 @@ def verify_claims_node(state: ResearchState, config: RunnableConfig | None = Non
         "quota_exhausted": quota_exhausted,
         "current_stage": "Claim Verification",
         "stage_history": _append_stage(state, "Claim Verification"),
+        "stage_timings": _append_timing(state, "Claim Verification", t0),
     }
 
 
 def score_sources_node(state: ResearchState, config: RunnableConfig | None = None) -> dict[str, Any]:
     """Stage 9: Compute transparent 0–100 reliability scores for all retrieved sources."""
+    t0 = time.monotonic()
     docs = [CleanedDocument.model_validate(d) for d in state.get("extracted_documents", [])]
     _report_progress(
         config,
@@ -485,11 +507,13 @@ def score_sources_node(state: ResearchState, config: RunnableConfig | None = Non
         "reliability_scores": [s.model_dump() for s in scores],
         "current_stage": "Source Reliability Scoring",
         "stage_history": _append_stage(state, "Source Reliability Scoring"),
+        "stage_timings": _append_timing(state, "Source Reliability Scoring", t0),
     }
 
 
 def generate_report_node(state: ResearchState, config: RunnableConfig | None = None) -> dict[str, Any]:
     """Stage 10: Generate the final structured Markdown research report with citations."""
+    t0 = time.monotonic()
     _report_progress(config, "Report Generation", "Assembling final cited Markdown report...")
     try:
         report_md = generate_markdown_report(dict(state))
@@ -511,4 +535,5 @@ def generate_report_node(state: ResearchState, config: RunnableConfig | None = N
         "errors": errors,
         "current_stage": "Completed" if status == "completed" else "Failed",
         "stage_history": _append_stage(state, "Report Generation"),
+        "stage_timings": _append_timing(state, "Report Generation", t0),
     }

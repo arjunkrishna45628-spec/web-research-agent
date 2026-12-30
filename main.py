@@ -80,6 +80,12 @@ def main() -> int:
     print(f"Sources scored: {len(result.get('reliability_scores', []))}")
     print(f"Report saved to: {md_path}")
     print(f"Run data saved to: {json_path}")
+    timings = result.get("stage_timings", [])
+    if timings:
+        total_sec = sum(float(t.get("seconds", 0.0)) for t in timings)
+        print(f"\nStage execution times (total: {total_sec:.2f}s):")
+        for item in timings:
+            print(f"  - {item['stage']}: {float(item['seconds']):.2f}s")
     print("=" * 60 + "\n")
     return 0
 

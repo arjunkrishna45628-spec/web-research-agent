@@ -93,6 +93,25 @@ def _render_overview(result: dict[str, Any]) -> None:
             st.markdown(f"- Evidence passages linked: **{len(evidence)}**")
             st.markdown(f"- Evidence retry rounds: **{result.get('retry_count', 0)}**")
             st.markdown(f"- Unavailable/skipped pages: **{len(result.get('failed_urls', []))}**")
+            timings = result.get("stage_timings", [])
+            if timings:
+                total_sec = sum(float(t.get("seconds", 0.0)) for t in timings)
+                st.markdown(f"- Total runtime: **{total_sec:.1f}s**")
+
+    timings = result.get("stage_timings", [])
+    if timings:
+        with st.expander("Stage execution times", expanded=False):
+            timing_df = pd.DataFrame(timings)
+            st.dataframe(
+                timing_df,
+                width="stretch",
+                hide_index=True,
+                alt="Execution duration in seconds for each research pipeline stage",
+                column_config={
+                    "stage": "Pipeline stage",
+                    "seconds": st.column_config.NumberColumn("Time (s)", format="%.2f"),
+                },
+            )
 
     errors = result.get("errors", [])
     if errors:

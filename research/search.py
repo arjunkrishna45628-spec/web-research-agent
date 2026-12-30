@@ -362,8 +362,15 @@ def search_multiple_queries(
     max_workers: int = 3,
     ddgs_client: DDGS | None = None,
 ) -> list[SearchResult]:
-    """Run multiple independent search queries concurrently and merge unique URLs."""
-    clean_queries = [q.strip() for q in queries if q and q.strip()]
+    """Run deduplicated independent search queries concurrently and merge unique URLs."""
+    clean_queries: list[str] = []
+    seen_queries: set[str] = set()
+    for q in queries:
+        trimmed = (q or "").strip()
+        key = trimmed.lower()
+        if trimmed and key not in seen_queries:
+            seen_queries.add(key)
+            clean_queries.append(trimmed)
     if not clean_queries or total_limit <= 0:
         return []
 

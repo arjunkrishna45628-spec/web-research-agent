@@ -181,6 +181,17 @@ def extract_claims_from_document(
     return extracted
 
 
+class _BatchRawClaim(BaseModel):
+    doc_id: str = Field(description="Exact document ID from the prompt, e.g. DOC_1.")
+    claim_text: str = Field(description="One concise, standalone factual statement.")
+    supporting_text: str = Field(description="Short verbatim excerpt copied from that document.")
+    statement_category: Literal["factual", "opinion", "prediction"]
+
+
+class _BatchClaimExtractionPayload(BaseModel):
+    claims: list[_BatchRawClaim] = Field(default_factory=list)
+
+
 def extract_claims_from_documents(
     documents: list[CleanedDocument],
     research_question: str,
@@ -193,11 +204,13 @@ def extract_claims_from_documents(
 ) -> list[Claim]:
     """Extract and deduplicate factual claims across cleaned webpages.
 
-    Limits extraction to the top substantive documents to conserve daily API
-    request quota (RPD) while still pulling claims from multiple sources.
+    When using the live LLM, batches up to `max_docs_to_analyze` documents into
+    ONE primary-model request to avoid repeating system prompt/schema overhead
+    and reduce Groq TPM usage, while still grounding every claim's excerpt
+    verbatim against its exact source document.
     """
     substantive = [d for d in documents if not d.is_empty and d.cleaned_text.strip()]
-    # Prefer distinct domains first, keeping longer substantive articles.
+    # Prefer distinct domains first.
     selected: list[CleanedDocument] = []
     seen_domains: set[str] = set()
     for doc in substantive:
@@ -213,6 +226,73 @@ def extract_claims_from_documents(
                 selected.append(doc)
             if len(selected) >= max_docs_to_analyze:
                 break
+
+    if not selected:
+        return []
+
+    # Fast single-request batch extraction when no custom per-doc test callable is injected.
+    if llm_callable is None and len(selected) >= 2:
+        per_doc_chars = max(1400, min(2600, 6200 // len(selected)))
+        doc_map: dict[str, tuple[CleanedDocument, str]] = {}
+        sections: list[str] = []
+        for idx, doc in enumerate(selected, start=1):
+            doc_id = f"DOC_{idx}"
+            excerpt = doc.cleaned_text[:per_doc_chars]
+            doc_map[doc_id] = (doc, excerpt)
+            sections.append(
+                f"=== {doc_id} | {doc.title} | {doc.url} ===\n{excerpt}"
+            )
+
+        user_prompt = (
+            f"Research question: {research_question}\n"
+            f"Extract up to {max_total_claims} distinct, verifiable factual claims total "
+            f"(at most {max_claims_per_doc} per document). Tag each with its exact doc_id.\n\n"
+            + "\n\n".join(sections)
+        )
+        try:
+            payload = generate_structured(
+                EXTRACTION_SYSTEM_PROMPT,
+                user_prompt,
+                _BatchClaimExtractionPayload,
+                temperature=0.0,
+                max_tokens=1400,
+            )
+            batched_claims: list[Claim] = []
+            for raw in payload.claims:
+                if raw.statement_category != "factual":
+                    continue
+                target = doc_map.get(raw.doc_id.strip())
+                if not target:
+                    continue
+                doc, snippet_text = target
+                claim_text = raw.claim_text.strip()
+                supporting = raw.supporting_text.strip()
+                if not claim_text or len(claim_text) < 12:
+                    continue
+                if not _excerpt_grounded_in_source(supporting, snippet_text):
+                    logger.info("Skipping ungrounded batched claim from %s", doc.url)
+                    continue
+                batched_claims.append(
+                    Claim(
+                        claim_id=f"CLM-{len(batched_claims) + 1:03d}",
+                        claim_text=claim_text,
+                        source_url=doc.url,
+                        source_title=doc.title,
+                        supporting_text=supporting,
+                    )
+                )
+            deduped = _deduplicate_claims(batched_claims)[:max_total_claims]
+            if deduped or not payload.claims:
+                return [
+                    c.model_copy(update={"claim_id": f"CLM-{idx:03d}"})
+                    for idx, c in enumerate(deduped, start=1)
+                ]
+        except QuotaExhaustedError as exc:
+            if errors_out is not None:
+                errors_out.append(f"Claim extraction stopped: {exc}")
+            return []
+        except LLMError as exc:
+            logger.warning("Batched claim extraction failed; falling back per document: %s", exc)
 
     all_claims: list[Claim] = []
     for doc in selected:

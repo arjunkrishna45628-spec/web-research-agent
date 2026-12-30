@@ -45,6 +45,7 @@ class ResearchState(TypedDict, total=False):
     # Output & observability
     final_report: str
     stage_history: list[str]
+    stage_timings: list[dict[str, Any]]
     current_stage: str
     errors: list[str]
     quota_exhausted: bool
@@ -84,6 +85,7 @@ def build_initial_state(
         reliability_scores=[],
         final_report="",
         stage_history=[],
+        stage_timings=[],
         current_stage="Initialized",
         errors=[],
         quota_exhausted=False,

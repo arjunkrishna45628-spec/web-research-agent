@@ -212,14 +212,139 @@ def verify_claim(
     )
 
 
+class _BatchClaimVerificationItem(BaseModel):
+    claim_id: str
+    status: VerificationStatus
+    explanation: str
+    supporting_evidence_ids: list[str] = Field(default_factory=list)
+    contradicting_evidence_ids: list[str] = Field(default_factory=list)
+    confidence_estimate: float = Field(ge=0.0, le=1.0)
+
+
+class _BatchVerificationPayload(BaseModel):
+    results: list[_BatchClaimVerificationItem] = Field(default_factory=list)
+
+
+def _finalize_verification(
+    claim: Claim,
+    relevant_evidence: list[EvidenceRecord],
+    status: VerificationStatus,
+    explanation: str,
+    raw_supporting_ids: list[str],
+    raw_contradicting_ids: list[str],
+    raw_confidence: float,
+) -> VerificationResult:
+    """Apply strict ID-grounding and minimum-evidence guardrails to one verdict."""
+    valid_ids = {ev.evidence_id for ev in relevant_evidence}
+    supporting_ids = [eid for eid in dict.fromkeys(raw_supporting_ids) if eid in valid_ids]
+    contradicting_ids = [
+        eid
+        for eid in dict.fromkeys(raw_contradicting_ids)
+        if eid in valid_ids and eid not in supporting_ids
+    ]
+    confidence = round(max(0.0, min(1.0, float(raw_confidence))), 2)
+    final_status = status
+    if final_status == "SUPPORTED" and not supporting_ids:
+        final_status = "INSUFFICIENT_EVIDENCE"
+        confidence = min(confidence, 0.3)
+    elif final_status == "CONTRADICTED" and not contradicting_ids:
+        final_status = "INSUFFICIENT_EVIDENCE"
+        confidence = min(confidence, 0.3)
+    return VerificationResult(
+        claim_id=claim.claim_id,
+        claim_text=claim.claim_text,
+        status=final_status,
+        explanation=explanation.strip(),
+        supporting_evidence_ids=supporting_ids,
+        contradicting_evidence_ids=contradicting_ids,
+        confidence_estimate=confidence,
+        independence_warning=_build_independence_warning(relevant_evidence),
+    )
+
+
 def verify_all_claims(
     claims: list[Claim],
     evidence_records: list[EvidenceRecord],
     *,
     llm_callable: Callable[..., _LLMVerificationPayload] | None = None,
+    batch_size: int = 4,
 ) -> list[VerificationResult]:
-    """Verify every extracted claim against all retrieved evidence."""
-    return [
-        verify_claim(claim, evidence_records, llm_callable=llm_callable)
-        for claim in claims
-    ]
+    """Verify every extracted claim against all retrieved evidence.
+
+    Uses small batches (up to 4 claims per call) when running against Groq to
+    cut repeated schema/prompt tokens and latency, while enforcing the exact
+    same per-claim evidence ID grounding guardrails and falling back cleanly to
+    individual `verify_claim()` calls if a batch fails validation.
+    """
+    results_by_id: dict[str, VerificationResult] = {}
+    claims_with_evidence: list[tuple[Claim, list[EvidenceRecord]]] = []
+
+    for claim in claims:
+        relevant = [ev for ev in evidence_records if ev.claim_id == claim.claim_id]
+        if not relevant:
+            results_by_id[claim.claim_id] = verify_claim(claim, evidence_records)
+        else:
+            claims_with_evidence.append((claim, relevant))
+
+    if llm_callable is not None or len(claims_with_evidence) <= 1:
+        for claim, _relevant in claims_with_evidence:
+            results_by_id[claim.claim_id] = verify_claim(
+                claim, evidence_records, llm_callable=llm_callable
+            )
+        return [results_by_id[c.claim_id] for c in claims]
+
+    for start in range(0, len(claims_with_evidence), max(1, batch_size)):
+        chunk = claims_with_evidence[start : start + max(1, batch_size)]
+        if len(chunk) == 1:
+            claim, _rel = chunk[0]
+            results_by_id[claim.claim_id] = verify_claim(claim, evidence_records)
+            continue
+
+        blocks: list[str] = []
+        chunk_map: dict[str, tuple[Claim, list[EvidenceRecord]]] = {}
+        for claim, rel in chunk:
+            chunk_map[claim.claim_id] = (claim, rel)
+            ev_lines = [
+                f"  [{ev.evidence_id}] {ev.source_domain} | {ev.independence_status}: {ev.passage[:480]}"
+                for ev in rel
+            ]
+            blocks.append(f"CLAIM {claim.claim_id}: {claim.claim_text}\n" + "\n".join(ev_lines))
+
+        user_prompt = (
+            "Verify EACH claim strictly against its own listed evidence passages. "
+            "Return one entry in `results` per claim_id.\n\n"
+            + "\n\n".join(blocks)
+        )
+        try:
+            payload = generate_structured(
+                VERIFICATION_SYSTEM_PROMPT,
+                user_prompt,
+                _BatchVerificationPayload,
+                temperature=0.0,
+                max_tokens=1500,
+            )
+            for item in payload.results:
+                entry = chunk_map.get(item.claim_id.strip())
+                if not entry:
+                    continue
+                claim, rel = entry
+                results_by_id[claim.claim_id] = _finalize_verification(
+                    claim,
+                    rel,
+                    item.status,
+                    item.explanation,
+                    item.supporting_evidence_ids,
+                    item.contradicting_evidence_ids,
+                    item.confidence_estimate,
+                )
+        except QuotaExhaustedError:
+            raise
+        except LLMError as exc:
+            logger.warning("Batched verification failed; falling back per claim: %s", exc)
+
+        # Fill any missing claims individually so nothing is ever skipped or fabricated.
+        for claim, _rel in chunk:
+            if claim.claim_id not in results_by_id:
+                results_by_id[claim.claim_id] = verify_claim(claim, evidence_records)
+
+    return [results_by_id[c.claim_id] for c in claims]
